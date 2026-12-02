@@ -1,0 +1,3001 @@
+campus,admission_no,name,kind,vouchers,billed,paid,balance
+JAM,10001,Inaya Abbasi,behind,4,42400,0,42400
+JAM,10002,Bushra Khan,missed November,4,30300,24600,5700
+JAM,10003,Arham Khan,up to date,4,32200,32200,0
+JAM,10004,Areeba Shaikh,up to date,4,34500,34500,0
+JAM,10005,Adeel Shaikh,up to date,4,24700,24700,0
+JAM,10006,Sana Jatoi,paid at once,4,18820,18820,0
+JAM,10007,Saba Siddiqui,up to date,4,34700,34700,0
+JAM,10008,Mahnoor Junejo,up to date,4,23200,23200,0
+JAM,10009,Shahzaib Qureshi,part paid,4,22900,10000,12900
+JAM,10010,Noman Abbasi,up to date,4,19700,19700,0
+JAM,10011,Mahnoor Bhutto,up to date,4,31400,31400,0
+JAM,10012,Abdullah Abbasi,up to date,4,20700,20700,0
+JAM,10013,Hira Khan,up to date,4,26100,26100,0
+JAM,10014,Shahzaib Pathan,advance,4,22700,31300,-8600
+JAM,10015,Waleed Bhutto,up to date,4,32300,32300,0
+JAM,10016,Rehan Hashmi,up to date,4,34900,34900,0
+JAM,10017,Haris Syed,up to date,4,21100,21100,0
+JAM,10018,Rehan Abbasi,up to date,4,26600,26600,0
+JAM,10019,Sohail Bhutto,up to date,4,38000,38000,0
+JAM,10020,Saad Malik,up to date,4,28500,28500,0
+JAM,10021,Faizan Qureshi,up to date,4,27800,27800,0
+JAM,10022,Zainab Talpur,discount,4,21300,21300,0
+JAM,10023,Arsalan Kazmi,up to date,3,27900,27900,0
+JAM,10024,Rida Ansari,up to date,4,37500,37500,0
+JAM,10025,Amna Qureshi,part paid,4,39500,23600,15900
+JAM,10026,Areeba Mangi,up to date,4,30400,30400,0
+JAM,10027,Khadija Chandio,part paid,4,26400,13000,13400
+JAM,10028,Abdullah Kazmi,behind,4,30400,0,30400
+JAM,10029,Hareem Bhutto,behind,4,27000,0,27000
+JAM,10030,Fiza Butt,paid at once,3,16600,16600,0
+JAM,10031,Imran Talpur,behind,4,18200,8300,9900
+JAM,10032,Muskan Laghari,behind,3,21000,7000,14000
+JAM,10033,Saba Bhutto,up to date,4,31900,31900,0
+JAM,10034,Mustafa Channa,missed November,2,17400,8700,8700
+JAM,10035,Anum Siddiqui,up to date,4,31400,31400,0
+JAM,10036,Muneeb Bhutto,up to date,4,15300,15300,0
+JAM,10037,Ahmed Malik,up to date,4,34800,34800,0
+JAM,10038,Tooba Ansari,behind,4,13400,0,13400
+JAM,10039,Rayyan Qureshi,up to date,4,27300,27300,0
+JAM,10040,Amna Khan,up to date,4,24500,24500,0
+JAM,10041,Sohail Talpur,up to date,4,38700,38700,0
+JAM,10042,Fiza Chandio,cancelled receipt,4,29000,29000,0
+JAM,10043,Zoya Ansari,part paid,4,38500,7700,30800
+JAM,10044,Areeba Junejo,up to date,4,19500,19500,0
+JAM,10045,Laiba Mirza,no vouchers,0,0,0,0
+JAM,10046,Noor Talpur,up to date,1,4500,4500,0
+JAM,10047,Tooba Mirza,part paid,4,22700,10200,12500
+JAM,10048,Haris Memon,behind,4,23700,0,23700
+JAM,10049,Bilal Siddiqui,up to date,4,35100,35100,0
+JAM,10050,Imran Pathan,up to date,4,28500,28500,0
+JAM,10051,Hareem Arain,up to date,4,43500,43500,0
+JAM,10052,Noor Abbasi,up to date,4,18300,18300,0
+JAM,10053,Fatima Channa,cancelled receipt,3,13800,13800,0
+JAM,10054,Faizan Ansari,up to date,4,28700,28700,0
+JAM,10055,Sana Mangi,missed November,4,34300,27800,6500
+JAM,10056,Asad Syed,behind,4,33900,0,33900
+JAM,10057,Areeba Junejo,up to date,4,38000,38000,0
+JAM,10058,Iqra Junejo,behind,3,27600,9200,18400
+JAM,10059,Owais Butt,cancelled receipt,4,33200,33200,0
+JAM,10060,Inaya Abbasi,advance,4,35600,42500,-6900
+JAM,10061,Shayan Abbasi,up to date,4,31400,31400,0
+JAM,10062,Imran Qureshi,part paid,4,44200,20700,23500
+JAM,10063,Ali Jatoi,up to date,1,7500,7500,0
+JAM,10064,Abdullah Pathan,advance,4,30500,42700,-12200
+JAM,10065,Javeria Soomro,up to date,4,37800,37800,0
+JAM,10066,Waleed Laghari,paid at once,4,21400,21400,0
+JAM,10067,Iqra Memon,behind,4,18200,0,18200
+JAM,10068,Waleed Shaikh,missed November,4,32200,25900,6300
+JAM,10069,Talha Hashmi,up to date,4,5300,5300,0
+JAM,10070,Fiza Chandio,up to date,4,16500,16500,0
+JAM,10071,Junaid Siddiqui,up to date,3,10500,10500,0
+JAM,10072,Kinza Abbasi,up to date,4,49900,49900,0
+JAM,10073,Mehwish Kazmi,part paid,2,13000,9700,3300
+JAM,10074,Hareem Pathan,behind,1,6500,0,6500
+JAM,10075,Anas Siddiqui,up to date,4,35900,35900,0
+JAM,10076,Rabia Arain,missed November,4,26200,23600,2600
+JAM,10077,Bushra Siddiqui,up to date,4,17800,17800,0
+JAM,10078,Eman Laghari,up to date,4,38400,38400,0
+JAM,10079,Inaya Soomro,part paid,3,11400,5100,6300
+JAM,10080,Imran Soomro,missed November,4,26100,21200,4900
+JAM,10081,Junaid Qureshi,up to date,3,26100,26100,0
+JAM,10082,Zain Abbasi,behind,4,48700,18400,30300
+JAM,10083,Hamza Baloch,up to date,4,26000,26000,0
+JAM,10084,Tooba Laghari,discount,4,15100,15100,0
+JAM,10085,Zain Rajput,behind,4,28200,11400,16800
+JAM,10086,Laiba Baloch,up to date,4,34000,34000,0
+JAM,10087,Bushra Ansari,missed November,4,15700,13100,2600
+JAM,10088,Sundas Laghari,up to date,4,21500,21500,0
+JAM,10089,Owais Soomro,up to date,4,30300,30300,0
+JAM,10090,Sundas Hashmi,missed November,4,40200,31900,8300
+JAM,10091,Anas Abbasi,cancelled receipt,4,26200,26200,0
+JAM,10092,Hafsa Chandio,up to date,2,14000,14000,0
+JAM,10093,Iqra Shaikh,up to date,4,30200,30200,0
+JAM,10094,Zainab Abbasi,up to date,4,32900,32900,0
+JAM,10095,Alishba Qureshi,missed November,4,16100,13400,2700
+JAM,10096,Khadija Khan,up to date,4,35100,35100,0
+JAM,10097,Bushra Junejo,up to date,4,33100,33100,0
+JAM,10098,Haris Kazmi,up to date,4,27700,27700,0
+JAM,10099,Junaid Chandio,part paid,4,28600,19100,9500
+JAM,10100,Ali Kazmi,part paid,4,34000,18300,15700
+JAM,10101,Sana Channa,part paid,4,13400,4900,8500
+JAM,10102,Aleena Abbasi,up to date,4,39300,39300,0
+JAM,10103,Eman Butt,up to date,4,30600,30600,0
+JAM,10104,Haris Jatoi,part paid,4,22900,11100,11800
+JAM,10105,Saba Junejo,up to date,4,20300,20300,0
+JAM,10106,Aleena Chandio,advance,4,26400,31300,-4900
+JAM,10107,Rabia Bhutto,up to date,4,28500,28500,0
+JAM,10108,Zohaib Talpur,up to date,4,20900,20900,0
+JAM,10109,Mustafa Mangi,up to date,4,19900,19900,0
+JAM,10110,Shayan Junejo,paid at once,4,30900,30900,0
+JAM,10111,Zoya Arain,up to date,4,23200,23200,0
+JAM,10112,Hussain Junejo,up to date,4,28400,28400,0
+JAM,10113,Saad Hashmi,no vouchers,0,0,0,0
+JAM,10114,Abdullah Khan,no vouchers,0,0,0,0
+JAM,10115,Ayaan Baloch,up to date,4,16600,16600,0
+JAM,10116,Fiza Qureshi,up to date,4,27000,27000,0
+JAM,10117,Muneeb Bhutto,missed November,4,32600,26400,6200
+JAM,10118,Shahzaib Junejo,up to date,4,25400,25400,0
+JAM,10119,Eman Laghari,part paid,4,26900,11100,15800
+JAM,10120,Aleena Arain,paid at once,4,20800,20800,0
+JAM,10121,Rehan Butt,up to date,4,32700,32700,0
+JAM,10122,Muskan Bhutto,up to date,1,8350,8350,0
+JAM,10123,Ali Siddiqui,behind,4,31000,13000,18000
+JAM,10124,Fatima Siddiqui,up to date,4,19000,19000,0
+JAM,10125,Bilal Bhutto,discount,4,30600,30600,0
+JAM,10126,Nimra Pathan,paid at once,4,31100,31100,0
+JAM,10127,Talha Hashmi,no vouchers,0,0,0,0
+JAM,10128,Kashif Kazmi,no vouchers,0,0,0,0
+JAM,10129,Khadija Junejo,up to date,4,34480,34480,0
+JAM,10130,Hafsa Siddiqui,behind,4,30600,0,30600
+JAM,10131,Muskan Chandio,missed November,3,7500,5000,2500
+JAM,10132,Mahnoor Chandio,up to date,4,25300,25300,0
+JAM,10133,Adeel Syed,missed November,4,37700,29900,7800
+JAM,10134,Nimra Siddiqui,up to date,3,25800,25800,0
+JAM,10135,Inaya Junejo,up to date,4,45400,45400,0
+JAM,10136,Minahil Ansari,part paid,4,30700,8600,22100
+JAM,10137,Aiza Siddiqui,missed November,4,25600,20900,4700
+JAM,10138,Bilal Mirza,up to date,4,46200,46200,0
+JAM,10139,Hafsa Memon,up to date,4,20700,20700,0
+JAM,10140,Anum Talpur,up to date,4,27700,27700,0
+JAM,10141,Bilal Memon,behind,4,25300,11200,14100
+JAM,10142,Iqra Qureshi,missed November,1,19200,0,19200
+JAM,10143,Usman Qureshi,part paid,4,30400,20500,9900
+JAM,10144,Hassan Khan,missed November,4,20000,17000,3000
+JAM,10145,Aleena Butt,missed November,4,22800,18600,4200
+JAM,10146,Sidra Shaikh,up to date,2,14000,14000,0
+JAM,10147,Aleena Jatoi,up to date,4,52000,52000,0
+JAM,10148,Shahzaib Butt,advance,4,19200,25800,-6600
+JAM,10149,Haris Jatoi,up to date,1,5700,5700,0
+JAM,10150,Javeria Pathan,up to date,3,17400,17400,0
+JAM,10151,Kinza Shaikh,no vouchers,0,0,0,0
+JAM,10152,Dua Soomro,no vouchers,0,0,0,0
+JAM,10153,Sidra Soomro,behind,4,27400,0,27400
+JAM,10154,Hamza Channa,missed November,4,27800,22100,5700
+JAM,10155,Hussain Jatoi,behind,4,26800,0,26800
+JAM,10156,Aiza Pathan,up to date,4,51000,51000,0
+JAM,10157,Mariam Qureshi,up to date,4,28200,28200,0
+JAM,10158,Dua Siddiqui,advance,4,37600,47000,-9400
+JAM,10159,Abdullah Siddiqui,part paid,4,19400,11200,8200
+JAM,10160,Bushra Shaikh,up to date,2,20600,20600,0
+JAM,10161,Rabia Siddiqui,up to date,4,31100,31100,0
+JAM,10162,Huzaifa Malik,up to date,1,6600,6600,0
+JAM,10163,Huzaifa Memon,paid at once,4,33500,33500,0
+JAM,10164,Fahad Channa,no vouchers,0,0,0,0
+JAM,10165,Anum Junejo,up to date,4,29000,29000,0
+JAM,10166,Minahil Arain,up to date,4,55300,55300,0
+JAM,10167,Aleena Hashmi,up to date,4,25400,25400,0
+JAM,10168,Arham Soomro,no vouchers,0,0,0,0
+JAM,10169,Talha Syed,behind,4,18300,0,18300
+JAM,10170,Adeel Kazmi,up to date,4,33500,33500,0
+JAM,10171,Sohail Soomro,advance,4,21900,30100,-8200
+JAM,10172,Imran Ansari,part paid,4,18200,5500,12700
+JAM,10173,Aiza Pathan,up to date,4,33800,33800,0
+JAM,10174,Muskan Hashmi,up to date,4,14600,14600,0
+JAM,10175,Hamza Khan,up to date,4,26200,26200,0
+JAM,10176,Haris Laghari,behind,4,26800,0,26800
+JAM,10177,Hareem Shaikh,up to date,4,24800,24800,0
+JAM,10178,Ayaan Bhutto,missed November,4,28200,23100,5100
+JAM,10179,Ahmed Qureshi,no vouchers,0,0,0,0
+JAM,10180,Muneeb Junejo,up to date,4,38900,38900,0
+JAM,10181,Asad Qureshi,up to date,4,26800,26800,0
+JAM,10182,Shayan Hashmi,up to date,1,7500,7500,0
+JAM,10183,Arham Baloch,up to date,4,30300,30300,0
+JAM,10184,Sameer Malik,up to date,1,9000,9000,0
+JAM,10185,Asad Qureshi,no vouchers,0,0,0,0
+JAM,10186,Owais Memon,up to date,4,31700,31700,0
+JAM,10187,Mahnoor Hashmi,up to date,4,24800,24800,0
+JAM,10188,Ayesha Soomro,advance,4,29700,35300,-5600
+JAM,10189,Anum Qureshi,up to date,4,26000,26000,0
+JAM,10190,Waleed Pathan,behind,4,50000,18500,31500
+JAM,10191,Anum Siddiqui,up to date,4,24400,24400,0
+JAM,10192,Noman Kazmi,discount,4,34800,34800,0
+JAM,10193,Hareem Syed,behind,4,34100,22400,11700
+JAM,10194,Saba Bhutto,behind,4,18200,8900,9300
+JAM,10195,Javeria Kazmi,part paid,4,35600,12300,23300
+JAM,10196,Aiza Malik,up to date,4,16200,16200,0
+JAM,10197,Anum Bhutto,paid at once,4,50000,50000,0
+JAM,10198,Areeba Abbasi,up to date,4,5500,5500,0
+JAM,10199,Kinza Soomro,paid at once,4,11700,11700,0
+JAM,10200,Adeel Abbasi,up to date,4,27900,27900,0
+JAM,10201,Shahzaib Mirza,behind,4,36700,15400,21300
+JAM,10202,Hania Channa,up to date,4,23100,23100,0
+JAM,10203,Zain Kazmi,advance,4,36400,50600,-14200
+JAM,10204,Asad Junejo,behind,4,32320,0,32320
+JAM,10205,Fahad Abbasi,missed November,2,13000,6500,6500
+JAM,10206,Zain Syed,up to date,4,25300,25300,0
+JAM,10207,Fiza Rajput,up to date,4,35100,35100,0
+JAM,10208,Maryam Ansari,up to date,3,11700,11700,0
+JAM,10209,Abdullah Abbasi,advance,1,13200,29600,-16400
+JAM,10210,Aiza Qureshi,advance,4,23920,28200,-4280
+JAM,10211,Shahzaib Mirza,no vouchers,0,0,0,0
+JAM,10212,Moiz Siddiqui,part paid,4,34000,20300,13700
+JAM,10213,Iqra Arain,missed November,4,23300,19000,4300
+JAM,10214,Daniyal Syed,paid at once,4,35100,35100,0
+JAM,10215,Minahil Rajput,paid at once,4,15300,15300,0
+JAM,10216,Abdullah Siddiqui,up to date,3,18900,18900,0
+JAM,10217,Hassan Jatoi,discount,4,35400,35400,0
+JAM,10218,Hafsa Laghari,missed November,4,30200,24400,5800
+JAM,10219,Hussain Jatoi,cancelled receipt,4,26000,26000,0
+JAM,10220,Asad Memon,up to date,4,31800,31800,0
+JAM,10221,Hussain Shaikh,up to date,4,25100,25100,0
+JAM,10222,Anaya Laghari,advance,2,11000,22000,-11000
+JAM,10223,Sameer Bhutto,missed November,4,21000,17200,3800
+JAM,10224,Sundas Chandio,up to date,4,29300,29300,0
+JAM,10225,Arham Hashmi,up to date,4,27800,27800,0
+JAM,10226,Kashif Jatoi,up to date,4,42000,42000,0
+JAM,10227,Zainab Pathan,part paid,4,24000,10200,13800
+JAM,10228,Anaya Soomro,up to date,4,23700,23700,0
+JAM,10229,Muskan Memon,behind,4,37400,20600,16800
+JAM,10230,Alishba Malik,up to date,4,33000,33000,0
+JAM,10231,Owais Rajput,up to date,4,26200,26200,0
+JAM,10232,Hafsa Arain,behind,4,31400,0,31400
+JAM,10233,Faizan Memon,part paid,4,47500,17000,30500
+JAM,10234,Kinza Jatoi,part paid,4,27700,15100,12600
+JAM,10235,Iqra Channa,up to date,4,29400,29400,0
+JAM,10236,Asad Soomro,up to date,4,25500,25500,0
+JAM,10237,Hassan Butt,paid at once,4,31500,31500,0
+JAM,10238,Arsalan Baloch,part paid,4,31400,15200,16200
+JAM,10239,Ahmed Pathan,part paid,4,31600,19400,12200
+JAM,10240,Junaid Siddiqui,up to date,4,10300,10300,0
+JAM,10241,Zain Siddiqui,up to date,4,21100,21100,0
+JAM,10242,Muneeb Junejo,up to date,4,16400,16400,0
+JAM,10243,Tooba Junejo,up to date,4,34500,34500,0
+JAM,10244,Amna Abbasi,behind,4,16600,0,16600
+JAM,10245,Rabia Chandio,up to date,4,30100,30100,0
+JAM,10246,Hafsa Talpur,discount,4,26200,26200,0
+JAM,10247,Areeba Rajput,missed November,4,33500,27000,6500
+JAM,10248,Moiz Laghari,part paid,4,19000,10800,8200
+JAM,10249,Noor Talpur,part paid,4,42700,8900,33800
+JAM,10250,Kashif Talpur,up to date,2,17900,17900,0
+JAM,10251,Rayyan Butt,part paid,4,27900,11200,16700
+JAM,10252,Talha Pathan,up to date,4,16800,16800,0
+JAM,10253,Zoya Channa,up to date,4,33200,33200,0
+JAM,10254,Rehan Hashmi,up to date,4,36200,36200,0
+JAM,10255,Shahzaib Abbasi,missed November,4,15000,12500,2500
+JAM,10256,Rayyan Jatoi,up to date,4,22800,22800,0
+JAM,10257,Saad Bhutto,part paid,4,18700,4000,14700
+JAM,10258,Tooba Mangi,up to date,2,17000,17000,0
+JAM,10259,Rida Malik,behind,4,29000,12500,16500
+JAM,10260,Mustafa Soomro,advance,4,31300,37300,-6000
+JAM,10261,Fahad Ansari,up to date,4,30500,30500,0
+JAM,10262,Amna Malik,part paid,2,9000,3100,5900
+JAM,10263,Daniyal Khan,paid extra,2,11600,12600,-1000
+JAM,10264,Tooba Kazmi,up to date,4,40700,40700,0
+JAM,10265,Adeel Qureshi,part paid,4,34700,15700,19000
+JAM,10266,Adeel Qureshi,up to date,4,28100,28100,0
+JAM,10267,Shahzaib Arain,up to date,4,25600,25600,0
+JAM,10268,Sameer Baloch,up to date,4,38200,38200,0
+JAM,10269,Talha Butt,part paid,4,36500,6900,29600
+JAM,10270,Kinza Qureshi,missed November,4,35900,29000,6900
+JAM,10271,Alishba Shaikh,paid at once,4,36200,36200,0
+JAM,10272,Rehan Channa,behind,4,29000,20000,9000
+JAM,10273,Shayan Laghari,up to date,4,39200,39200,0
+JAM,10274,Sameer Malik,up to date,4,26800,26800,0
+JAM,10275,Saba Shaikh,up to date,4,22100,22100,0
+JAM,10276,Anaya Butt,up to date,4,19600,19600,0
+JAM,10277,Anum Khan,up to date,4,48700,48700,0
+JAM,10278,Arham Siddiqui,up to date,4,13400,13400,0
+JAM,10279,Faizan Memon,part paid,4,41460,28600,12860
+JAM,10280,Areeba Channa,up to date,4,31400,31400,0
+JAM,10281,Waleed Khan,up to date,3,18000,18000,0
+JAM,10282,Noman Talpur,up to date,4,27200,27200,0
+JAM,10283,Zainab Arain,up to date,4,27000,27000,0
+JAM,10284,Aleena Siddiqui,up to date,4,17700,17700,0
+JAM,10285,Arham Qureshi,behind,4,32300,0,32300
+JAM,10286,Zohaib Abbasi,up to date,4,35500,35500,0
+JAM,10287,Abdullah Abbasi,paid extra,4,42000,43000,-1000
+JAM,10288,Khadija Kazmi,part paid,4,32200,17300,14900
+JAM,10289,Kashif Laghari,up to date,4,25200,25200,0
+JAM,10290,Fiza Chandio,up to date,2,11700,11700,0
+JAM,10291,Aleena Arain,up to date,4,23200,23200,0
+JAM,10292,Sundas Malik,part paid,4,13400,8500,4900
+JAM,10293,Kinza Memon,part paid,4,26000,16100,9900
+JAM,10294,Fiza Rajput,discount,4,44900,44900,0
+JAM,10295,Hassan Butt,up to date,4,21900,21900,0
+JAM,10296,Inaya Pathan,up to date,3,15900,15900,0
+JAM,10297,Hania Soomro,up to date,4,22900,22900,0
+JAM,10298,Hamza Baloch,up to date,4,32300,32300,0
+JAM,10299,Usman Bhutto,missed November,4,14900,12500,2400
+JAM,10300,Huzaifa Syed,part paid,4,30200,10200,20000
+JAM,10301,Khadija Malik,up to date,3,26400,26400,0
+JAM,10302,Waleed Talpur,up to date,4,29800,29800,0
+JAM,10303,Taha Junejo,up to date,4,16200,16200,0
+JAM,10304,Hareem Siddiqui,part paid,3,18900,9800,9100
+JAM,10305,Ibrahim Ansari,behind,4,45200,0,45200
+JAM,10306,Fatima Baloch,up to date,4,32200,32200,0
+JAM,10307,Alishba Memon,up to date,4,39900,39900,0
+JAM,10308,Kashif Shaikh,up to date,3,28500,28500,0
+JAM,10309,Asad Memon,part paid,4,26200,17300,8900
+JAM,10310,Kinza Jatoi,up to date,4,24700,24700,0
+JAM,10311,Bushra Mangi,up to date,4,31400,31400,0
+JAM,10312,Fiza Shaikh,up to date,3,19500,19500,0
+JAM,10313,Hassan Bhutto,missed November,4,23600,19200,4400
+JAM,10314,Zainab Soomro,discount,4,31700,31700,0
+JAM,10315,Ayaan Shaikh,up to date,4,33500,33500,0
+JAM,10316,Sidra Junejo,behind,4,26100,0,26100
+JAM,10317,Usman Memon,no vouchers,0,0,0,0
+JAM,10318,Junaid Shaikh,up to date,4,21100,21100,0
+JAM,10319,Hira Baloch,up to date,4,32600,32600,0
+JAM,10320,Inaya Bhutto,up to date,2,7100,7100,0
+JAM,10321,Adeel Kazmi,up to date,4,44700,44700,0
+JAM,10322,Hamza Qureshi,up to date,4,20700,20700,0
+JAM,10323,Faizan Bhutto,up to date,4,33400,33400,0
+JAM,10324,Faizan Jatoi,no vouchers,0,0,0,0
+JAM,10325,Hania Channa,up to date,4,40500,40500,0
+JAM,10326,Amna Malik,part paid,1,7500,3700,3800
+JAM,10327,Ayesha Khan,paid extra,4,41700,42700,-1000
+JAM,10328,Abdullah Soomro,behind,4,37000,14500,22500
+JAM,10329,Hassan Arain,up to date,4,35500,35500,0
+JAM,10330,Hamza Abbasi,up to date,4,35300,35300,0
+JAM,10331,Areeba Mangi,behind,4,23600,0,23600
+JAM,10332,Huzaifa Junejo,up to date,4,37400,37400,0
+JAM,10333,Saba Laghari,up to date,4,39300,39300,0
+JAM,10334,Aiza Channa,up to date,4,30200,30200,0
+JAM,10335,Hassan Syed,part paid,4,41000,16600,24400
+JAM,10336,Hareem Rajput,up to date,4,33900,33900,0
+JAM,10337,Fiza Rajput,missed November,4,16600,13700,2900
+JAM,10338,Fahad Siddiqui,up to date,4,39700,39700,0
+JAM,10339,Shayan Malik,up to date,3,17100,17100,0
+JAM,10340,Maryam Channa,no vouchers,0,0,0,0
+JAM,10341,Hamza Hashmi,up to date,4,25600,25600,0
+JAM,10342,Rehan Chandio,up to date,4,28500,28500,0
+JAM,10343,Saad Chandio,up to date,4,33900,33900,0
+JAM,10344,Muneeb Arain,up to date,1,7500,7500,0
+JAM,10345,Hussain Malik,discount,4,19300,19300,0
+JAM,10346,Noor Mirza,up to date,4,33800,33800,0
+JAM,10347,Aiza Pathan,part paid,4,36400,20900,15500
+JAM,10348,Zainab Qureshi,advance,4,32200,45800,-13600
+JAM,10349,Areeba Soomro,part paid,1,8700,4000,4700
+JAM,10350,Moiz Jatoi,up to date,4,23600,23600,0
+JAM,10351,Moiz Channa,part paid,4,16600,8600,8000
+JAM,10352,Bilal Laghari,up to date,4,27500,27500,0
+JAM,10353,Tooba Rajput,up to date,4,16900,16900,0
+JAM,10354,Arham Rajput,up to date,4,23100,23100,0
+JAM,10355,Zohaib Junejo,missed November,4,32800,26100,6700
+JAM,10356,Fatima Qureshi,up to date,1,6000,6000,0
+JAM,10357,Ali Bhutto,up to date,4,27400,27400,0
+JAM,10358,Eman Siddiqui,up to date,4,18600,18600,0
+JAM,10359,Alishba Chandio,up to date,4,21800,21800,0
+JAM,10360,Daniyal Mangi,part paid,4,31000,13000,18000
+JAM,10361,Sundas Mangi,part paid,4,33900,9600,24300
+JAM,10362,Arsalan Kazmi,up to date,3,12900,12900,0
+JAM,10363,Shahzaib Arain,up to date,4,38600,38600,0
+JAM,10364,Hareem Pathan,up to date,2,9000,9000,0
+JAM,10365,Kinza Soomro,behind,4,45400,0,45400
+JAM,10366,Rehan Butt,up to date,4,16600,16600,0
+JAM,10367,Moiz Baloch,missed November,1,5700,0,5700
+JAM,10368,Iqra Qureshi,up to date,4,34900,34900,0
+JAM,10369,Ibrahim Memon,advance,4,18200,21300,-3100
+JAM,10370,Mahnoor Rajput,up to date,2,14000,14000,0
+JAM,10371,Rabia Arain,cancelled receipt,4,21900,21900,0
+JAM,10372,Talha Mangi,missed November,4,46200,36600,9600
+JAM,10373,Sohail Ansari,missed November,4,27700,22400,5300
+JAM,10374,Ayesha Bhutto,behind,4,28500,12000,16500
+JAM,10375,Abdullah Ansari,up to date,4,24360,24360,0
+JAM,10376,Anum Khan,part paid,4,19200,13400,5800
+JAM,10377,Iqra Channa,up to date,4,15000,15000,0
+JAM,10378,Talha Laghari,missed November,4,33900,26800,7100
+JAM,10379,Saad Hashmi,behind,4,26600,0,26600
+JAM,10380,Usman Hashmi,up to date,4,25600,25600,0
+JAM,10381,Hussain Hashmi,up to date,4,40300,40300,0
+JAM,10382,Sana Bhutto,up to date,4,26700,26700,0
+JAM,10383,Hareem Ansari,missed November,4,27900,22800,5100
+JAM,10384,Ayaan Channa,up to date,4,35400,35400,0
+JAM,10385,Waleed Abbasi,cancelled receipt,4,45200,45200,0
+JAM,10386,Rayyan Syed,missed November,4,35500,28500,7000
+JAM,10387,Sana Butt,up to date,4,16600,16600,0
+JAM,10388,Hareem Mangi,up to date,3,11400,11400,0
+JAM,10389,Haris Siddiqui,up to date,4,35500,35500,0
+JAM,10390,Saba Bhutto,up to date,4,25900,25900,0
+JAM,10391,Aiza Siddiqui,up to date,4,21100,21100,0
+JAM,10392,Haris Junejo,up to date,4,28800,28800,0
+JAM,10393,Huzaifa Soomro,up to date,4,26100,26100,0
+JAM,10394,Muneeb Junejo,up to date,4,42300,42300,0
+JAM,10395,Noman Malik,up to date,4,22400,22400,0
+JAM,10396,Laiba Junejo,cancelled receipt,4,16600,16600,0
+JAM,10397,Rabia Mangi,up to date,4,33100,33100,0
+JAM,10398,Sameer Mirza,paid extra,4,17900,18900,-1000
+JAM,10399,Haris Qureshi,part paid,4,22000,13100,8900
+JAM,10400,Anas Rajput,part paid,4,15800,5800,10000
+JAM,10401,Muskan Rajput,part paid,4,9500,5000,4500
+JAM,10402,Aleena Siddiqui,advance,4,18200,24400,-6200
+JAM,10403,Aleena Butt,discount,4,32800,32800,0
+JAM,10404,Eman Shaikh,missed November,4,38600,30700,7900
+JAM,10405,Aiza Kazmi,up to date,4,19300,19300,0
+JAM,10406,Taha Qureshi,up to date,4,21100,21100,0
+JAM,10407,Rabia Arain,up to date,3,17700,17700,0
+JAM,10408,Ibrahim Shaikh,up to date,3,12000,12000,0
+JAM,10409,Fiza Mirza,up to date,4,17500,17500,0
+JAM,10410,Daniyal Shaikh,part paid,4,34800,22500,12300
+JAM,10411,Anas Syed,part paid,4,48800,28800,20000
+JAM,10412,Mehwish Soomro,up to date,4,30800,30800,0
+JAM,10413,Asad Channa,up to date,4,50500,50500,0
+JAM,10414,Moiz Bhutto,behind,4,16900,8200,8700
+JAM,10415,Khadija Mangi,up to date,4,26520,26520,0
+JAM,10416,Hareem Shaikh,part paid,4,38900,23400,15500
+JAM,10417,Haris Kazmi,advance,4,31500,43500,-12000
+JAM,10418,Rabia Kazmi,part paid,1,4300,0,4300
+JAM,10419,Anas Memon,up to date,4,35500,35500,0
+JAM,10420,Mahnoor Chandio,no vouchers,0,0,0,0
+JAM,10421,Fiza Ansari,behind,4,32300,0,32300
+JAM,10422,Laiba Channa,behind,4,21100,9400,11700
+JAM,10423,Rayyan Abbasi,up to date,2,8300,8300,0
+JAM,10424,Imran Hashmi,cancelled receipt,4,40500,40500,0
+JAM,10425,Hassan Rajput,no vouchers,0,0,0,0
+JAM,10426,Haris Laghari,part paid,4,23200,13400,9800
+JAM,10427,Alishba Shaikh,discount,4,18400,18400,0
+JAM,10428,Rida Channa,up to date,4,35000,35000,0
+JAM,10429,Asad Abbasi,up to date,4,32200,32200,0
+JAM,10430,Inaya Qureshi,up to date,4,31800,31800,0
+JAM,10431,Usman Channa,part paid,4,21300,10500,10800
+JAM,10432,Hareem Malik,behind,4,15800,7700,8100
+JAM,10433,Khadija Mangi,discount,4,14100,14100,0
+JAM,10434,Sohail Soomro,missed November,4,27900,22800,5100
+JAM,10435,Ibrahim Butt,missed November,4,38000,30200,7800
+JAM,10436,Ayaan Syed,up to date,4,39900,39900,0
+JAM,10437,Rabia Baloch,up to date,4,22700,22700,0
+JAM,10438,Iqra Chandio,missed November,4,38000,30000,8000
+JAM,10439,Daniyal Talpur,behind,4,24700,0,24700
+JAM,10440,Muneeb Hashmi,missed November,4,16700,13900,2800
+JAM,10441,Shahzaib Qureshi,up to date,4,15400,15400,0
+JAM,10442,Ibrahim Arain,missed November,4,30600,24900,5700
+JAM,10443,Rida Laghari,up to date,4,40600,40600,0
+JAM,10444,Noman Abbasi,up to date,4,28200,28200,0
+JAM,10445,Mahnoor Butt,part paid,4,33400,18800,14600
+JAM,10446,Muneeb Abbasi,missed November,4,36400,29000,7400
+JAM,10447,Zohaib Ansari,behind,4,26800,0,26800
+JAM,10448,Hira Rajput,part paid,4,16700,9800,6900
+JAM,10449,Arham Shaikh,cancelled receipt,3,12000,12000,0
+JAM,10450,Abdullah Siddiqui,behind,4,46200,0,46200
+JAM,10451,Hira Shaikh,advance,4,48000,68000,-20000
+JAM,10452,Taha Malik,up to date,3,19500,19500,0
+JAM,10453,Hania Soomro,up to date,4,24500,24500,0
+JAM,10454,Fiza Baloch,up to date,4,17800,17800,0
+JAM,10455,Daniyal Channa,part paid,3,18000,8000,10000
+JAM,10456,Fiza Siddiqui,advance,4,35800,43000,-7200
+JAM,10457,Zain Butt,missed November,4,44200,34900,9300
+JAM,10458,Muskan Channa,behind,4,15800,0,15800
+JAM,10459,Zoya Shaikh,discount,4,21300,21300,0
+JAM,10460,Daniyal Malik,behind,4,25200,0,25200
+JAM,10461,Fatima Bhutto,up to date,4,30100,30100,0
+JAM,10462,Saad Soomro,part paid,4,26200,14600,11600
+JAM,10463,Sidra Talpur,up to date,4,39700,39700,0
+JAM,10464,Rabia Malik,up to date,4,37700,37700,0
+JAM,10465,Owais Chandio,up to date,4,15300,15300,0
+JAM,10466,Abdullah Butt,up to date,4,27000,27000,0
+JAM,10467,Aleena Kazmi,up to date,3,33300,33300,0
+JAM,10468,Saad Khan,part paid,4,30700,12400,18300
+JAM,10469,Ayesha Soomro,up to date,4,26800,26800,0
+JAM,10470,Arham Malik,up to date,4,32000,32000,0
+JAM,10471,Anum Shaikh,part paid,4,26600,7200,19400
+JAM,10472,Usman Channa,missed November,2,14000,7000,7000
+JAM,10473,Zohaib Junejo,behind,4,52700,0,52700
+JAM,10474,Hamza Hashmi,up to date,2,7000,7000,0
+JAM,10475,Rabia Hashmi,up to date,4,27000,27000,0
+JAM,10476,Adeel Junejo,missed November,4,23200,18900,4300
+JAM,10477,Mustafa Memon,up to date,4,15800,15800,0
+JAM,10478,Taha Arain,paid extra,4,42000,43000,-1000
+JAM,10479,Rabia Pathan,up to date,4,32400,32400,0
+JAM,10480,Bushra Bhutto,advance,4,41700,50500,-8800
+JAM,10481,Khadija Soomro,missed November,2,17300,8800,8500
+JAM,10482,Ibrahim Mangi,discount,4,16200,16200,0
+JAM,10483,Mehwish Jatoi,behind,4,39700,14800,24900
+JAM,10484,Iqra Qureshi,paid at once,4,20800,20800,0
+JAM,10485,Inaya Laghari,up to date,4,36000,36000,0
+JAM,10486,Talha Siddiqui,advance,4,29000,40000,-11000
+JAM,10487,Usman Memon,up to date,4,11300,11300,0
+JAM,10488,Fatima Ansari,up to date,4,17400,17400,0
+JAM,10489,Sana Siddiqui,up to date,4,24300,24300,0
+JAM,10490,Ibrahim Mangi,up to date,1,3800,3800,0
+JAM,10491,Zohaib Soomro,no vouchers,0,0,0,0
+JAM,10492,Haris Rajput,up to date,4,39300,39300,0
+JAM,10493,Kashif Hashmi,part paid,3,15600,9400,6200
+JAM,10494,Faizan Soomro,paid at once,4,24500,24500,0
+JAM,10495,Sidra Hashmi,up to date,4,23400,23400,0
+JAM,10496,Rayyan Chandio,cancelled receipt,4,38900,38900,0
+JAM,10497,Hussain Channa,up to date,4,23200,23200,0
+JAM,10498,Hira Abbasi,behind,4,26100,11400,14700
+JAM,10499,Hania Channa,advance,4,32200,38500,-6300
+JAM,10500,Junaid Talpur,missed November,4,22100,18900,3200
+JAM,10501,Anum Rajput,up to date,4,22300,22300,0
+JAM,10502,Arham Abbasi,part paid,4,15000,7100,7900
+JAM,10503,Rabia Malik,up to date,4,30900,30900,0
+JAM,10504,Arsalan Soomro,up to date,1,6000,6000,0
+JAM,10505,Eman Soomro,part paid,4,33400,18300,15100
+JAM,10506,Amna Shaikh,missed November,4,20500,16700,3800
+JAM,10507,Kashif Malik,advance,4,16700,22300,-5600
+JAM,10508,Sundas Shaikh,no vouchers,0,0,0,0
+JAM,10509,Imran Butt,no vouchers,0,0,0,0
+JAM,10510,Mahnoor Kazmi,up to date,4,28200,28200,0
+JAM,10511,Mariam Qureshi,part paid,4,40200,17500,22700
+JAM,10512,Aiza Laghari,up to date,4,31100,31100,0
+JAM,10513,Ibrahim Shaikh,part paid,4,39500,24400,15100
+JAM,10514,Alishba Khan,up to date,2,15300,15300,0
+JAM,10515,Rehan Qureshi,up to date,4,17000,17000,0
+JAM,10516,Mehwish Khan,up to date,4,38300,38300,0
+JAM,10517,Hamza Syed,up to date,4,31100,31100,0
+JAM,10518,Ali Syed,discount,4,41900,41900,0
+JAM,10519,Shahzaib Channa,missed November,4,28200,22900,5300
+JAM,10520,Huzaifa Memon,up to date,4,30800,30800,0
+JAM,10521,Haris Talpur,up to date,4,44700,44700,0
+JAM,10522,Shayan Pathan,missed November,4,36200,28600,7600
+JAM,10523,Sohail Khan,missed November,4,24000,19500,4500
+JAM,10524,Aleena Baloch,up to date,4,21100,21100,0
+JAM,10525,Abdullah Abbasi,behind,4,32200,0,32200
+JAM,10526,Moiz Laghari,advance,4,32700,39500,-6800
+JAM,10527,Shayan Bhutto,cancelled receipt,4,29900,29900,0
+JAM,10528,Hafsa Siddiqui,up to date,4,38400,38400,0
+JAM,10529,Adeel Malik,no vouchers,0,0,0,0
+JAM,10530,Fahad Baloch,up to date,4,28500,28500,0
+JAM,10531,Moiz Mangi,up to date,4,20700,20700,0
+JAM,10532,Anaya Syed,up to date,4,36400,36400,0
+JAM,10533,Aleena Soomro,behind,4,20000,9500,10500
+JAM,10534,Junaid Rajput,part paid,2,15600,4200,11400
+JAM,10535,Fiza Rajput,no vouchers,0,0,0,0
+JAM,10536,Rehan Chandio,paid at once,4,43300,43300,0
+JAM,10537,Anas Jatoi,missed November,4,21600,17700,3900
+JAM,10538,Laiba Mangi,no vouchers,0,0,0,0
+JAM,10539,Tooba Junejo,up to date,4,26300,26300,0
+JAM,10540,Sundas Abbasi,cancelled receipt,4,24000,24000,0
+JAM,10541,Mehwish Khan,part paid,4,44700,20700,24000
+JAM,10542,Fahad Soomro,up to date,4,33100,33100,0
+JAM,10543,Mehwish Shaikh,missed November,4,47000,37200,9800
+JAM,10544,Bushra Kazmi,up to date,3,11700,11700,0
+JAM,10545,Sundas Qureshi,up to date,4,38900,38900,0
+JAM,10546,Huzaifa Hashmi,missed November,4,27000,22000,5000
+JAM,10547,Sohail Malik,up to date,4,21300,21300,0
+JAM,10548,Hassan Kazmi,missed November,4,26900,21800,5100
+JAM,10549,Laiba Arain,up to date,4,34900,34900,0
+JAM,10550,Rida Kazmi,up to date,4,32800,32800,0
+JAM,10551,Inaya Laghari,missed November,4,49200,38900,10300
+JAM,10552,Zainab Khan,missed November,4,30600,24900,5700
+JAM,10553,Sundas Bhutto,up to date,4,28300,28300,0
+JAM,10554,Imran Junejo,up to date,4,21800,21800,0
+JAM,10555,Aleena Qureshi,behind,4,33200,0,33200
+JAM,10556,Minahil Junejo,part paid,4,15800,4500,11300
+JAM,10557,Hareem Khan,advance,4,22000,30000,-8000
+JAM,10558,Aleena Shaikh,up to date,4,16100,16100,0
+JAM,10559,Khadija Channa,up to date,4,33500,33500,0
+JAM,10560,Ali Mangi,missed November,4,26000,21000,5000
+JAM,10561,Nimra Jatoi,up to date,1,6800,6800,0
+JAM,10562,Ayesha Abbasi,missed November,4,28500,23400,5100
+JAM,10563,Laiba Malik,up to date,4,34900,34900,0
+JAM,10564,Kinza Mirza,up to date,4,32200,32200,0
+JAM,10565,Noman Ansari,up to date,4,30160,30160,0
+JAM,10566,Anaya Hashmi,up to date,4,33800,33800,0
+JAM,10567,Shayan Siddiqui,missed November,4,26900,21800,5100
+JAM,10568,Fahad Qureshi,up to date,4,29800,29800,0
+JAM,10569,Javeria Abbasi,paid at once,4,28000,28000,0
+JAM,10570,Ayesha Mirza,up to date,4,27700,27700,0
+JAM,10571,Minahil Siddiqui,cancelled receipt,4,43300,43300,0
+JAM,10572,Rayyan Butt,up to date,4,24800,24800,0
+JAM,10573,Usman Ansari,behind,4,21900,0,21900
+JAM,10574,Ahmed Arain,part paid,4,42700,24900,17800
+JAM,10575,Fahad Shaikh,up to date,4,17900,17900,0
+JAM,10576,Taha Rajput,missed November,4,35400,29300,6100
+JAM,10577,Alishba Bhutto,part paid,4,19100,11700,7400
+JAM,10578,Arham Rajput,up to date,4,42200,42200,0
+JAM,10579,Faizan Malik,advance,4,28700,34500,-5800
+JAM,10580,Noor Chandio,up to date,4,29000,29000,0
+JAM,10581,Moiz Chandio,missed November,4,22400,18300,4100
+JAM,10582,Imran Jatoi,up to date,2,13000,13000,0
+JAM,10583,Minahil Rajput,part paid,4,11400,5500,5900
+JAM,10584,Javeria Malik,behind,4,15900,0,15900
+JAM,10585,Eman Memon,cancelled receipt,4,42600,42600,0
+JAM,10586,Ayesha Talpur,cancelled receipt,4,26100,26100,0
+JAM,10587,Kinza Bhutto,up to date,4,17300,17300,0
+JAM,10588,Anum Shaikh,part paid,4,23700,13000,10700
+JAM,10589,Ayaan Channa,up to date,4,8000,8000,0
+JAM,10590,Zain Mirza,up to date,2,11900,11900,0
+JAM,10591,Hafsa Jatoi,up to date,4,42300,42300,0
+JAM,10592,Hamza Khan,part paid,4,21320,11000,10320
+JAM,10593,Laiba Junejo,up to date,4,26700,26700,0
+JAM,10594,Inaya Channa,up to date,4,23200,23200,0
+JAM,10595,Rabia Malik,up to date,4,28200,28200,0
+JAM,10596,Arham Ansari,behind,4,19400,0,19400
+JAM,10597,Sidra Memon,advance,3,30400,46000,-15600
+JAM,10598,Shayan Rajput,missed November,4,23200,19100,4100
+JAM,10599,Rabia Mangi,behind,4,32600,0,32600
+JAM,10600,Hareem Ansari,up to date,4,24000,24000,0
+JAM,10601,Shahzaib Siddiqui,up to date,4,28500,28500,0
+JAM,10602,Ayesha Bhutto,up to date,4,38500,38500,0
+JAM,10603,Hussain Siddiqui,up to date,4,18400,18400,0
+JAM,10604,Anum Soomro,up to date,4,36700,36700,0
+JAM,10605,Usman Qureshi,part paid,4,42700,20800,21900
+JAM,10606,Noor Rajput,missed November,4,41100,32700,8400
+JAM,10607,Shayan Malik,missed November,4,22000,18000,4000
+JAM,10608,Faizan Malik,up to date,4,25300,25300,0
+JAM,10609,Dua Rajput,missed November,4,18600,15200,3400
+JAM,10610,Fahad Baloch,advance,4,26900,32000,-5100
+JAM,10611,Anaya Abbasi,up to date,4,24500,24500,0
+JAM,10612,Mahnoor Memon,advance,4,20300,27700,-7400
+JAM,10613,Kashif Syed,up to date,4,16100,16100,0
+JAM,10614,Nimra Butt,up to date,4,24000,24000,0
+JAM,10615,Laiba Shaikh,discount,4,26800,26800,0
+JAM,10616,Tooba Junejo,missed November,4,31000,24500,6500
+JAM,10617,Hania Baloch,up to date,4,20800,20800,0
+JAM,10618,Arham Abbasi,missed November,4,30040,24030,6010
+JAM,10619,Arsalan Memon,missed November,4,49700,42600,7100
+JAM,10620,Rabia Qureshi,up to date,4,29800,29800,0
+JAM,10621,Sameer Qureshi,up to date,4,21500,21500,0
+JAM,10622,Kinza Talpur,missed November,4,15740,13130,2610
+JAM,10623,Bushra Talpur,up to date,4,22000,22000,0
+JAM,10624,Kashif Soomro,up to date,4,24600,24600,0
+JAM,10625,Khadija Butt,missed November,4,27800,22100,5700
+JAM,10626,Fatima Hashmi,up to date,4,35100,35100,0
+JAM,10627,Talha Shaikh,up to date,4,20800,20800,0
+JAM,10628,Bilal Bhutto,advance,4,30900,43100,-12200
+JAM,10629,Junaid Baloch,up to date,4,24000,24000,0
+JAM,10630,Arsalan Jatoi,part paid,4,31400,15000,16400
+JAM,10631,Areeba Junejo,missed November,4,44600,35400,9200
+JAM,10632,Zohaib Soomro,up to date,4,40100,40100,0
+JAM,10633,Kashif Channa,up to date,4,27500,27500,0
+JAM,10634,Inaya Abbasi,up to date,4,15400,15400,0
+JAM,10635,Kashif Pathan,part paid,1,5200,3600,1600
+JAM,10636,Kashif Mangi,up to date,4,47800,47800,0
+JAM,10637,Ayaan Channa,up to date,4,30300,30300,0
+JAM,10638,Areeba Butt,behind,4,20200,8800,11400
+JAM,10639,Muneeb Chandio,paid at once,4,31500,31500,0
+JAM,10640,Adeel Bhutto,missed November,4,50700,40100,10600
+JAM,10641,Anaya Soomro,behind,4,27700,0,27700
+JAM,10642,Anas Chandio,up to date,4,26200,26200,0
+JAM,10643,Kinza Chandio,up to date,4,18800,18800,0
+JAM,10644,Asad Channa,up to date,4,31900,31900,0
+JAM,10645,Tooba Junejo,up to date,4,35100,35100,0
+JAM,10646,Noor Memon,up to date,4,29800,29800,0
+JAM,10647,Rabia Rajput,no vouchers,0,0,0,0
+JAM,10648,Kashif Siddiqui,up to date,4,30800,30800,0
+JAM,10649,Bilal Hashmi,part paid,3,21900,11100,10800
+JAM,10650,Rehan Jatoi,behind,4,44700,0,44700
+JAM,10651,Fatima Siddiqui,behind,4,28500,0,28500
+JAM,10652,Nimra Siddiqui,cancelled receipt,4,26900,26900,0
+JAM,10653,Hassan Jatoi,advance,4,25400,35600,-10200
+JAM,10654,Kashif Khan,missed November,4,21900,17800,4100
+JAM,10655,Imran Ansari,up to date,4,14500,14500,0
+JAM,10656,Eman Mirza,up to date,4,40200,40200,0
+JAM,10657,Rabia Junejo,up to date,4,35100,35100,0
+JAM,10658,Hira Bhutto,behind,2,16000,0,16000
+JAM,10659,Saad Hashmi,behind,4,35600,14900,20700
+JAM,10660,Anum Bhutto,part paid,4,33100,17300,15800
+JAM,10661,Rabia Syed,behind,4,31900,0,31900
+JAM,10662,Aiza Kazmi,paid at once,1,4000,4000,0
+JAM,10663,Zoya Mangi,up to date,4,40600,40600,0
+JAM,10664,Mustafa Shaikh,up to date,4,31700,31700,0
+JAM,10665,Zainab Laghari,missed November,4,36900,29300,7600
+JAM,10666,Sidra Bhutto,behind,4,24700,0,24700
+JAM,10667,Imran Ansari,up to date,4,29800,29800,0
+JAM,10668,Alishba Channa,up to date,4,30600,30600,0
+JAM,10669,Maryam Siddiqui,up to date,4,35900,35900,0
+JAM,10670,Haris Baloch,advance,4,32400,45600,-13200
+JAM,10671,Fahad Malik,up to date,4,27000,27000,0
+JAM,10672,Zain Qureshi,up to date,4,29500,29500,0
+JAM,10673,Zainab Siddiqui,up to date,3,13800,13800,0
+JAM,10674,Moiz Memon,up to date,4,20200,20200,0
+JAM,10675,Laiba Chandio,part paid,4,14600,9500,5100
+JAM,10676,Javeria Pathan,paid at once,4,20700,20700,0
+JAM,10677,Imran Memon,cancelled receipt,4,26400,26400,0
+JAM,10678,Saba Pathan,part paid,4,43400,19300,24100
+JAM,10679,Fiza Channa,missed November,4,36700,29600,7100
+JAM,10680,Anas Baloch,up to date,4,24000,24000,0
+JAM,10681,Waleed Siddiqui,up to date,4,37300,37300,0
+JAM,10682,Adeel Ansari,up to date,4,46700,46700,0
+JAM,10683,Hassan Pathan,up to date,4,15700,15700,0
+JAM,10684,Dua Chandio,part paid,4,25300,14900,10400
+JAM,10685,Mariam Abbasi,behind,4,26600,0,26600
+JAM,10686,Rehan Soomro,up to date,1,6300,6300,0
+JAM,10687,Moiz Khan,up to date,4,18400,18400,0
+JAM,10688,Sohail Mangi,no vouchers,0,0,0,0
+JAM,10689,Moiz Mirza,part paid,3,10500,2800,7700
+JAM,10690,Noman Memon,part paid,4,35500,17600,17900
+JAM,10691,Faizan Malik,advance,2,10400,20800,-10400
+JAM,10692,Fatima Kazmi,missed November,4,25200,20400,4800
+JAM,10693,Zain Malik,up to date,4,19100,19100,0
+JAM,10694,Inaya Rajput,up to date,4,24000,24000,0
+JAM,10695,Rida Bhutto,part paid,4,19400,1400,18000
+JAM,10696,Abdullah Syed,missed November,4,31900,25500,6400
+JAM,10697,Bushra Channa,missed November,4,32700,26400,6300
+JAM,10698,Khadija Chandio,up to date,4,26600,26600,0
+JAM,10699,Areeba Hashmi,up to date,4,16200,16200,0
+JAM,10700,Ayesha Memon,up to date,4,45600,45600,0
+JAM,10701,Mariam Qureshi,up to date,2,14600,14600,0
+JAM,10702,Abdullah Malik,up to date,4,24300,24300,0
+JAM,10703,Sundas Mirza,up to date,4,21900,21900,0
+JAM,10704,Shayan Qureshi,part paid,4,15400,6300,9100
+JAM,10705,Shahzaib Talpur,up to date,4,29500,29500,0
+JAM,10706,Amna Chandio,up to date,4,31000,31000,0
+JAM,10707,Minahil Siddiqui,up to date,4,20500,20500,0
+JAM,10708,Shahzaib Baloch,up to date,4,30100,30100,0
+JAM,10709,Bushra Siddiqui,part paid,1,6300,2800,3500
+JAM,10710,Khadija Kazmi,up to date,4,32100,32100,0
+JAM,10711,Mehwish Baloch,up to date,4,23200,23200,0
+JAM,10712,Owais Baloch,behind,4,28900,12700,16200
+JAM,10713,Haris Syed,missed November,4,34200,27600,6600
+JAM,10714,Imran Junejo,behind,4,22900,0,22900
+JAM,10715,Fiza Bhutto,behind,4,17400,8100,9300
+JAM,10716,Eman Abbasi,up to date,4,30700,30700,0
+JAM,10717,Minahil Junejo,up to date,4,36500,36500,0
+JAM,10718,Khadija Hashmi,up to date,4,27200,27200,0
+JAM,10719,Ahmed Memon,part paid,4,41500,27400,14100
+JAM,10720,Zain Rajput,paid at once,4,34700,34700,0
+JAM,10721,Zainab Arain,no vouchers,0,0,0,0
+JAM,10722,Faizan Ansari,advance,4,33900,41000,-7100
+JAM,10723,Ali Memon,up to date,2,10400,10400,0
+JAM,10724,Noman Channa,up to date,4,37800,37800,0
+JAM,10725,Eman Chandio,paid at once,4,25700,25700,0
+JAM,10726,Ayaan Abbasi,cancelled receipt,4,28600,28600,0
+JAM,10727,Aleena Jatoi,missed November,4,26000,21400,4600
+JAM,10728,Kashif Mirza,advance,4,19300,25700,-6400
+JAM,10729,Fiza Soomro,up to date,4,24200,24200,0
+JAM,10730,Imran Junejo,part paid,4,32400,17000,15400
+JAM,10731,Daniyal Talpur,discount,2,7200,7200,0
+JAM,10732,Kashif Syed,up to date,4,16200,16200,0
+JAM,10733,Taha Ansari,missed November,4,28800,23300,5500
+JAM,10734,Faizan Ansari,up to date,4,27000,27000,0
+JAM,10735,Tooba Arain,up to date,4,17400,17400,0
+JAM,10736,Inaya Baloch,missed November,4,20000,16500,3500
+JAM,10737,Noor Soomro,behind,4,25700,11900,13800
+JAM,10738,Arham Rajput,up to date,4,28100,28100,0
+JAM,10739,Moiz Mangi,up to date,4,28700,28700,0
+JAM,10740,Huzaifa Bhutto,up to date,4,32400,32400,0
+JAM,10741,Zainab Channa,missed November,4,23200,18900,4300
+JAM,10742,Usman Khan,up to date,4,27800,27800,0
+JAM,10743,Hira Kazmi,up to date,4,38700,38700,0
+JAM,10744,Ahmed Syed,up to date,4,36200,36200,0
+JAM,10745,Sohail Khan,part paid,4,27000,16400,10600
+JAM,10746,Maryam Channa,no vouchers,0,0,0,0
+JAM,10747,Moiz Mangi,missed November,1,3800,0,3800
+JAM,10748,Arsalan Syed,part paid,4,56700,6900,49800
+JAM,10749,Zohaib Rajput,cancelled receipt,4,23400,23400,0
+JAM,10750,Fahad Siddiqui,part paid,1,9500,4200,5300
+JAM,10751,Laiba Chandio,up to date,4,17900,17900,0
+JAM,10752,Aleena Jatoi,no vouchers,0,0,0,0
+JAM,10753,Aiza Abbasi,up to date,1,6300,6300,0
+JAM,10754,Rehan Mangi,missed November,4,26400,21300,5100
+JAM,10755,Maryam Shaikh,missed November,4,27700,22600,5100
+JAM,10756,Bushra Khan,missed November,4,23900,19500,4400
+JAM,10757,Kinza Syed,up to date,4,14000,14000,0
+JAM,10758,Anas Kazmi,paid at once,4,29500,29500,0
+JAM,10759,Faizan Abbasi,missed November,4,39400,34800,4600
+JAM,10760,Fahad Khan,up to date,4,27700,27700,0
+JAM,10761,Iqra Bhutto,missed November,4,20700,16900,3800
+JAM,10762,Inaya Shaikh,no vouchers,0,0,0,0
+JAM,10763,Usman Memon,behind,4,28300,11200,17100
+JAM,10764,Noor Malik,missed November,2,11000,5500,5500
+JAM,10765,Aiza Kazmi,missed November,4,17800,14600,3200
+JAM,10766,Ayesha Shaikh,part paid,4,18100,3100,15000
+JAM,10767,Amna Soomro,up to date,4,23800,23800,0
+JAM,10768,Maryam Hashmi,behind,2,20000,10000,10000
+JAM,10769,Aleena Mangi,up to date,4,20500,20500,0
+JAM,10770,Hamza Baloch,part paid,4,20300,11900,8400
+JAM,10771,Sameer Malik,up to date,4,39100,39100,0
+JAM,10772,Huzaifa Kazmi,up to date,4,40900,40900,0
+JAM,10773,Aiza Jatoi,up to date,4,30000,30000,0
+JAM,10774,Arham Soomro,up to date,4,35300,35300,0
+JAM,10775,Fahad Hashmi,part paid,4,20300,13200,7100
+JAM,10776,Asad Abbasi,behind,4,22800,0,22800
+JAM,10777,Inaya Kazmi,advance,4,34700,41500,-6800
+JAM,10778,Saad Junejo,behind,4,27000,0,27000
+JAM,10779,Mahnoor Mirza,up to date,4,18100,18100,0
+JAM,10780,Noman Pathan,missed November,4,31900,25800,6100
+JAM,10781,Hassan Soomro,missed November,4,19700,16100,3600
+JAM,10782,Shayan Hashmi,cancelled receipt,4,23200,23200,0
+JAM,10783,Hareem Butt,behind,4,37300,23200,14100
+JAM,10784,Mariam Chandio,part paid,4,16200,9000,7200
+JAM,10785,Dua Talpur,advance,4,29900,41100,-11200
+JAM,10786,Mustafa Talpur,up to date,4,26400,26400,0
+JAM,10787,Arham Arain,up to date,4,37200,37200,0
+JAM,10788,Muskan Bhutto,behind,4,23200,10300,12900
+JAM,10789,Hamza Mangi,up to date,4,31600,31600,0
+JAM,10790,Taha Arain,missed November,4,46100,40200,5900
+JAM,10791,Mariam Soomro,missed November,4,20900,18500,2400
+JAM,10792,Iqra Malik,up to date,4,18200,18200,0
+JAM,10793,Ayesha Syed,up to date,4,18700,18700,0
+JAM,10794,Owais Shaikh,up to date,4,35800,35800,0
+JAM,10795,Minahil Jatoi,advance,4,22500,26600,-4100
+JAM,10796,Adeel Talpur,up to date,3,15600,15600,0
+JAM,10797,Anas Channa,behind,4,32700,13800,18900
+JAM,10798,Zain Ansari,part paid,4,30700,21700,9000
+JAM,10799,Mustafa Soomro,behind,4,26100,0,26100
+JAM,10800,Adeel Jatoi,part paid,4,17400,5500,11900
+JAM,10801,Ayaan Laghari,up to date,4,33500,33500,0
+JAM,10802,Noor Laghari,behind,4,46000,0,46000
+JAM,10803,Asad Baloch,missed November,4,32800,26300,6500
+JAM,10804,Shahzaib Khan,part paid,4,24000,11400,12600
+JAM,10805,Shahzaib Laghari,up to date,4,41500,41500,0
+JAM,10806,Ibrahim Channa,part paid,4,28500,13000,15500
+JAM,10807,Zainab Baloch,up to date,4,22800,22800,0
+JAM,10808,Alishba Mirza,advance,4,26000,31000,-5000
+JAM,10809,Bushra Rajput,behind,4,38400,14700,23700
+JAM,10810,Daniyal Talpur,missed November,4,24400,19800,4600
+JAM,10811,Inaya Jatoi,part paid,4,28200,16600,11600
+JAM,10812,Fiza Butt,paid at once,4,30700,30700,0
+JAM,10813,Ibrahim Pathan,up to date,4,26900,26900,0
+JAM,10814,Adeel Channa,up to date,4,15800,15800,0
+JAM,10815,Sohail Chandio,behind,4,18300,0,18300
+JAM,10816,Mustafa Talpur,up to date,4,27900,27900,0
+JAM,10817,Alishba Mangi,behind,4,28600,0,28600
+JAM,10818,Adeel Abbasi,missed November,4,16800,14300,2500
+JAM,10819,Anaya Hashmi,up to date,4,29500,29500,0
+JAM,10820,Talha Junejo,part paid,1,7500,4600,2900
+JAM,10821,Zainab Channa,up to date,4,32300,32300,0
+JAM,10822,Ahmed Abbasi,behind,4,43500,16500,27000
+JAM,10823,Adeel Abbasi,paid at once,4,28900,28900,0
+JAM,10824,Laiba Syed,up to date,4,28800,28800,0
+JAM,10825,Hafsa Baloch,up to date,4,39800,39800,0
+JAM,10826,Bushra Chandio,missed November,4,23600,19200,4400
+JAM,10827,Amna Jatoi,up to date,3,28500,28500,0
+JAM,10828,Aiza Qureshi,behind,4,26000,11000,15000
+JAM,10829,Muneeb Mirza,missed November,4,32400,25800,6600
+JAM,10830,Daniyal Arain,behind,4,26100,11400,14700
+JAM,10831,Bilal Baloch,missed November,4,24200,19800,4400
+JAM,10832,Adeel Kazmi,up to date,2,9000,9000,0
+JAM,10833,Inaya Junejo,up to date,4,29700,29700,0
+JAM,10834,Asad Pathan,behind,2,8000,4000,4000
+JAM,10835,Noman Abbasi,up to date,4,26200,26200,0
+JAM,10836,Anum Hashmi,missed November,4,19200,15900,3300
+JAM,10837,Shayan Mirza,part paid,4,28700,15300,13400
+JAM,10838,Haris Kazmi,up to date,4,37000,37000,0
+JAM,10839,Eman Arain,up to date,4,19700,19700,0
+JAM,10840,Shayan Talpur,up to date,4,37500,37500,0
+JAM,10841,Faizan Chandio,behind,4,24500,11000,13500
+JAM,10842,Daniyal Siddiqui,missed November,4,36000,28500,7500
+JAM,10843,Usman Arain,up to date,4,36400,36400,0
+JAM,10844,Nimra Malik,up to date,4,17200,17200,0
+JAM,10845,Ibrahim Siddiqui,advance,4,32800,39500,-6700
+JAM,10846,Amna Junejo,up to date,4,33500,33500,0
+JAM,10847,Arham Jatoi,discount,4,15200,15200,0
+JAM,10848,Sidra Bhutto,missed November,4,46300,36800,9500
+JAM,10849,Kashif Qureshi,behind,4,26200,0,26200
+JAM,10850,Mehwish Channa,up to date,4,25600,25600,0
+JAM,10851,Sohail Ansari,paid at once,4,45900,45900,0
+JAM,10852,Anum Shaikh,paid at once,4,27200,27200,0
+JAM,10853,Alishba Malik,behind,4,20000,9500,10500
+JAM,10854,Hassan Baloch,up to date,4,41300,41300,0
+JAM,10855,Talha Malik,advance,4,19200,22500,-3300
+JAM,10856,Moiz Khan,part paid,4,32700,17600,15100
+JAM,10857,Noman Malik,up to date,1,9800,9800,0
+JAM,10858,Faizan Bhutto,up to date,4,28700,28700,0
+JAM,10859,Aleena Laghari,paid at once,4,36500,36500,0
+JAM,10860,Arham Mangi,part paid,4,28600,20100,8500
+JAM,10861,Mahnoor Shaikh,advance,4,23700,28000,-4300
+JAM,10862,Muneeb Mangi,up to date,4,39700,39700,0
+JAM,10863,Fatima Channa,behind,4,14600,0,14600
+JAM,10864,Abdullah Abbasi,behind,4,26100,0,26100
+JAM,10865,Sundas Baloch,up to date,4,38500,38500,0
+JAM,10866,Minahil Mirza,paid extra,2,12300,13300,-1000
+JAM,10867,Fatima Laghari,missed November,4,17000,14000,3000
+JAM,10868,Amna Mangi,up to date,4,43600,43600,0
+JAM,10869,Mehwish Qureshi,missed November,4,15700,13100,2600
+JAM,10870,Rida Mangi,up to date,4,33100,33100,0
+JAM,10871,Tooba Shaikh,missed November,4,34000,27500,6500
+JAM,10872,Nimra Rajput,up to date,4,33500,33500,0
+JAM,10873,Hamza Ansari,up to date,4,17400,17400,0
+JAM,10874,Shahzaib Chandio,behind,4,39400,0,39400
+JAM,10875,Arham Chandio,up to date,4,29900,29900,0
+JAM,10876,Junaid Abbasi,up to date,1,5700,5700,0
+JAM,10877,Zain Hashmi,up to date,4,17800,17800,0
+JAM,10878,Shayan Mirza,up to date,4,18900,18900,0
+JAM,10879,Minahil Abbasi,up to date,4,51300,51300,0
+JAM,10880,Hira Butt,up to date,4,39700,39700,0
+JAM,10881,Huzaifa Siddiqui,up to date,4,35100,35100,0
+JAM,10882,Maryam Khan,up to date,4,22400,22400,0
+JAM,10883,Asad Mirza,up to date,4,25300,25300,0
+JAM,10884,Kinza Baloch,up to date,4,26100,26100,0
+JAM,10885,Amna Siddiqui,up to date,4,22400,22400,0
+JAM,10886,Hafsa Channa,missed November,4,35500,28500,7000
+JAM,10887,Amna Rajput,up to date,4,27500,27500,0
+JAM,10888,Talha Talpur,up to date,4,17800,17800,0
+JAM,10889,Noman Siddiqui,up to date,4,36800,36800,0
+JAM,10890,Abdullah Channa,paid at once,4,42200,42200,0
+JAM,10891,Ali Malik,part paid,3,19500,8200,11300
+JAM,10892,Hania Arain,up to date,3,12900,12900,0
+JAM,10893,Bushra Bhutto,up to date,4,33800,33800,0
+JAM,10894,Areeba Shaikh,missed November,1,6000,0,6000
+JAM,10895,Shahzaib Junejo,behind,4,21500,0,21500
+JAM,10896,Junaid Baloch,up to date,4,21400,21400,0
+JAM,10897,Saad Shaikh,up to date,4,31300,31300,0
+JAM,10898,Kashif Abbasi,discount,2,14800,14800,0
+JAM,10899,Arham Syed,up to date,4,10400,10400,0
+JAM,10900,Iqra Channa,part paid,4,17400,0,17400
+JAM,10901,Faizan Khan,up to date,4,27900,27900,0
+JAM,10902,Laiba Arain,missed November,4,24500,20000,4500
+JAM,10903,Ibrahim Pathan,missed November,4,17300,14300,3000
+JAM,10904,Fiza Siddiqui,behind,4,29000,0,29000
+JAM,10905,Rayyan Syed,behind,4,20800,9700,11100
+JAM,10906,Rayyan Channa,behind,4,14200,0,14200
+JAM,10907,Aiza Malik,up to date,4,24200,24200,0
+JAM,10908,Inaya Arain,up to date,4,46000,46000,0
+JAM,10909,Haris Abbasi,up to date,4,28500,28500,0
+JAM,10910,Fatima Khan,up to date,4,27800,27800,0
+JAM,10911,Hussain Syed,paid at once,4,23200,23200,0
+JAM,10912,Hareem Arain,discount,4,25100,25100,0
+JAM,10913,Hira Mirza,up to date,2,10400,10400,0
+JAM,10914,Kashif Abbasi,paid extra,4,32400,33400,-1000
+JAM,10915,Waleed Butt,missed November,4,26100,21200,4900
+JAM,10916,Anaya Abbasi,part paid,4,24400,17100,7300
+JAM,10917,Zohaib Channa,advance,4,25500,30500,-5000
+JAM,10918,Kashif Shaikh,up to date,4,33300,33300,0
+JAM,10919,Ibrahim Mirza,up to date,4,29300,29300,0
+JAM,10920,Hussain Soomro,up to date,4,27800,27800,0
+JAM,10921,Shayan Mirza,discount,4,28400,28400,0
+JAM,10922,Maryam Shaikh,missed November,4,33900,27000,6900
+JAM,10923,Asad Channa,part paid,4,20700,10100,10600
+JAM,10924,Arsalan Syed,part paid,4,22400,6700,15700
+JAM,10925,Areeba Baloch,part paid,4,26900,10400,16500
+JAM,10926,Ayesha Khan,part paid,4,23600,15000,8600
+JAM,10927,Zain Abbasi,up to date,4,43900,43900,0
+JAM,10928,Zainab Shaikh,paid at once,4,24000,24000,0
+JAM,10929,Aleena Shaikh,up to date,4,37600,37600,0
+JAM,10930,Rida Kazmi,missed November,2,20000,10000,10000
+JAM,10931,Ali Laghari,missed November,2,12600,6300,6300
+JAM,10932,Imran Arain,up to date,1,3800,3800,0
+JAM,10933,Iqra Malik,advance,4,29300,40700,-11400
+JAM,10934,Hussain Abbasi,part paid,4,40500,25800,14700
+JAM,10935,Hareem Hashmi,discount,4,27200,27200,0
+JAM,10936,Sundas Hashmi,up to date,4,19840,19840,0
+JAM,10937,Anas Laghari,behind,4,21900,9600,12300
+JAM,10938,Minahil Baloch,up to date,4,29000,29000,0
+JAM,10939,Muskan Malik,up to date,3,16500,16500,0
+JAM,10940,Asad Arain,missed November,4,21100,17200,3900
+JAM,10941,Minahil Chandio,advance,4,22400,30600,-8200
+JAM,10942,Bushra Junejo,up to date,4,17700,17700,0
+JAM,10943,Daniyal Channa,up to date,4,16500,16500,0
+JAM,10944,Abdullah Talpur,up to date,4,26900,26900,0
+JAM,10945,Fiza Bhutto,up to date,2,11000,11000,0
+JAM,10946,Haris Shaikh,no vouchers,0,0,0,0
+JAM,10947,Sidra Pathan,up to date,4,16100,16100,0
+JAM,10948,Iqra Talpur,behind,4,45500,0,45500
+JAM,10949,Sameer Arain,up to date,4,14200,14200,0
+JAM,10950,Faizan Hashmi,missed November,2,11400,5700,5700
+JAM,10951,Noman Abbasi,behind,4,27700,11800,15900
+JAM,10952,Junaid Syed,paid at once,4,18600,18600,0
+JAM,10953,Junaid Abbasi,discount,4,33600,33600,0
+JAM,10954,Mahnoor Chandio,up to date,4,25560,25560,0
+JAM,10955,Mehwish Abbasi,up to date,4,43800,43800,0
+JAM,10956,Zainab Soomro,up to date,4,25400,25400,0
+JAM,10957,Maryam Qureshi,up to date,4,20340,20340,0
+JAM,10958,Nimra Bhutto,missed November,4,19000,15700,3300
+JAM,10959,Mahnoor Kazmi,part paid,4,26600,12800,13800
+JAM,10960,Arsalan Talpur,up to date,4,47800,47800,0
+JAM,10961,Shayan Butt,part paid,4,19400,9800,9600
+JAM,10962,Arsalan Arain,advance,4,25200,34800,-9600
+JAM,10963,Hania Rajput,paid at once,4,22500,22500,0
+JAM,10964,Shahzaib Kazmi,up to date,4,40400,40400,0
+JAM,10965,Sameer Syed,up to date,4,33000,33000,0
+JAM,10966,Fahad Kazmi,part paid,4,30400,7700,22700
+JAM,10967,Owais Laghari,up to date,4,25100,25100,0
+JAM,10968,Kinza Rajput,up to date,4,28100,28100,0
+JAM,10969,Ali Syed,up to date,4,31500,31500,0
+JAM,10970,Alishba Hashmi,up to date,3,16800,16800,0
+JAM,10971,Rayyan Jatoi,up to date,4,31700,31700,0
+JAM,10972,Saad Shaikh,up to date,4,32300,32300,0
+JAM,10973,Laiba Shaikh,part paid,3,22500,14200,8300
+JAM,10974,Hassan Kazmi,behind,4,23200,10300,12900
+JAM,10975,Zain Syed,advance,4,17400,20500,-3100
+JAM,10976,Daniyal Jatoi,part paid,4,33300,21400,11900
+JAM,10977,Rayyan Talpur,up to date,4,14600,14600,0
+JAM,10978,Moiz Channa,behind,4,40700,15800,24900
+JAM,10979,Ahmed Kazmi,up to date,3,4000,4000,0
+JAM,10980,Eman Kazmi,missed November,4,31400,25300,6100
+JAM,10981,Muneeb Channa,part paid,4,31500,11400,20100
+JAM,10982,Dua Khan,up to date,4,57700,57700,0
+JAM,10983,Amna Syed,up to date,4,22400,22400,0
+JAM,10984,Sameer Butt,no vouchers,0,0,0,0
+JAM,10985,Maryam Soomro,up to date,4,22600,22600,0
+JAM,10986,Laiba Kazmi,paid extra,4,47700,48700,-1000
+JAM,10987,Noor Talpur,part paid,4,33400,13100,20300
+JAM,10988,Hamza Laghari,no vouchers,0,0,0,0
+JAM,10989,Aiza Pathan,discount,4,26300,26300,0
+JAM,10990,Shayan Junejo,part paid,4,35500,18500,17000
+JAM,10991,Sidra Memon,up to date,4,23200,23200,0
+JAM,10992,Saad Hashmi,paid at once,4,15300,15300,0
+JAM,10993,Daniyal Butt,missed November,3,21000,15000,6000
+JAM,10994,Ayaan Arain,advance,4,36900,44500,-7600
+JAM,10995,Minahil Mangi,paid at once,3,12000,12000,0
+JAM,10996,Minahil Baloch,up to date,4,24800,24800,0
+JAM,10997,Khadija Chandio,up to date,4,34200,34200,0
+JAM,10998,Sidra Malik,advance,4,33600,40500,-6900
+JAM,10999,Aiza Chandio,up to date,4,32000,32000,0
+JAM,11000,Alishba Junejo,up to date,4,32700,32700,0
+JAM,11001,Shayan Bhutto,behind,4,41800,0,41800
+JAM,11002,Mehwish Abbasi,no vouchers,0,0,0,0
+JAM,11003,Alishba Talpur,missed November,4,28200,22900,5300
+JAM,11004,Mehwish Jatoi,advance,4,32200,38500,-6300
+JAM,11005,Noman Rajput,up to date,2,20700,20700,0
+JAM,11006,Rabia Syed,up to date,4,21000,21000,0
+JAM,11007,Areeba Arain,up to date,4,15000,15000,0
+JAM,11008,Ayaan Siddiqui,behind,4,20800,0,20800
+JAM,11009,Amna Baloch,part paid,4,23600,7000,16600
+JAM,11010,Zain Kazmi,up to date,4,20700,20700,0
+JAM,11011,Kinza Chandio,no vouchers,0,0,0,0
+JAM,11012,Ayaan Jatoi,up to date,4,29000,29000,0
+JAM,11013,Mustafa Mangi,up to date,4,24000,24000,0
+JAM,11014,Ali Laghari,up to date,4,34300,34300,0
+JAM,11015,Sundas Khan,up to date,4,14200,14200,0
+JAM,11016,Mustafa Qureshi,up to date,4,40800,40800,0
+JAM,11017,Nimra Qureshi,part paid,4,32400,7400,25000
+JAM,11018,Fatima Chandio,up to date,4,39600,39600,0
+JAM,11019,Waleed Siddiqui,missed November,4,18900,15500,3400
+JAM,11020,Fahad Siddiqui,up to date,4,24000,24000,0
+JAM,11021,Daniyal Channa,part paid,4,18400,9800,8600
+JAM,11022,Rabia Mirza,behind,4,34500,13500,21000
+JAM,11023,Sundas Ansari,up to date,4,34500,34500,0
+JAM,11024,Ayaan Mirza,paid at once,4,40100,40100,0
+JAM,11025,Junaid Bhutto,up to date,4,23200,23200,0
+JAM,11026,Junaid Rajput,missed November,4,29800,24300,5500
+JAM,11027,Anaya Mangi,up to date,4,44100,44100,0
+JAM,11028,Aleena Talpur,behind,4,31100,0,31100
+JAM,11029,Aiza Arain,advance,4,35500,42500,-7000
+JAM,11030,Ibrahim Talpur,advance,4,29700,41900,-12200
+JAM,11031,Arsalan Laghari,behind,4,23000,0,23000
+JAM,11032,Imran Abbasi,up to date,4,28200,28200,0
+JAM,11033,Usman Ansari,up to date,4,24500,24500,0
+JAM,11034,Hania Pathan,up to date,1,3500,3500,0
+JAM,11035,Huzaifa Mangi,behind,4,32300,13700,18600
+JAM,11036,Iqra Siddiqui,up to date,4,23700,23700,0
+JAM,11037,Rayyan Soomro,up to date,4,28400,28400,0
+JAM,11038,Rayyan Mangi,part paid,4,30200,14400,15800
+JAM,11039,Muneeb Qureshi,up to date,3,15600,15600,0
+JAM,11040,Ayaan Abbasi,up to date,4,25400,25400,0
+JAM,11041,Bushra Siddiqui,part paid,4,38400,16500,21900
+JAM,11042,Faizan Mirza,up to date,4,19000,19000,0
+JAM,11043,Laiba Bhutto,up to date,4,32500,32500,0
+JAM,11044,Aiza Arain,up to date,4,21100,21100,0
+JAM,11045,Taha Mirza,part paid,4,31800,14900,16900
+JAM,11046,Sundas Butt,advance,4,26400,31300,-4900
+JAM,11047,Talha Shaikh,up to date,4,38800,38800,0
+JAM,11048,Muneeb Arain,part paid,4,15900,7900,8000
+JAM,11049,Rehan Khan,up to date,4,31700,31700,0
+JAM,11050,Hafsa Chandio,up to date,4,22700,22700,0
+JAM,11051,Sameer Syed,missed November,4,31400,25500,5900
+JAM,11052,Zoya Laghari,missed November,4,29800,24100,5700
+JAM,11053,Bilal Bhutto,part paid,4,38300,8500,29800
+JAM,11054,Junaid Memon,up to date,1,9000,9000,0
+JAM,11055,Faizan Malik,part paid,4,28700,9800,18900
+JAM,11056,Hafsa Siddiqui,up to date,4,37200,37200,0
+JAM,11057,Talha Memon,up to date,1,6500,6500,0
+JAM,11058,Sidra Mirza,no vouchers,0,0,0,0
+JAM,11059,Rehan Ansari,paid at once,4,23700,23700,0
+JAM,11060,Mehwish Talpur,up to date,4,22700,22700,0
+JAM,11061,Dua Talpur,missed November,4,34800,28100,6700
+JAM,11062,Ayaan Ansari,up to date,4,13400,13400,0
+JAM,11063,Sana Mirza,behind,2,10400,0,10400
+JAM,11064,Arham Syed,up to date,4,32500,32500,0
+JAM,11065,Haris Channa,up to date,4,32200,32200,0
+JAM,11066,Hamza Siddiqui,advance,4,39000,49600,-10600
+JAM,11067,Minahil Bhutto,behind,4,43300,0,43300
+JAM,11068,Zain Jatoi,up to date,1,7500,7500,0
+JAM,11069,Eman Rajput,missed November,4,29300,23600,5700
+JAM,11070,Noor Junejo,missed November,4,47200,37400,9800
+JAM,11071,Aiza Soomro,missed November,4,17700,14600,3100
+JAM,11072,Maryam Syed,part paid,4,27400,16100,11300
+JAM,11073,Arsalan Channa,up to date,4,33900,33900,0
+JAM,11074,Daniyal Bhutto,up to date,4,26500,26500,0
+JAM,11075,Aiza Ansari,up to date,4,28500,28500,0
+JAM,11076,Sundas Ansari,up to date,4,26800,26800,0
+JAM,11077,Sidra Chandio,no vouchers,0,0,0,0
+JAM,11078,Ayaan Baloch,up to date,4,16600,16600,0
+JAM,11079,Zoya Abbasi,up to date,1,7300,7300,0
+JAM,11080,Minahil Chandio,cancelled receipt,4,52000,52000,0
+JAM,11081,Shayan Talpur,up to date,4,35900,35900,0
+JAM,11082,Eman Hashmi,up to date,4,34200,34200,0
+JAM,11083,Rehan Memon,behind,4,43900,16600,27300
+JAM,11084,Asad Syed,behind,4,17100,0,17100
+JAM,11085,Hussain Mangi,advance,4,16700,22300,-5600
+JAM,11086,Nimra Pathan,up to date,4,23000,23000,0
+JAM,11087,Hamza Soomro,up to date,4,19400,19400,0
+JAM,11088,Waleed Siddiqui,advance,4,30700,37000,-6300
+JAM,11089,Hussain Kazmi,up to date,4,25900,25900,0
+JAM,11090,Hira Ansari,part paid,4,25200,11800,13400
+JAM,11091,Mariam Chandio,missed November,4,19500,16000,3500
+JAM,11092,Aleena Mirza,up to date,4,21900,21900,0
+JAM,11093,Arham Channa,up to date,4,20200,20200,0
+JAM,11094,Hassan Siddiqui,up to date,4,31100,31100,0
+JAM,11095,Mariam Kazmi,missed November,4,16200,13600,2600
+JAM,11096,Hareem Mangi,up to date,2,12600,12600,0
+JAM,11097,Maryam Abbasi,up to date,4,18100,18100,0
+JAM,11098,Aiza Shaikh,up to date,4,28000,28000,0
+JAM,11099,Kashif Arain,part paid,4,22800,7700,15100
+JAM,11100,Rabia Junejo,up to date,4,38000,38000,0
+JAM,11101,Hafsa Kazmi,up to date,4,26000,26000,0
+JAM,11102,Hareem Ansari,up to date,4,36000,36000,0
+JAM,11103,Waleed Mangi,up to date,4,14900,14900,0
+JAM,11104,Fiza Rajput,advance,4,15300,20300,-5000
+JAM,11105,Junaid Junejo,missed November,1,8000,0,8000
+JAM,11106,Fahad Jatoi,up to date,4,30200,30200,0
+JAM,11107,Mariam Mirza,missed November,4,41900,33300,8600
+JAM,11108,Faizan Junejo,part paid,4,27000,10900,16100
+JAM,11109,Noor Talpur,part paid,4,40100,20300,19800
+JAM,11110,Ali Rajput,up to date,4,25900,25900,0
+JAM,11111,Minahil Talpur,behind,4,20000,9500,10500
+JAM,11112,Ayaan Jatoi,advance,4,34800,41500,-6700
+JAM,11113,Mahnoor Shaikh,part paid,4,18200,11900,6300
+JAM,11114,Sohail Chandio,up to date,4,33300,33300,0
+JAM,11115,Javeria Qureshi,missed November,4,26100,21200,4900
+JAM,11116,Mehwish Mangi,paid at once,4,15400,15400,0
+JAM,11117,Moiz Mirza,up to date,4,31800,31800,0
+JAM,11118,Arham Arain,missed November,4,25300,20600,4700
+JAM,11119,Hussain Junejo,up to date,4,25800,25800,0
+JAM,11120,Minahil Arain,up to date,4,46700,46700,0
+JAM,11121,Khadija Rajput,up to date,4,47200,47200,0
+JAM,11122,Alishba Abbasi,part paid,1,4000,0,4000
+JAM,11123,Sohail Channa,part paid,4,34500,16900,17600
+JAM,11124,Amna Malik,paid at once,4,26900,26900,0
+JAM,11125,Shahzaib Arain,behind,4,37600,0,37600
+JAM,11126,Anaya Baloch,up to date,2,17000,17000,0
+JAM,11127,Zohaib Pathan,up to date,4,14900,14900,0
+JAM,11128,Hafsa Junejo,no vouchers,0,0,0,0
+JAM,11129,Hira Syed,missed November,4,26100,21200,4900
+JAM,11130,Hafsa Soomro,up to date,4,25600,25600,0
+JAM,11131,Javeria Malik,advance,4,42200,51000,-8800
+JAM,11132,Aiza Kazmi,discount,3,18100,18100,0
+JAM,11133,Sidra Laghari,advance,4,35900,49700,-13800
+JAM,11134,Ibrahim Butt,up to date,4,8000,8000,0
+JAM,11135,Sundas Mirza,up to date,4,30100,30100,0
+JAM,11136,Talha Butt,behind,4,30300,13200,17100
+JAM,11137,Shayan Malik,up to date,2,8600,8600,0
+JAM,11138,Mehwish Talpur,up to date,1,6300,6300,0
+JAM,11139,Ahmed Siddiqui,behind,4,46200,0,46200
+JAM,11140,Mustafa Abbasi,part paid,4,23700,9800,13900
+JAM,11141,Imran Jatoi,up to date,4,29800,29800,0
+JAM,11142,Owais Laghari,missed November,4,27100,21900,5200
+JAM,11143,Huzaifa Talpur,up to date,4,18600,18600,0
+JAM,11144,Anas Jatoi,up to date,4,28500,28500,0
+JAM,11145,Mahnoor Chandio,discount,4,25700,25700,0
+JAM,11146,Nimra Abbasi,up to date,4,27300,27300,0
+JAM,11147,Aleena Hashmi,behind,3,12900,0,12900
+JAM,11148,Rida Baloch,up to date,4,40100,40100,0
+JAM,11149,Huzaifa Arain,up to date,4,44500,44500,0
+JAM,11150,Mustafa Baloch,behind,1,8500,0,8500
+JAM,11151,Muskan Abbasi,up to date,4,28100,28100,0
+JAM,11152,Waleed Rajput,missed November,4,32900,28500,4400
+JAM,11153,Haris Pathan,up to date,4,19700,19700,0
+JAM,11154,Aiza Talpur,cancelled receipt,4,16880,16880,0
+JAM,11155,Sameer Memon,up to date,4,32300,32300,0
+JAM,11156,Mehwish Channa,behind,4,16600,0,16600
+JAM,11157,Eman Laghari,part paid,4,19900,5300,14600
+JAM,11158,Nimra Abbasi,up to date,4,25300,25300,0
+JAM,11159,Aiza Abbasi,up to date,4,23700,23700,0
+JAM,11160,Areeba Hashmi,paid at once,4,34300,34300,0
+JAM,11161,Sundas Ansari,up to date,4,24000,24000,0
+JAM,11162,Daniyal Jatoi,no vouchers,0,0,0,0
+JAM,11163,Muneeb Ansari,part paid,2,12600,8800,3800
+JAM,11164,Junaid Soomro,up to date,4,17400,17400,0
+JAM,11165,Aleena Butt,paid at once,4,39700,39700,0
+JAM,11166,Saba Mangi,up to date,4,20300,20300,0
+JAM,11167,Khadija Memon,up to date,2,13000,13000,0
+JAM,11168,Hafsa Butt,up to date,4,37000,37000,0
+JAM,11169,Iqra Butt,advance,4,21500,25500,-4000
+JAM,11170,Abdullah Hashmi,behind,4,35600,14900,20700
+JAM,11171,Mustafa Channa,missed November,4,37600,32900,4700
+JAM,11172,Eman Chandio,up to date,4,18500,18500,0
+JAM,11173,Hamza Hashmi,advance,4,17800,21000,-3200
+JAM,11174,Rehan Kazmi,missed November,4,31000,25000,6000
+JAM,11175,Saad Syed,up to date,4,32200,32200,0
+JAM,11176,Hamza Abbasi,missed November,4,35300,30600,4700
+JAM,11177,Adeel Malik,up to date,4,8000,8000,0
+JAM,11178,Usman Butt,up to date,2,7600,7600,0
+JAM,11179,Sundas Talpur,up to date,4,36700,36700,0
+JAM,11180,Arsalan Hashmi,up to date,4,24200,24200,0
+JAM,11181,Shahzaib Chandio,up to date,4,27600,27600,0
+JAM,11182,Bushra Chandio,part paid,4,28500,18900,9600
+JAM,11183,Ahmed Butt,cancelled receipt,4,26400,26400,0
+JAM,11184,Arham Butt,up to date,4,47700,47700,0
+JAM,11185,Hafsa Abbasi,part paid,4,24000,9900,14100
+JAM,11186,Bilal Channa,paid at once,4,33300,33300,0
+JAM,11187,Rehan Soomro,up to date,4,36800,36800,0
+JAM,11188,Anaya Malik,up to date,4,29300,29300,0
+JAM,11189,Hassan Laghari,up to date,4,31500,31500,0
+JAM,11190,Tooba Hashmi,up to date,4,29800,29800,0
+JAM,11191,Rehan Khan,part paid,4,42700,20500,22200
+JAM,11192,Adeel Talpur,up to date,4,27800,27800,0
+JAM,11193,Saad Kazmi,part paid,4,29400,7400,22000
+JAM,11194,Haris Junejo,discount,4,14400,14400,0
+JAM,11195,Shahzaib Chandio,up to date,3,19500,19500,0
+JAM,11196,Anaya Siddiqui,up to date,4,37000,37000,0
+JAM,11197,Adeel Bhutto,advance,4,24400,29000,-4600
+JAM,11198,Rida Memon,missed November,4,29500,24000,5500
+JAM,11199,Rayyan Ansari,up to date,4,26700,26700,0
+JAM,11200,Muneeb Baloch,paid at once,4,21500,21500,0
+JAM,11201,Zoya Chandio,part paid,4,18700,4800,13900
+JAM,11202,Adeel Memon,cancelled receipt,4,31500,31500,0
+JAM,11203,Rehan Qureshi,behind,4,36600,15900,20700
+JAM,11204,Hussain Ansari,up to date,3,15600,15600,0
+JAM,11205,Hassan Laghari,missed November,4,44200,37900,6300
+JAM,11206,Mehwish Siddiqui,part paid,4,38500,15800,22700
+JAM,11207,Asad Channa,up to date,4,20700,20700,0
+JAM,11208,Hafsa Khan,up to date,4,25500,25500,0
+JAM,11209,Areeba Talpur,behind,1,5450,0,5450
+JAM,11210,Imran Soomro,part paid,4,35500,13000,22500
+JAM,11211,Nimra Syed,behind,4,43600,16900,26700
+JAM,11212,Shayan Junejo,part paid,4,17400,8500,8900
+JAM,11213,Nimra Shaikh,up to date,2,13000,13000,0
+JAM,11214,Aleena Memon,cancelled receipt,4,35500,35500,0
+JAM,11215,Imran Ansari,missed November,4,17100,14200,2900
+JAM,11216,Tooba Abbasi,up to date,4,34300,34300,0
+JAM,11217,Faizan Shaikh,up to date,4,31400,31400,0
+JAM,11218,Asad Hashmi,missed November,4,43400,37300,6100
+JAM,11219,Mehwish Mirza,missed November,4,46800,38300,8500
+JAM,11220,Rayyan Mirza,part paid,3,19500,14500,5000
+JAM,11221,Anum Channa,up to date,4,39100,39100,0
+JAM,11222,Sidra Ansari,up to date,4,30600,30600,0
+JAM,11223,Fiza Jatoi,part paid,4,42700,17800,24900
+JAM,11224,Hira Jatoi,advance,4,41700,50500,-8800
+JAM,11225,Mustafa Shaikh,discount,4,28300,28300,0
+JAM,11226,Maryam Mirza,behind,4,28200,0,28200
+JAM,11227,Hafsa Rajput,up to date,4,34100,34100,0
+JAM,11228,Abdullah Siddiqui,behind,4,14500,7600,6900
+JAM,11229,Nimra Mirza,part paid,4,51200,25500,25700
+JAM,11230,Abdullah Mangi,up to date,4,57300,57300,0
+JAM,11231,Rabia Qureshi,part paid,4,27900,15000,12900
+JAM,11232,Saba Laghari,up to date,4,36000,36000,0
+JAM,11233,Talha Baloch,missed November,4,28500,22700,5800
+JAM,11234,Hamza Siddiqui,up to date,4,5500,5500,0
+JAM,11235,Daniyal Rajput,paid at once,4,39800,39800,0
+JAM,11236,Anaya Abbasi,part paid,3,24000,7800,16200
+JAM,11237,Huzaifa Abbasi,up to date,4,24700,24700,0
+JAM,11238,Moiz Arain,up to date,1,4300,4300,0
+JAM,11239,Dua Pathan,no vouchers,0,0,0,0
+JAM,11240,Bushra Rajput,up to date,4,35600,35600,0
+JAM,11241,Zain Syed,part paid,4,36400,6800,29600
+JAM,11242,Ali Baloch,advance,4,14720,17150,-2430
+JAM,11243,Hira Chandio,part paid,4,30300,22500,7800
+JAM,11244,Waleed Mangi,missed November,4,24300,20000,4300
+JAM,11245,Alishba Syed,up to date,4,30500,30500,0
+JAM,11246,Sidra Khan,missed November,4,40500,32200,8300
+JAM,11247,Rayyan Pathan,part paid,4,36600,17800,18800
+JAM,11248,Zohaib Ansari,up to date,4,17000,17000,0
+JAM,11249,Imran Abbasi,behind,4,20300,9800,10500
+JAM,11250,Hafsa Khan,up to date,4,24300,24300,0
+JAM,11251,Muneeb Shaikh,advance,4,21900,30100,-8200
+JAM,11252,Noor Hashmi,part paid,4,34800,16500,18300
+JAM,11253,Arsalan Bhutto,up to date,4,26000,26000,0
+JAM,11254,Noman Jatoi,part paid,4,35300,8200,27100
+JAM,11255,Hussain Mangi,paid extra,4,39400,40400,-1000
+JAM,11256,Waleed Hashmi,up to date,4,19200,19200,0
+JAM,11257,Bilal Shaikh,up to date,4,32200,32200,0
+JAM,11258,Rabia Hashmi,advance,4,30300,41700,-11400
+JAM,11259,Anaya Butt,behind,4,28800,12300,16500
+JAM,11260,Kashif Rajput,up to date,4,46000,46000,0
+JAM,11261,Kinza Arain,up to date,4,32700,32700,0
+JAM,11262,Anaya Bhutto,up to date,2,9300,9300,0
+JAM,11263,Hareem Soomro,advance,4,30400,36500,-6100
+JAM,11264,Minahil Khan,up to date,4,32400,32400,0
+JAM,11265,Mehwish Butt,up to date,4,21900,21900,0
+JAM,11266,Hussain Arain,up to date,4,17700,17700,0
+JAM,11267,Zain Mirza,up to date,4,29500,29500,0
+JAM,11268,Adeel Arain,up to date,4,22400,22400,0
+JAM,11269,Junaid Soomro,up to date,4,15000,15000,0
+JAM,11270,Junaid Ansari,paid at once,4,31100,31100,0
+JAM,11271,Tooba Arain,behind,3,13500,0,13500
+JAM,11272,Anaya Malik,up to date,4,24500,24500,0
+JAM,11273,Usman Mirza,cancelled receipt,4,20200,20200,0
+JAM,11274,Sameer Soomro,up to date,1,7700,7700,0
+JAM,11275,Eman Chandio,up to date,4,28800,28800,0
+JAM,11276,Anum Channa,up to date,1,6500,6500,0
+JAM,11277,Zain Malik,up to date,4,22100,22100,0
+JAM,11278,Haris Baloch,up to date,3,32500,32500,0
+JAM,11279,Anas Chandio,up to date,4,32300,32300,0
+JAM,11280,Arsalan Junejo,up to date,4,25300,25300,0
+JAM,11281,Junaid Mangi,up to date,1,6000,6000,0
+JAM,11282,Fahad Soomro,part paid,4,26200,17700,8500
+JAM,11283,Abdullah Ansari,up to date,4,32500,32500,0
+JAM,11284,Arham Abbasi,missed November,4,40600,32400,8200
+JAM,11285,Mahnoor Soomro,part paid,4,43100,16300,26800
+JAM,11286,Mahnoor Jatoi,up to date,4,35600,35600,0
+JAM,11287,Muneeb Arain,missed November,4,21600,17700,3900
+JAM,11288,Fahad Butt,up to date,4,19200,19200,0
+JAM,11289,Inaya Ansari,missed November,4,34300,27800,6500
+JAM,11290,Bushra Junejo,behind,4,51500,0,51500
+JAM,11291,Shayan Jatoi,up to date,4,34400,34400,0
+JAM,11292,Shayan Junejo,missed November,4,26400,21500,4900
+JAM,11293,Mariam Syed,behind,4,34100,13400,20700
+JAM,11294,Usman Laghari,missed November,4,17500,14500,3000
+JAM,11295,Zohaib Arain,up to date,4,16500,16500,0
+JAM,11296,Hamza Abbasi,behind,4,28000,17500,10500
+JAM,11297,Maryam Memon,up to date,4,21800,21800,0
+JAM,11298,Muskan Mangi,missed November,4,32700,26400,6300
+JAM,11299,Ahmed Rajput,part paid,4,23600,13500,10100
+JAM,11300,Imran Soomro,up to date,4,28000,28000,0
+JAM,11301,Shahzaib Khan,behind,3,15600,5200,10400
+JAM,11302,Rayyan Malik,paid at once,4,14900,14900,0
+JAM,11303,Hareem Channa,up to date,4,30600,30600,0
+JAM,11304,Daniyal Butt,missed November,4,36000,28900,7100
+JAM,11305,Noman Rajput,up to date,4,23600,23600,0
+JAM,11306,Bilal Malik,behind,4,32700,0,32700
+JAM,11307,Shayan Hashmi,missed November,1,8500,0,8500
+JAM,11308,Ibrahim Kazmi,up to date,4,5000,5000,0
+JAM,11309,Anum Qureshi,missed November,4,23500,19200,4300
+JAM,11310,Fahad Qureshi,advance,4,34700,48300,-13600
+JAM,11311,Imran Malik,behind,4,31700,0,31700
+JAM,11312,Usman Arain,part paid,4,33100,18700,14400
+JAM,11313,Noman Butt,behind,4,37200,15300,21900
+JAM,11314,Sohail Syed,missed November,4,28900,23200,5700
+JAM,11315,Noman Memon,up to date,4,38500,38500,0
+JAM,11316,Muskan Soomro,missed November,4,51200,40400,10800
+JAM,11317,Shahzaib Memon,up to date,4,43300,43300,0
+JAM,11318,Bushra Jatoi,up to date,4,32600,32600,0
+JAM,11319,Maryam Qureshi,part paid,4,15800,7200,8600
+JAM,11320,Zain Rajput,up to date,2,8000,8000,0
+JAM,11321,Ibrahim Mirza,no vouchers,0,0,0,0
+JAM,11322,Daniyal Baloch,up to date,4,16500,16500,0
+JAM,11323,Rida Pathan,part paid,4,30600,17300,13300
+JAM,11324,Owais Channa,paid at once,4,41600,41600,0
+JAM,11325,Iqra Hashmi,paid at once,4,30300,30300,0
+JAM,11326,Aiza Junejo,up to date,4,39800,39800,0
+JAM,11327,Rehan Arain,up to date,4,24600,24600,0
+JAM,11328,Javeria Mangi,up to date,4,28100,28100,0
+JAM,11329,Aleena Malik,up to date,4,34900,34900,0
+JAM,11330,Huzaifa Arain,up to date,4,16700,16700,0
+JAM,11331,Sundas Chandio,part paid,4,29460,2400,27060
+JAM,11332,Inaya Pathan,up to date,4,23700,23700,0
+JAM,11333,Areeba Channa,up to date,4,42500,42500,0
+JAM,11334,Anas Qureshi,up to date,4,24300,24300,0
+JAM,11335,Areeba Abbasi,up to date,4,24000,24000,0
+JAM,11336,Zohaib Channa,up to date,4,33200,33200,0
+JAM,11337,Anas Talpur,up to date,4,28000,28000,0
+JAM,11338,Waleed Abbasi,missed November,4,33800,27300,6500
+JAM,11339,Mariam Soomro,up to date,4,44400,44400,0
+JAM,11340,Shayan Laghari,part paid,4,29400,12200,17200
+JAM,11341,Adeel Bhutto,advance,2,13000,19500,-6500
+JAM,11342,Noman Hashmi,missed November,4,16900,14000,2900
+JAM,11343,Mustafa Syed,advance,1,4300,8600,-4300
+JAM,11344,Mariam Pathan,missed November,4,32600,26400,6200
+JAM,11345,Bushra Mangi,missed November,4,33000,26200,6800
+JAM,11346,Waleed Khan,discount,4,37300,37300,0
+JAM,11347,Ali Pathan,behind,4,21500,0,21500
+JAM,11348,Kashif Syed,up to date,4,44200,44200,0
+JAM,11349,Haris Butt,up to date,4,31400,31400,0
+JAM,11350,Muneeb Laghari,part paid,4,29300,13700,15600
+JAM,11351,Hania Chandio,up to date,4,26100,26100,0
+JAM,11352,Tooba Abbasi,behind,4,31500,13500,18000
+JAM,11353,Muskan Khan,up to date,4,28200,28200,0
+JAM,11354,Fiza Arain,behind,4,17100,8400,8700
+JAM,11355,Sidra Channa,up to date,3,10500,10500,0
+JAM,11356,Arsalan Talpur,part paid,4,39400,15800,23600
+JAM,11357,Zain Soomro,behind,4,19500,0,19500
+JAM,11358,Hareem Malik,cancelled receipt,4,33900,33900,0
+JAM,11359,Muneeb Shaikh,up to date,4,38300,38300,0
+JAM,11360,Zohaib Talpur,advance,4,17100,20000,-2900
+JAM,11361,Abdullah Hashmi,up to date,3,22500,22500,0
+JAM,11362,Ahmed Rajput,up to date,4,37600,37600,0
+JAM,11363,Hania Talpur,up to date,4,29900,29900,0
+JAM,11364,Anas Arain,up to date,4,32500,32500,0
+JAM,11365,Khadija Channa,missed November,4,21300,17725,3575
+JAM,11366,Faizan Khan,up to date,3,16500,16500,0
+JAM,11367,Ayesha Bhutto,paid at once,4,20000,20000,0
+JAM,11368,Daniyal Junejo,missed November,4,41700,32900,8800
+JAM,11369,Iqra Jatoi,up to date,4,9600,9600,0
+JAM,11370,Talha Jatoi,missed November,4,37600,29700,7900
+JAM,11371,Fiza Baloch,up to date,4,17000,17000,0
+JAM,11372,Arham Arain,up to date,4,21500,21500,0
+JAM,11373,Ayaan Hashmi,no vouchers,0,0,0,0
+JAM,11374,Hamza Khan,behind,4,15400,0,15400
+JAM,11375,Nimra Hashmi,up to date,4,30800,30800,0
+JAM,11376,Hania Mangi,up to date,4,35700,35700,0
+JAM,11377,Kinza Kazmi,up to date,1,7800,7800,0
+JAM,11378,Sameer Shaikh,up to date,4,28400,28400,0
+JAM,11379,Owais Arain,part paid,4,31900,19000,12900
+JAM,11380,Hamza Rajput,up to date,4,26900,26900,0
+JAM,11381,Ali Shaikh,missed November,4,41200,32600,8600
+JAM,11382,Muskan Talpur,up to date,4,22700,22700,0
+JAM,11383,Fahad Junejo,up to date,4,17500,17500,0
+JAM,11384,Bilal Shaikh,missed November,4,25500,20700,4800
+JAM,11385,Saba Chandio,part paid,4,48000,5400,42600
+JAM,11386,Saad Butt,part paid,4,9500,6600,2900
+JAM,11387,Sohail Kazmi,behind,4,27700,0,27700
+JAM,11388,Ibrahim Laghari,up to date,4,32600,32600,0
+JAM,11389,Inaya Butt,behind,4,22900,0,22900
+JAM,11390,Iqra Ansari,part paid,2,12000,5400,6600
+JAM,11391,Zainab Shaikh,up to date,2,7600,7600,0
+JAM,11392,Iqra Chandio,missed November,3,12900,8600,4300
+JAM,11393,Maryam Jatoi,up to date,4,43900,43900,0
+JAM,11394,Kashif Jatoi,discount,4,48800,48800,0
+JAM,11395,Zoya Channa,up to date,4,16000,16000,0
+JAM,11396,Mehwish Channa,behind,4,36000,24000,12000
+JAM,11397,Haris Butt,up to date,4,28500,28500,0
+JAM,11398,Noman Siddiqui,missed November,4,34200,28900,5300
+JAM,11399,Ibrahim Mirza,part paid,4,18200,10300,7900
+JAM,11400,Amna Butt,up to date,4,27000,27000,0
+JAM,11401,Kashif Abbasi,up to date,4,42000,42000,0
+JAM,11402,Kashif Abbasi,up to date,2,18000,18000,0
+JAM,11403,Nimra Chandio,paid at once,4,28300,28300,0
+JAM,11404,Asad Jatoi,up to date,3,12900,12900,0
+JAM,11405,Ahmed Butt,up to date,3,19500,19500,0
+JAM,11406,Mahnoor Shaikh,paid at once,2,15500,15500,0
+JAM,11407,Ali Mirza,missed November,4,33900,27300,6600
+JAM,11408,Ibrahim Talpur,part paid,4,19200,9100,10100
+JAM,11409,Moiz Hashmi,cancelled receipt,4,33100,33100,0
+JAM,11410,Fahad Rajput,behind,1,5200,0,5200
+JAM,11411,Anum Ansari,up to date,4,44100,44100,0
+JAM,11412,Talha Qureshi,missed November,4,29900,24300,5600
+JAM,11413,Ahmed Memon,part paid,4,21100,11000,10100
+JAM,11414,Moiz Baloch,up to date,4,20000,20000,0
+JAM,11415,Fahad Baloch,up to date,4,20300,20300,0
+JAM,11416,Maryam Qureshi,up to date,4,33500,33500,0
+JAM,11417,Usman Abbasi,up to date,4,36700,36700,0
+JAM,11418,Usman Pathan,up to date,4,28800,28800,0
+JAM,11419,Junaid Pathan,up to date,4,41400,41400,0
+JAM,11420,Owais Kazmi,no vouchers,0,0,0,0
+JAM,11421,Javeria Jatoi,up to date,4,42200,42200,0
+JAM,11422,Usman Syed,up to date,4,40900,40900,0
+JAM,11423,Mahnoor Rajput,up to date,4,23900,23900,0
+JAM,11424,Minahil Rajput,up to date,4,25200,25200,0
+JAM,11425,Sameer Arain,missed November,4,27900,22800,5100
+JAM,11426,Hira Hashmi,behind,4,38080,14620,23460
+JAM,11427,Fatima Khan,up to date,4,42800,42800,0
+JAM,11428,Minahil Syed,paid at once,4,24900,24900,0
+JAM,11429,Fiza Butt,up to date,4,22300,22300,0
+JAM,11430,Fatima Memon,behind,4,26200,0,26200
+JAM,11431,Shayan Kazmi,missed November,4,39700,33600,6100
+JAM,11432,Ayaan Memon,missed November,4,29900,23800,6100
+JAM,11433,Arsalan Jatoi,advance,4,44300,62700,-18400
+JAM,11434,Kashif Bhutto,cancelled receipt,4,27800,27800,0
+JAM,11435,Ayaan Ansari,up to date,4,26200,26200,0
+JAM,11436,Ahmed Junejo,advance,4,19500,23000,-3500
+JAM,11437,Mehwish Khan,part paid,4,35700,12300,23400
+JAM,11438,Sidra Mirza,up to date,4,42600,42600,0
+JAM,11439,Imran Soomro,behind,4,22900,0,22900
+JAM,11440,Dua Arain,up to date,4,25900,25900,0
+JAM,11441,Rayyan Hashmi,up to date,4,20900,20900,0
+JAM,11442,Adeel Rajput,up to date,4,31700,31700,0
+JAM,11443,Taha Malik,paid extra,4,43300,44300,-1000
+JAM,11444,Rabia Rajput,up to date,4,28200,28200,0
+JAM,11445,Javeria Junejo,up to date,4,36800,36800,0
+JAM,11446,Rehan Baloch,up to date,4,26600,26600,0
+JAM,11447,Fatima Qureshi,part paid,4,29300,17600,11700
+JAM,11448,Zainab Qureshi,up to date,4,33500,33500,0
+JAM,11449,Eman Arain,behind,4,17100,8400,8700
+JAM,11450,Anaya Khan,discount,1,4900,4900,0
+JAM,11451,Mahnoor Malik,up to date,4,45700,45700,0
+JAM,11452,Arham Butt,missed November,4,30100,25900,4200
+JAM,11453,Tooba Syed,no vouchers,0,0,0,0
+JAM,11454,Rehan Soomro,behind,4,35780,0,35780
+JAM,11455,Aleena Qureshi,up to date,4,15000,15000,0
+JAM,11456,Arham Kazmi,part paid,4,45900,23600,22300
+JAM,11457,Zoya Jatoi,up to date,4,36800,36800,0
+JAM,11458,Muneeb Mangi,part paid,4,20700,8100,12600
+JAM,11459,Anum Arain,up to date,2,9300,9300,0
+JAM,11460,Rehan Syed,up to date,4,32900,32900,0
+JAM,11461,Usman Abbasi,up to date,4,27400,27400,0
+JAM,11462,Hareem Siddiqui,up to date,4,40500,40500,0
+JAM,11463,Tooba Mirza,up to date,4,42300,42300,0
+JAM,11464,Talha Channa,up to date,4,25300,25300,0
+JAM,11465,Zainab Pathan,up to date,4,22700,22700,0
+JAM,11466,Faizan Laghari,no vouchers,0,0,0,0
+JAM,11467,Ali Abbasi,up to date,4,18700,18700,0
+JAM,11468,Javeria Chandio,part paid,4,24200,5700,18500
+JAM,11469,Dua Jatoi,behind,4,22400,0,22400
+JAM,11470,Tooba Butt,part paid,2,21000,0,21000
+JAM,11471,Anaya Syed,up to date,4,50400,50400,0
+JAM,11472,Hira Abbasi,missed November,4,31000,25000,6000
+JAM,11473,Laiba Memon,up to date,2,8050,8050,0
+JAM,11474,Asad Arain,up to date,4,29100,29100,0
+JAM,11475,Zohaib Junejo,advance,4,37700,53300,-15600
+JAM,11476,Sameer Arain,behind,3,19500,0,19500
+JAM,11477,Hareem Memon,paid at once,4,25300,25300,0
+JAM,11478,Fatima Abbasi,up to date,4,37300,37300,0
+JAM,11479,Saad Channa,discount,4,28400,28400,0
+JAM,11480,Moiz Butt,up to date,4,46300,46300,0
+JAM,11481,Noman Khan,part paid,4,32300,18300,14000
+JAM,11482,Sidra Junejo,missed November,4,8800,8300,500
+JAM,11483,Tooba Syed,advance,4,29000,40000,-11000
+JAM,11484,Muskan Arain,missed November,4,31800,25100,6700
+JAM,11485,Rabia Baloch,up to date,3,25500,25500,0
+JAM,11486,Waleed Siddiqui,paid at once,4,15300,15300,0
+JAM,11487,Ayaan Qureshi,up to date,4,28500,28500,0
+JAM,11488,Zohaib Pathan,up to date,4,24000,24000,0
+JAM,11489,Sohail Soomro,discount,4,28000,28000,0
+JAM,11490,Zohaib Kazmi,cancelled receipt,4,30500,30500,0
+JAM,11491,Rehan Arain,advance,4,30500,36300,-5800
+JAM,11492,Mehwish Memon,part paid,3,30000,21600,8400
+JAM,11493,Khadija Mangi,up to date,4,17300,17300,0
+JAM,11494,Kashif Malik,up to date,4,30200,30200,0
+JAM,11495,Shayan Mirza,behind,3,12900,4300,8600
+JAM,11496,Dua Channa,up to date,3,19500,19500,0
+JAM,11497,Faizan Ansari,paid at once,4,29400,29400,0
+JAM,11498,Rabia Abbasi,up to date,4,33200,33200,0
+JAM,11499,Adeel Ansari,up to date,2,12000,12000,0
+JAM,11500,Eman Arain,up to date,1,4500,4500,0
+SEC,20001,Areeba Mirza,advance,4,17300,23300,-6000
+SEC,20002,Ali Junejo,up to date,4,44200,44200,0
+SEC,20003,Bilal Siddiqui,up to date,4,25300,25300,0
+SEC,20004,Daniyal Laghari,missed November,4,41000,32700,8300
+SEC,20005,Saba Hashmi,no vouchers,0,0,0,0
+SEC,20006,Sana Pathan,advance,4,35200,48800,-13600
+SEC,20007,Areeba Mirza,part paid,4,40300,4500,35800
+SEC,20008,Mehwish Junejo,discount,4,42500,42500,0
+SEC,20009,Ayesha Arain,paid at once,4,27800,27800,0
+SEC,20010,Bilal Siddiqui,missed November,4,40700,32400,8300
+SEC,20011,Muskan Mirza,part paid,4,17000,9000,8000
+SEC,20012,Sana Butt,part paid,4,22000,4200,17800
+SEC,20013,Ali Arain,up to date,4,22200,22200,0
+SEC,20014,Zoya Bhutto,up to date,4,26500,26500,0
+SEC,20015,Sana Channa,part paid,4,27500,4100,23400
+SEC,20016,Alishba Hashmi,missed November,4,18200,14900,3300
+SEC,20017,Ayesha Junejo,up to date,4,13400,13400,0
+SEC,20018,Daniyal Mirza,up to date,4,30200,30200,0
+SEC,20019,Shayan Rajput,up to date,1,7000,7000,0
+SEC,20020,Minahil Siddiqui,up to date,4,27700,27700,0
+SEC,20021,Sohail Baloch,part paid,4,31200,16400,14800
+SEC,20022,Ahmed Bhutto,advance,4,27800,33000,-5200
+SEC,20023,Rehan Mirza,up to date,3,13875,13875,0
+SEC,20024,Hafsa Pathan,paid at once,4,35200,35200,0
+SEC,20025,Fatima Abbasi,up to date,4,36500,36500,0
+SEC,20026,Dua Siddiqui,no vouchers,0,0,0,0
+SEC,20027,Kashif Qureshi,up to date,4,42800,42800,0
+SEC,20028,Hareem Kazmi,discount,4,40700,40700,0
+SEC,20029,Hamza Rajput,part paid,2,16400,4100,12300
+SEC,20030,Daniyal Baloch,up to date,4,23400,23400,0
+SEC,20031,Eman Arain,up to date,4,30600,30600,0
+SEC,20032,Muneeb Abbasi,advance,4,30800,37000,-6200
+SEC,20033,Laiba Bhutto,up to date,4,28400,28400,0
+SEC,20034,Junaid Junejo,advance,4,29000,40000,-11000
+SEC,20035,Muneeb Butt,up to date,2,6400,6400,0
+SEC,20036,Kashif Rajput,up to date,4,36000,36000,0
+SEC,20037,Iqra Abbasi,up to date,4,50000,50000,0
+SEC,20038,Mariam Jatoi,part paid,4,29200,12400,16800
+SEC,20039,Noman Khan,up to date,4,27000,27000,0
+SEC,20040,Mehwish Shaikh,part paid,4,25700,7500,18200
+SEC,20041,Areeba Shaikh,part paid,4,38100,22200,15900
+SEC,20042,Zainab Qureshi,part paid,2,10800,3800,7000
+SEC,20043,Hania Arain,up to date,4,36500,36500,0
+SEC,20044,Bilal Soomro,up to date,4,22500,22500,0
+SEC,20045,Inaya Siddiqui,missed November,4,40600,32200,8400
+SEC,20046,Bilal Rajput,missed November,4,14500,12200,2300
+SEC,20047,Aiza Rajput,up to date,4,39700,39700,0
+SEC,20048,Maryam Talpur,up to date,4,29800,29800,0
+SEC,20049,Zohaib Kazmi,up to date,4,25200,25200,0
+SEC,20050,Ayesha Soomro,part paid,4,27300,14700,12600
+SEC,20051,Saad Pathan,up to date,4,30700,30700,0
+SEC,20052,Amna Mangi,discount,4,28800,28800,0
+SEC,20053,Hania Abbasi,missed November,4,28300,23100,5200
+SEC,20054,Shahzaib Laghari,advance,4,27500,37500,-10000
+SEC,20055,Haris Mangi,up to date,4,36300,36300,0
+SEC,20056,Zainab Baloch,up to date,4,24500,24500,0
+SEC,20057,Imran Khan,up to date,4,18400,18400,0
+SEC,20058,Eman Bhutto,cancelled receipt,4,26800,26800,0
+SEC,20059,Mariam Talpur,up to date,4,11300,11300,0
+SEC,20060,Shayan Malik,up to date,4,28200,28200,0
+SEC,20061,Huzaifa Hashmi,up to date,4,34800,34800,0
+SEC,20062,Abdullah Hashmi,part paid,4,32700,18000,14700
+SEC,20063,Tooba Arain,up to date,4,23300,23300,0
+SEC,20064,Noman Soomro,up to date,4,27200,27200,0
+SEC,20065,Rayyan Chandio,up to date,4,42200,42200,0
+SEC,20066,Moiz Mangi,up to date,4,34800,34800,0
+SEC,20067,Nimra Kazmi,advance,4,34900,48100,-13200
+SEC,20068,Muskan Butt,up to date,4,31400,31400,0
+SEC,20069,Rida Chandio,up to date,4,30300,30300,0
+SEC,20070,Hania Mirza,missed November,4,26900,22000,4900
+SEC,20071,Asad Arain,paid extra,4,28500,29500,-1000
+SEC,20072,Faizan Syed,up to date,4,27700,27700,0
+SEC,20073,Taha Hashmi,paid at once,4,33500,33500,0
+SEC,20074,Sidra Shaikh,part paid,4,37700,19900,17800
+SEC,20075,Dua Malik,up to date,4,44800,44800,0
+SEC,20076,Maryam Junejo,paid extra,4,34600,35600,-1000
+SEC,20077,Minahil Baloch,up to date,4,29800,29800,0
+SEC,20078,Taha Syed,missed November,4,25500,20900,4600
+SEC,20079,Saba Abbasi,up to date,4,49400,49400,0
+SEC,20080,Tooba Rajput,up to date,3,18900,18900,0
+SEC,20081,Talha Rajput,up to date,4,31400,31400,0
+SEC,20082,Anas Junejo,up to date,4,35600,35600,0
+SEC,20083,Shayan Bhutto,missed November,4,42700,37400,5300
+SEC,20084,Ahmed Rajput,up to date,4,16800,16800,0
+SEC,20085,Mustafa Pathan,up to date,4,30100,30100,0
+SEC,20086,Taha Malik,up to date,4,22400,22400,0
+SEC,20087,Laiba Talpur,up to date,4,24400,24400,0
+SEC,20088,Taha Talpur,behind,4,15400,0,15400
+SEC,20089,Mehwish Jatoi,up to date,4,17300,17300,0
+SEC,20090,Talha Mirza,up to date,4,45100,45100,0
+SEC,20091,Laiba Rajput,behind,4,18000,0,18000
+SEC,20092,Hussain Khan,up to date,4,48200,48200,0
+SEC,20093,Ayesha Pathan,up to date,4,44000,44000,0
+SEC,20094,Fatima Jatoi,up to date,4,27600,27600,0
+SEC,20095,Bilal Junejo,up to date,4,31300,31300,0
+SEC,20096,Eman Hashmi,up to date,4,32200,32200,0
+SEC,20097,Ayaan Junejo,up to date,4,23600,23600,0
+SEC,20098,Zoya Mangi,up to date,4,29300,29300,0
+SEC,20099,Fatima Laghari,missed November,4,18700,15400,3300
+SEC,20100,Fatima Abbasi,paid at once,4,41700,41700,0
+SEC,20101,Noman Memon,part paid,4,21900,10500,11400
+SEC,20102,Muskan Chandio,up to date,4,36300,36300,0
+SEC,20103,Sohail Mangi,up to date,4,26200,26200,0
+SEC,20104,Zohaib Bhutto,up to date,4,31900,31900,0
+SEC,20105,Bilal Syed,up to date,4,28300,28300,0
+SEC,20106,Bilal Hashmi,missed November,4,15000,12500,2500
+SEC,20107,Faizan Laghari,discount,4,32100,32100,0
+SEC,20108,Zain Bhutto,up to date,4,37400,37400,0
+SEC,20109,Kinza Junejo,part paid,4,23300,6900,16400
+SEC,20110,Junaid Junejo,behind,4,30400,0,30400
+SEC,20111,Arham Chandio,part paid,4,14600,4100,10500
+SEC,20112,Usman Laghari,up to date,4,26700,26700,0
+SEC,20113,Ibrahim Syed,up to date,4,36800,36800,0
+SEC,20114,Hareem Syed,up to date,4,17100,17100,0
+SEC,20115,Sidra Baloch,behind,1,3700,0,3700
+SEC,20116,Nimra Channa,up to date,4,30100,30100,0
+SEC,20117,Arham Junejo,discount,4,22300,22300,0
+SEC,20118,Owais Siddiqui,part paid,4,30700,11700,19000
+SEC,20119,Alishba Shaikh,up to date,4,21000,21000,0
+SEC,20120,Abdullah Rajput,up to date,2,12000,12000,0
+SEC,20121,Hira Kazmi,missed November,4,26800,21800,5000
+SEC,20122,Dua Laghari,missed November,4,44700,35400,9300
+SEC,20123,Muskan Arain,part paid,4,22500,10800,11700
+SEC,20124,Owais Junejo,up to date,4,36600,36600,0
+SEC,20125,Sidra Junejo,behind,4,46300,0,46300
+SEC,20126,Aleena Bhutto,missed November,4,18300,15100,3200
+SEC,20127,Faizan Qureshi,up to date,4,21800,21800,0
+SEC,20128,Anum Channa,missed November,4,26100,21400,4700
+SEC,20129,Fiza Memon,up to date,4,23000,23000,0
+SEC,20130,Hafsa Junejo,missed November,4,17200,14300,2900
+SEC,20131,Sana Soomro,part paid,4,31200,15100,16100
+SEC,20132,Talha Abbasi,up to date,4,27800,27800,0
+SEC,20133,Bilal Bhutto,discount,4,36600,36600,0
+SEC,20134,Huzaifa Channa,paid at once,4,22800,22800,0
+SEC,20135,Bushra Qureshi,up to date,4,25200,25200,0
+SEC,20136,Anaya Ansari,up to date,3,16200,16200,0
+SEC,20137,Abdullah Mirza,behind,4,38900,14600,24300
+SEC,20138,Kinza Abbasi,up to date,4,27000,27000,0
+SEC,20139,Owais Kazmi,up to date,4,31000,31000,0
+SEC,20140,Hussain Qureshi,missed November,4,17300,14300,3000
+SEC,20141,Bilal Chandio,advance,4,26600,31500,-4900
+SEC,20142,Inaya Shaikh,cancelled receipt,4,37800,37800,0
+SEC,20143,Faizan Hashmi,up to date,4,15800,15800,0
+SEC,20144,Sohail Mangi,missed November,4,39000,31200,7800
+SEC,20145,Rabia Butt,part paid,4,30400,19500,10900
+SEC,20146,Ibrahim Abbasi,up to date,2,7400,7400,0
+SEC,20147,Mustafa Mangi,up to date,4,28600,28600,0
+SEC,20148,Bilal Baloch,up to date,3,16500,16500,0
+SEC,20149,Fahad Syed,up to date,4,21000,21000,0
+SEC,20150,Kashif Bhutto,missed November,4,15300,12800,2500
+SEC,20151,Rida Butt,up to date,4,18700,18700,0
+SEC,20152,Hassan Siddiqui,paid at once,4,29800,29800,0
+SEC,20153,Hareem Mirza,missed November,4,35500,28700,6800
+SEC,20154,Sundas Chandio,cancelled receipt,4,26300,26300,0
+SEC,20155,Arsalan Khan,part paid,4,24600,7600,17000
+SEC,20156,Ibrahim Rajput,up to date,4,27300,27300,0
+SEC,20157,Eman Mangi,up to date,4,26800,26800,0
+SEC,20158,Rayyan Rajput,part paid,4,42700,21600,21100
+SEC,20159,Kinza Mirza,missed November,1,3700,0,3700
+SEC,20160,Maryam Soomro,paid at once,4,19000,19000,0
+SEC,20161,Arham Talpur,up to date,1,5200,5200,0
+SEC,20162,Huzaifa Kazmi,discount,4,52200,52200,0
+SEC,20163,Muneeb Qureshi,behind,4,26500,11500,15000
+SEC,20164,Abdullah Pathan,up to date,4,14600,14600,0
+SEC,20165,Ali Butt,up to date,4,25200,25200,0
+SEC,20166,Daniyal Malik,missed November,4,34400,27500,6900
+SEC,20167,Sana Siddiqui,behind,4,28300,12700,15600
+SEC,20168,Hania Kazmi,up to date,4,28600,28600,0
+SEC,20169,Fatima Baloch,up to date,4,16600,16600,0
+SEC,20170,Areeba Chandio,discount,4,29300,29300,0
+SEC,20171,Ali Syed,behind,4,36400,0,36400
+SEC,20172,Hassan Baloch,no vouchers,0,0,0,0
+SEC,20173,Arsalan Syed,up to date,4,23700,23700,0
+SEC,20174,Ali Junejo,up to date,4,16900,16900,0
+SEC,20175,Rayyan Laghari,up to date,4,37500,37500,0
+SEC,20176,Zoya Baloch,advance,4,41600,49000,-7400
+SEC,20177,Sameer Baloch,up to date,4,20600,20600,0
+SEC,20178,Kinza Memon,missed November,4,29500,24000,5500
+SEC,20179,Arsalan Khan,part paid,4,44700,7200,37500
+SEC,20180,Asad Abbasi,part paid,4,41900,26000,15900
+SEC,20181,Waleed Channa,up to date,2,13700,13700,0
+SEC,20182,Muskan Talpur,behind,4,30200,0,30200
+SEC,20183,Muskan Bhutto,nothing to pay,3,0,0,0
+SEC,20184,Muneeb Chandio,up to date,4,25800,25800,0
+SEC,20185,Hassan Hashmi,paid at once,4,13860,13860,0
+SEC,20186,Anas Rajput,up to date,4,14900,14900,0
+SEC,20187,Sameer Jatoi,part paid,4,33500,12600,20900
+SEC,20188,Mehwish Soomro,up to date,4,29300,29300,0
+SEC,20189,Tooba Mangi,up to date,4,24800,24800,0
+SEC,20190,Ibrahim Syed,missed November,4,21500,17500,4000
+SEC,20191,Junaid Shaikh,up to date,4,40900,40900,0
+SEC,20192,Imran Memon,behind,4,14700,0,14700
+SEC,20193,Anas Baloch,missed November,4,17100,14200,2900
+SEC,20194,Hamza Butt,up to date,4,32800,32800,0
+SEC,20195,Anum Syed,up to date,4,20400,20400,0
+SEC,20196,Junaid Channa,up to date,2,12000,12000,0
+SEC,20197,Sana Ansari,up to date,4,22600,22600,0
+SEC,20198,Talha Baloch,advance,3,16200,21600,-5400
+SEC,20199,Owais Talpur,part paid,4,16000,7200,8800
+SEC,20200,Moiz Jatoi,up to date,4,18200,18200,0
+SEC,20201,Anaya Butt,up to date,4,23100,23100,0
+SEC,20202,Rayyan Abbasi,up to date,4,30400,30400,0
+SEC,20203,Hussain Shaikh,paid at once,4,18800,18800,0
+SEC,20204,Ayesha Hashmi,up to date,4,26600,26600,0
+SEC,20205,Khadija Pathan,up to date,4,33100,33100,0
+SEC,20206,Javeria Ansari,up to date,4,26000,26000,0
+SEC,20207,Sohail Arain,up to date,4,17200,17200,0
+SEC,20208,Asad Jatoi,up to date,4,37000,37000,0
+SEC,20209,Sameer Junejo,no vouchers,0,0,0,0
+SEC,20210,Usman Arain,up to date,4,34300,34300,0
+SEC,20211,Hafsa Shaikh,up to date,4,27300,27300,0
+SEC,20212,Hania Laghari,missed November,4,24400,20000,4400
+SEC,20213,Iqra Shaikh,part paid,4,31000,17000,14000
+SEC,20214,Areeba Pathan,up to date,4,33600,33600,0
+SEC,20215,Bilal Shaikh,up to date,1,4900,4900,0
+SEC,20216,Ibrahim Bhutto,up to date,4,28000,28000,0
+SEC,20217,Daniyal Syed,missed November,4,31100,25200,5900
+SEC,20218,Hassan Laghari,paid at once,4,22180,22180,0
+SEC,20219,Aleena Talpur,discount,4,28400,28400,0
+SEC,20220,Arham Shaikh,up to date,4,16800,16800,0
+SEC,20221,Anum Laghari,up to date,4,26800,26800,0
+SEC,20222,Laiba Laghari,up to date,4,27000,27000,0
+SEC,20223,Rayyan Hashmi,no vouchers,0,0,0,0
+SEC,20224,Dua Khan,missed November,4,40000,32000,8000
+SEC,20225,Hussain Channa,up to date,4,30900,30900,0
+SEC,20226,Arsalan Laghari,missed November,4,14700,12400,2300
+SEC,20227,Amna Junejo,paid at once,4,45000,45000,0
+SEC,20228,Moiz Qureshi,behind,4,27000,12000,15000
+SEC,20229,Nimra Mirza,up to date,4,25800,25800,0
+SEC,20230,Maryam Qureshi,up to date,4,37000,37000,0
+SEC,20231,Inaya Soomro,up to date,4,38600,38600,0
+SEC,20232,Sana Malik,missed November,4,24800,20100,4700
+SEC,20233,Maryam Khan,up to date,4,29800,29800,0
+SEC,20234,Rayyan Memon,missed November,4,28100,22700,5400
+SEC,20235,Areeba Ansari,advance,4,20800,28200,-7400
+SEC,20236,Taha Junejo,part paid,4,14600,5500,9100
+SEC,20237,Rida Talpur,up to date,4,26200,26200,0
+SEC,20238,Rehan Memon,up to date,4,25700,25700,0
+SEC,20239,Ayaan Hashmi,up to date,4,22800,22800,0
+SEC,20240,Waleed Mirza,missed November,4,31900,25500,6400
+SEC,20241,Noman Channa,up to date,4,39000,39000,0
+SEC,20242,Owais Memon,up to date,4,26600,26600,0
+SEC,20243,Laiba Arain,missed November,4,23300,18800,4500
+SEC,20244,Noor Ansari,up to date,4,36800,36800,0
+SEC,20245,Abdullah Mangi,missed November,4,37500,30000,7500
+SEC,20246,Hira Chandio,advance,4,18700,25300,-6600
+SEC,20247,Ibrahim Arain,advance,4,32700,45900,-13200
+SEC,20248,Asad Chandio,up to date,4,22600,22600,0
+SEC,20249,Zain Memon,up to date,4,36200,36200,0
+SEC,20250,Mustafa Baloch,up to date,4,32100,32100,0
+SEC,20251,Zainab Kazmi,up to date,4,34700,34700,0
+SEC,20252,Muneeb Jatoi,behind,4,31200,0,31200
+SEC,20253,Zain Bhutto,part paid,4,32700,21500,11200
+SEC,20254,Maryam Hashmi,up to date,4,32000,32000,0
+SEC,20255,Fahad Khan,up to date,4,16500,16500,0
+SEC,20256,Faizan Jatoi,up to date,1,4300,4300,0
+SEC,20257,Hamza Talpur,up to date,4,22300,22300,0
+SEC,20258,Bilal Ansari,up to date,1,5850,5850,0
+SEC,20259,Minahil Rajput,missed November,4,28700,23400,5300
+SEC,20260,Junaid Siddiqui,up to date,2,11000,11000,0
+SEC,20261,Rida Mirza,up to date,4,23800,23800,0
+SEC,20262,Ayaan Mangi,behind,4,21600,0,21600
+SEC,20263,Sana Soomro,up to date,4,27800,27800,0
+SEC,20264,Inaya Mangi,advance,4,19000,22000,-3000
+SEC,20265,Anaya Abbasi,missed November,4,31200,25400,5800
+SEC,20266,Laiba Kazmi,paid at once,4,20800,20800,0
+SEC,20267,Hassan Memon,behind,4,19900,0,19900
+SEC,20268,Anum Malik,missed November,4,24600,19700,4900
+SEC,20269,Amna Chandio,missed November,4,36000,29000,7000
+SEC,20270,Junaid Bhutto,up to date,4,23100,23100,0
+SEC,20271,Junaid Talpur,paid at once,4,24100,24100,0
+SEC,20272,Shahzaib Qureshi,part paid,4,24000,14100,9900
+SEC,20273,Sana Jatoi,up to date,4,22500,22500,0
+SEC,20274,Areeba Arain,up to date,4,32900,32900,0
+SEC,20275,Fiza Chandio,up to date,4,35700,35700,0
+SEC,20276,Rida Memon,missed November,4,38300,30600,7700
+SEC,20277,Noor Khan,behind,4,28300,0,28300
+SEC,20278,Fiza Hashmi,advance,4,29500,40500,-11000
+SEC,20279,Usman Siddiqui,up to date,4,36000,36000,0
+SEC,20280,Rayyan Jatoi,cancelled receipt,4,24800,24800,0
+SEC,20281,Tooba Ansari,up to date,4,28600,28600,0
+SEC,20282,Talha Rajput,behind,4,33600,14400,19200
+SEC,20283,Anas Soomro,up to date,4,37800,37800,0
+SEC,20284,Adeel Hashmi,discount,4,23200,23200,0
+SEC,20285,Zoya Talpur,up to date,4,30200,30200,0
+SEC,20286,Javeria Junejo,missed November,4,29200,23800,5400
+SEC,20287,Arsalan Baloch,up to date,4,27600,27600,0
+SEC,20288,Ayaan Mirza,up to date,4,26800,26800,0
+SEC,20289,Dua Baloch,missed November,4,28400,23000,5400
+SEC,20290,Ayesha Laghari,up to date,4,22300,22300,0
+SEC,20291,Rabia Abbasi,discount,4,22000,22000,0
+SEC,20292,Fatima Mangi,paid at once,4,29400,29400,0
+SEC,20293,Khadija Kazmi,advance,4,22300,26100,-3800
+SEC,20294,Noor Baloch,missed November,4,13600,11575,2025
+SEC,20295,Ayesha Chandio,up to date,4,24500,24500,0
+SEC,20296,Zohaib Jatoi,part paid,4,33500,11300,22200
+SEC,20297,Ayaan Kazmi,up to date,2,15400,15400,0
+SEC,20298,Rida Arain,up to date,4,21300,21300,0
+SEC,20299,Aleena Butt,part paid,4,14200,9000,5200
+SEC,20300,Saad Shaikh,up to date,1,7500,7500,0
+SEC,20301,Mehwish Mangi,up to date,2,7400,7400,0
+SEC,20302,Muneeb Bhutto,up to date,2,6400,6400,0
+SEC,20303,Maryam Ansari,up to date,4,27300,27300,0
+SEC,20304,Imran Baloch,up to date,4,23600,23600,0
+SEC,20305,Usman Jatoi,discount,3,9700,9700,0
+SEC,20306,Junaid Kazmi,up to date,4,28320,28320,0
+SEC,20307,Mahnoor Qureshi,missed November,4,39500,31500,8000
+SEC,20308,Ali Laghari,behind,4,34300,17200,17100
+SEC,20309,Waleed Bhutto,missed November,4,28600,22900,5700
+SEC,20310,Sana Baloch,up to date,4,40300,40300,0
+SEC,20311,Saba Bhutto,advance,4,27400,33000,-5600
+SEC,20312,Minahil Baloch,missed November,4,34400,27800,6600
+SEC,20313,Arsalan Baloch,up to date,4,25400,25400,0
+SEC,20314,Faizan Khan,missed November,4,24500,19700,4800
+SEC,20315,Waleed Channa,up to date,4,30700,30700,0
+SEC,20316,Arham Khan,up to date,4,12500,12500,0
+SEC,20317,Aiza Syed,no vouchers,0,0,0,0
+SEC,20318,Saba Baloch,part paid,4,29500,8800,20700
+SEC,20319,Mahnoor Baloch,up to date,2,8700,8700,0
+SEC,20320,Fahad Hashmi,up to date,4,39500,39500,0
+SEC,20321,Bushra Butt,behind,4,29000,0,29000
+SEC,20322,Sameer Syed,up to date,4,31500,31500,0
+SEC,20323,Mariam Channa,up to date,4,27000,27000,0
+SEC,20324,Waleed Mangi,up to date,4,13300,13300,0
+SEC,20325,Arham Chandio,part paid,4,17800,10800,7000
+SEC,20326,Shahzaib Malik,up to date,4,21300,21300,0
+SEC,20327,Sameer Memon,up to date,2,6700,6700,0
+SEC,20328,Saad Jatoi,paid at once,4,32300,32300,0
+SEC,20329,Hira Abbasi,behind,4,32300,0,32300
+SEC,20330,Javeria Baloch,discount,4,25200,25200,0
+SEC,20331,Sohail Baloch,behind,4,48500,0,48500
+SEC,20332,Fahad Pathan,part paid,4,27000,18100,8900
+SEC,20333,Sana Hashmi,missed November,4,17000,14000,3000
+SEC,20334,Owais Ansari,no vouchers,0,0,0,0
+SEC,20335,Daniyal Mangi,behind,4,28200,12300,15900
+SEC,20336,Rehan Soomro,up to date,4,43800,43800,0
+SEC,20337,Sohail Jatoi,discount,1,5300,5300,0
+SEC,20338,Arham Mirza,part paid,4,32000,15600,16400
+SEC,20339,Zainab Siddiqui,missed November,4,39400,31300,8100
+SEC,20340,Fatima Kazmi,behind,4,20000,9500,10500
+SEC,20341,Mariam Mangi,paid at once,2,18900,18900,0
+SEC,20342,Kinza Malik,up to date,4,17200,17200,0
+SEC,20343,Noman Baloch,missed November,4,21700,17900,3800
+SEC,20344,Sundas Butt,missed November,4,30300,24300,6000
+SEC,20345,Alishba Hashmi,up to date,4,18500,18500,0
+SEC,20346,Mehwish Laghari,paid at once,4,31800,31800,0
+SEC,20347,Moiz Channa,behind,3,17100,5700,11400
+SEC,20348,Mariam Syed,part paid,4,17500,9700,7800
+SEC,20349,Zoya Mirza,up to date,4,17500,17500,0
+SEC,20350,Khadija Memon,up to date,4,19100,19100,0
+SEC,20351,Bilal Malik,missed November,4,28800,24100,4700
+SEC,20352,Waleed Talpur,up to date,4,24800,24800,0
+SEC,20353,Rida Talpur,behind,4,16200,7800,8400
+SEC,20354,Nimra Butt,up to date,4,22000,22000,0
+SEC,20355,Alishba Malik,behind,4,23900,0,23900
+SEC,20356,Taha Soomro,up to date,4,48300,48300,0
+SEC,20357,Arsalan Kazmi,up to date,4,27800,27800,0
+SEC,20358,Hussain Talpur,up to date,4,28200,28200,0
+SEC,20359,Hafsa Junejo,up to date,4,28100,28100,0
+SEC,20360,Shahzaib Siddiqui,missed November,4,27000,22200,4800
+SEC,20361,Arham Chandio,missed November,4,17700,14600,3100
+SEC,20362,Zohaib Abbasi,up to date,4,32600,32600,0
+SEC,20363,Talha Channa,behind,4,25000,0,25000
+SEC,20364,Sameer Chandio,up to date,4,25800,25800,0
+SEC,20365,Usman Talpur,part paid,4,17800,9600,8200
+SEC,20366,Inaya Junejo,up to date,4,39700,39700,0
+SEC,20367,Muneeb Syed,behind,1,8000,0,8000
+SEC,20368,Waleed Abbasi,missed November,4,26800,21800,5000
+SEC,20369,Waleed Talpur,up to date,4,39000,39000,0
+SEC,20370,Anas Junejo,up to date,4,29900,29900,0
+SEC,20371,Adeel Memon,paid at once,4,35300,35300,0
+SEC,20372,Fatima Kazmi,behind,4,18200,8300,9900
+SEC,20373,Zainab Bhutto,paid at once,4,35500,35500,0
+SEC,20374,Hania Butt,up to date,2,17000,17000,0
+SEC,20375,Imran Kazmi,advance,4,19000,22500,-3500
+SEC,20376,Areeba Rajput,part paid,4,46800,25000,21800
+SEC,20377,Dua Chandio,up to date,4,39800,39800,0
+SEC,20378,Faizan Mirza,behind,4,13000,7000,6000
+SEC,20379,Bilal Syed,up to date,4,26900,26900,0
+SEC,20380,Moiz Ansari,missed November,4,35200,27900,7300
+SEC,20381,Owais Chandio,up to date,4,40200,40200,0
+SEC,20382,Inaya Pathan,up to date,4,25500,25500,0
+SEC,20383,Zainab Baloch,behind,4,32800,0,32800
+SEC,20384,Moiz Baloch,part paid,4,14700,8600,6100
+SEC,20385,Fatima Laghari,up to date,4,29300,29300,0
+SEC,20386,Arham Qureshi,up to date,4,14700,14700,0
+SEC,20387,Muneeb Abbasi,missed November,4,30900,25200,5700
+SEC,20388,Mustafa Qureshi,paid at once,4,36000,36000,0
+SEC,20389,Tooba Malik,behind,1,5200,0,5200
+SEC,20390,Fahad Hashmi,behind,4,18300,8700,9600
+SEC,20391,Laiba Abbasi,paid at once,4,29100,29100,0
+SEC,20392,Eman Siddiqui,up to date,4,22800,22800,0
+SEC,20393,Huzaifa Junejo,up to date,4,18600,18600,0
+SEC,20394,Muskan Malik,up to date,4,31400,31400,0
+SEC,20395,Amna Butt,part paid,4,38100,25500,12600
+SEC,20396,Rehan Arain,up to date,4,25300,25300,0
+SEC,20397,Aleena Laghari,up to date,4,24900,24900,0
+SEC,20398,Shahzaib Kazmi,part paid,4,17100,1300,15800
+SEC,20399,Saad Baloch,missed November,4,29000,23500,5500
+SEC,20400,Saba Khan,up to date,4,22500,22500,0
+SEC,20401,Sohail Talpur,up to date,4,28100,28100,0
+SEC,20402,Mustafa Syed,part paid,4,19500,8200,11300
+SEC,20403,Waleed Chandio,up to date,4,40200,40200,0
+SEC,20404,Faizan Rajput,up to date,4,43800,43800,0
+SEC,20405,Abdullah Jatoi,advance,4,28500,31500,-3000
+SEC,20406,Rehan Pathan,behind,4,13800,0,13800
+SEC,20407,Saba Butt,behind,4,51400,0,51400
+SEC,20408,Zohaib Abbasi,cancelled receipt,4,22000,22000,0
+SEC,20409,Hafsa Soomro,up to date,4,45500,45500,0
+SEC,20410,Ayesha Butt,missed November,4,32300,26100,6200
+SEC,20411,Moiz Syed,up to date,4,38100,38100,0
+SEC,20412,Inaya Arain,up to date,3,18600,18600,0
+SEC,20413,Sohail Channa,part paid,4,19900,10600,9300
+SEC,20414,Maryam Chandio,up to date,4,21200,21200,0
+SEC,20415,Fiza Chandio,advance,4,30700,42900,-12200
+SEC,20416,Kinza Rajput,advance,4,36800,44000,-7200
+SEC,20417,Sameer Pathan,missed November,4,20400,16800,3600
+SEC,20418,Kashif Rajput,part paid,4,30000,16500,13500
+SEC,20419,Ayesha Ansari,up to date,4,22400,22400,0
+SEC,20420,Ibrahim Shaikh,no vouchers,0,0,0,0
+SEC,20421,Maryam Kazmi,advance,4,35200,42000,-6800
+SEC,20422,Rehan Shaikh,part paid,4,29500,14100,15400
+SEC,20423,Zoya Khan,up to date,1,7000,7000,0
+SEC,20424,Hafsa Chandio,up to date,4,17300,17300,0
+SEC,20425,Daniyal Chandio,up to date,4,12200,12200,0
+SEC,20426,Asad Kazmi,advance,4,16600,19500,-2900
+SEC,20427,Amna Ansari,up to date,2,12700,12700,0
+SEC,20428,Kinza Syed,up to date,4,18300,18300,0
+SEC,20429,Muskan Junejo,advance,4,40000,45800,-5800
+SEC,20430,Muneeb Arain,cancelled receipt,4,28100,28100,0
+SEC,20431,Nimra Channa,missed November,4,33500,26700,6800
+SEC,20432,Nimra Qureshi,behind,4,42700,0,42700
+SEC,20433,Imran Kazmi,behind,4,28800,0,28800
+SEC,20434,Sohail Malik,behind,4,21400,0,21400
+SEC,20435,Fahad Malik,up to date,4,36100,36100,0
+SEC,20436,Zohaib Laghari,up to date,4,30500,30500,0
+SEC,20437,Moiz Arain,up to date,4,13000,13000,0
+SEC,20438,Ahmed Shaikh,up to date,4,43100,43100,0
+SEC,20439,Anas Abbasi,advance,4,26100,35500,-9400
+SEC,20440,Zainab Junejo,behind,4,25400,0,25400
+SEC,20441,Junaid Jatoi,missed November,4,23500,19200,4300
+SEC,20442,Arham Baloch,advance,4,15300,19900,-4600
+SEC,20443,Kashif Abbasi,up to date,4,25200,25200,0
+SEC,20444,Talha Syed,behind,4,19800,9300,10500
+SEC,20445,Rayyan Hashmi,up to date,3,20100,20100,0
+SEC,20446,Rehan Mirza,advance,4,27600,38000,-10400
+SEC,20447,Hassan Ansari,missed November,4,23600,19400,4200
+SEC,20448,Ibrahim Abbasi,up to date,4,37900,37900,0
+SEC,20449,Shayan Malik,up to date,4,44800,44800,0
+SEC,20450,Anaya Butt,part paid,4,9500,5100,4400
+SEC,20451,Kinza Hashmi,up to date,3,24000,24000,0
+SEC,20452,Talha Bhutto,discount,4,23200,23200,0
+SEC,20453,Sohail Bhutto,advance,4,19900,23500,-3600
+SEC,20454,Zoya Khan,up to date,4,20600,20600,0
+SEC,20455,Dua Syed,up to date,4,26500,26500,0
+SEC,20456,Usman Arain,up to date,4,26000,26000,0
+SEC,20457,Ibrahim Syed,up to date,3,29100,29100,0
+SEC,20458,Talha Khan,up to date,4,19400,19400,0
+SEC,20459,Muskan Mirza,behind,4,18000,0,18000
+SEC,20460,Saad Laghari,up to date,4,42600,42600,0
+SEC,20461,Owais Arain,up to date,4,32300,32300,0
+SEC,20462,Dua Butt,missed November,4,29900,23800,6100
+SEC,20463,Faizan Syed,up to date,4,30500,30500,0
+SEC,20464,Ayesha Shaikh,paid at once,4,34000,34000,0
+SEC,20465,Abdullah Talpur,part paid,4,33600,12700,20900
+SEC,20466,Sameer Siddiqui,up to date,4,38800,38800,0
+SEC,20467,Owais Jatoi,part paid,3,12600,5600,7000
+SEC,20468,Huzaifa Baloch,part paid,4,24800,9900,14900
+SEC,20469,Hafsa Talpur,up to date,4,41600,41600,0
+SEC,20470,Bushra Memon,up to date,4,23200,23200,0
+SEC,20471,Arham Rajput,part paid,4,47600,34300,13300
+SEC,20472,Sohail Rajput,up to date,4,17400,17400,0
+SEC,20473,Hussain Malik,advance,4,44500,53800,-9300
+SEC,20474,Muneeb Kazmi,up to date,4,23400,23400,0
+SEC,20475,Shahzaib Baloch,up to date,4,36500,36500,0
+SEC,20476,Rida Qureshi,part paid,3,9600,6800,2800
+SEC,20477,Amna Butt,up to date,4,17400,17400,0
+SEC,20478,Sidra Soomro,up to date,4,19180,19180,0
+SEC,20479,Ali Channa,up to date,4,31300,31300,0
+SEC,20480,Eman Junejo,part paid,4,46300,20000,26300
+SEC,20481,Daniyal Pathan,up to date,4,26900,26900,0
+SEC,20482,Kinza Kazmi,up to date,2,7300,7300,0
+SEC,20483,Bushra Soomro,part paid,4,19600,9100,10500
+SEC,20484,Hassan Memon,up to date,4,30200,30200,0
+SEC,20485,Javeria Soomro,up to date,4,25400,25400,0
+SEC,20486,Ayesha Laghari,up to date,4,29100,29100,0
+SEC,20487,Javeria Siddiqui,up to date,4,33000,33000,0
+SEC,20488,Sameer Shaikh,up to date,4,19400,19400,0
+SEC,20489,Sameer Shaikh,advance,4,28200,33500,-5300
+SEC,20490,Ayesha Hashmi,discount,4,19600,19600,0
+SEC,20491,Hareem Memon,up to date,4,30100,30100,0
+SEC,20492,Ayaan Syed,behind,4,37500,22500,15000
+SEC,20493,Ali Shaikh,missed November,4,13400,11300,2100
+SEC,20494,Hira Syed,up to date,4,23600,23600,0
+SEC,20495,Taha Khan,behind,4,25400,0,25400
+SEC,20496,Usman Siddiqui,up to date,2,11000,11000,0
+SEC,20497,Hania Qureshi,no vouchers,0,0,0,0
+SEC,20498,Muneeb Ansari,up to date,2,10400,10400,0
+SEC,20499,Javeria Jatoi,up to date,4,32600,32600,0
+SEC,20500,Javeria Baloch,paid at once,4,24000,24000,0
+SEC,20501,Aiza Siddiqui,up to date,4,32000,32000,0
+SEC,20502,Muneeb Ansari,discount,4,47200,47200,0
+SEC,20503,Noman Pathan,behind,4,25200,0,25200
+SEC,20504,Fatima Kazmi,advance,4,43600,61400,-17800
+SEC,20505,Hania Mangi,missed November,4,42000,33500,8500
+SEC,20506,Kashif Jatoi,up to date,1,5200,5200,0
+SEC,20507,Huzaifa Ansari,paid extra,1,7000,8000,-1000
+SEC,20508,Zainab Arain,up to date,4,24800,24800,0
+SEC,20509,Hira Malik,part paid,4,15900,11500,4400
+SEC,20510,Sundas Jatoi,up to date,4,29500,29500,0
+SEC,20511,Hira Mangi,up to date,3,12900,12900,0
+SEC,20512,Mahnoor Siddiqui,up to date,4,22300,22300,0
+SEC,20513,Sidra Pathan,up to date,4,23200,23200,0
+SEC,20514,Rida Shaikh,advance,4,21500,25500,-4000
+SEC,20515,Haris Syed,missed November,4,20300,16800,3500
+SEC,20516,Noor Ansari,up to date,4,23600,23600,0
+SEC,20517,Mariam Siddiqui,advance,4,37400,45000,-7600
+SEC,20518,Sohail Bhutto,paid extra,4,19300,20300,-1000
+SEC,20519,Aleena Abbasi,up to date,4,30200,30200,0
+SEC,20520,Sameer Soomro,part paid,4,12200,6100,6100
+SEC,20521,Minahil Rajput,up to date,4,17700,17700,0
+SEC,20522,Saad Mangi,up to date,4,18800,18800,0
+SEC,20523,Hania Butt,behind,4,29500,13000,16500
+SEC,20524,Fatima Ansari,paid at once,4,47800,47800,0
+SEC,20525,Sameer Soomro,up to date,4,24400,24400,0
+SEC,20526,Inaya Bhutto,up to date,4,31500,31500,0
+SEC,20527,Hafsa Mangi,up to date,4,33000,33000,0
+SEC,20528,Inaya Rajput,up to date,4,42000,42000,0
+SEC,20529,Maryam Junejo,up to date,4,36800,36800,0
+SEC,20530,Inaya Ansari,up to date,4,45240,45240,0
+SEC,20531,Shayan Laghari,up to date,4,24400,24400,0
+SEC,20532,Tooba Shaikh,behind,1,3700,0,3700
+SEC,20533,Talha Junejo,up to date,4,21500,21500,0
+SEC,20534,Inaya Jatoi,part paid,4,29500,14000,15500
+SEC,20535,Bushra Pathan,up to date,4,33600,33600,0
+SEC,20536,Waleed Pathan,up to date,4,15300,15300,0
+SEC,20537,Kashif Hashmi,up to date,4,30200,30200,0
+SEC,20538,Moiz Abbasi,missed November,4,36300,29100,7200
+SEC,20539,Khadija Bhutto,up to date,4,34600,34600,0
+SEC,20540,Rayyan Butt,missed November,4,31000,24700,6300
+SEC,20541,Taha Khan,part paid,4,41200,25500,15700
+SEC,20542,Nimra Mirza,up to date,4,10800,10800,0
+SEC,20543,Moiz Shaikh,part paid,4,14200,3600,10600
+SEC,20544,Mahnoor Shaikh,up to date,4,33100,33100,0
+SEC,20545,Faizan Qureshi,behind,4,13800,7200,6600
+SEC,20546,Hira Abbasi,part paid,4,27800,15000,12800
+SEC,20547,Imran Butt,up to date,4,31900,31900,0
+SEC,20548,Junaid Abbasi,discount,4,29100,29100,0
+SEC,20549,Muskan Syed,missed November,4,33600,26600,7000
+SEC,20550,Aleena Laghari,missed November,1,9500,0,9500
+SEC,20551,Kinza Qureshi,up to date,4,38900,38900,0
+SEC,20552,Zain Hashmi,behind,4,31100,0,31100
+SEC,20553,Ayesha Qureshi,up to date,4,34500,34500,0
+SEC,20554,Hira Butt,behind,2,13400,0,13400
+SEC,20555,Haris Ansari,missed November,4,40100,33400,6700
+SEC,20556,Laiba Channa,part paid,4,42200,24300,17900
+SEC,20557,Sameer Talpur,behind,4,34720,16930,17790
+SEC,20558,Sana Channa,missed November,4,41000,32700,8300
+SEC,20559,Laiba Ansari,up to date,4,25400,25400,0
+SEC,20560,Fahad Kazmi,up to date,4,19000,19000,0
+SEC,20561,Daniyal Syed,up to date,4,5500,5500,0
+SEC,20562,Fahad Baloch,up to date,4,27700,27700,0
+SEC,20563,Areeba Jatoi,up to date,4,27600,27600,0
+SEC,20564,Waleed Siddiqui,up to date,4,5000,5000,0
+SEC,20565,Mehwish Syed,up to date,4,29400,29400,0
+SEC,20566,Minahil Memon,up to date,4,33900,33900,0
+SEC,20567,Ayaan Butt,up to date,3,25200,25200,0
+SEC,20568,Khadija Jatoi,discount,3,8800,8800,0
+SEC,20569,Zain Soomro,up to date,4,27500,27500,0
+SEC,20570,Alishba Shaikh,up to date,3,19500,19500,0
+SEC,20571,Daniyal Rajput,up to date,4,32700,32700,0
+SEC,20572,Sameer Mangi,up to date,4,22500,22500,0
+SEC,20573,Fatima Memon,up to date,4,34300,34300,0
+SEC,20574,Fatima Memon,up to date,4,8500,8500,0
+SEC,20575,Shayan Chandio,missed November,4,31400,25000,6400
+SEC,20576,Asad Arain,up to date,4,34800,34800,0
+SEC,20577,Kinza Malik,missed November,2,19400,9700,9700
+SEC,20578,Imran Hashmi,up to date,4,21500,21500,0
+SEC,20579,Shayan Talpur,part paid,4,18500,10500,8000
+SEC,20580,Sundas Chandio,behind,4,24900,11100,13800
+SEC,20581,Sana Jatoi,up to date,4,27600,27600,0
+SEC,20582,Hamza Hashmi,up to date,4,16600,16600,0
+SEC,20583,Kashif Rajput,up to date,4,19100,19100,0
+SEC,20584,Rehan Jatoi,behind,4,18200,0,18200
+SEC,20585,Hira Mangi,cancelled receipt,4,18700,18700,0
+SEC,20586,Kinza Baloch,behind,4,17200,0,17200
+SEC,20587,Zainab Memon,up to date,4,45800,45800,0
+SEC,20588,Mahnoor Malik,part paid,4,21500,8400,13100
+SEC,20589,Anaya Jatoi,part paid,1,7900,6000,1900
+SEC,20590,Amna Kazmi,part paid,4,19600,6200,13400
+SEC,20591,Asad Chandio,advance,4,22540,26550,-4010
+SEC,20592,Mehwish Laghari,up to date,4,29000,29000,0
+SEC,20593,Hamza Channa,part paid,4,22600,8500,14100
+SEC,20594,Laiba Memon,up to date,4,24600,24600,0
+SEC,20595,Anum Khan,cancelled receipt,4,19400,19400,0
+SEC,20596,Faizan Ansari,up to date,1,4200,4200,0
+SEC,20597,Mahnoor Mirza,up to date,4,26400,26400,0
+SEC,20598,Imran Jatoi,up to date,4,28300,28300,0
+SEC,20599,Zainab Kazmi,part paid,4,29900,6600,23300
+SEC,20600,Khadija Laghari,up to date,3,12600,12600,0
+SEC,20601,Nimra Jatoi,part paid,4,29400,20200,9200
+SEC,20602,Khadija Shaikh,up to date,4,28200,28200,0
+SEC,20603,Muskan Syed,part paid,4,29600,11000,18600
+SEC,20604,Hussain Arain,advance,4,15500,18000,-2500
+SEC,20605,Eman Baloch,up to date,4,22300,22300,0
+SEC,20606,Saad Bhutto,missed November,4,35400,28800,6600
+SEC,20607,Dua Butt,paid at once,4,29300,29300,0
+SEC,20608,Noman Laghari,up to date,4,10900,10900,0
+SEC,20609,Rehan Malik,up to date,4,20200,20200,0
+SEC,20610,Sundas Rajput,up to date,4,20700,20700,0
+SEC,20611,Usman Shaikh,no vouchers,0,0,0,0
+SEC,20612,Kashif Bhutto,up to date,4,28400,28400,0
+SEC,20613,Areeba Chandio,behind,4,40700,0,40700
+SEC,20614,Hassan Ansari,up to date,4,14100,14100,0
+SEC,20615,Mariam Shaikh,up to date,4,47000,47000,0
+SEC,20616,Anas Rajput,up to date,4,32100,32100,0
+SEC,20617,Rehan Siddiqui,up to date,4,16100,16100,0
+SEC,20618,Hassan Chandio,up to date,1,6200,6200,0
+SEC,20619,Hafsa Malik,up to date,4,17500,17500,0
+SEC,20620,Maryam Khan,up to date,4,31600,31600,0
+SEC,20621,Fiza Mangi,up to date,4,27500,27500,0
+SEC,20622,Waleed Talpur,paid at once,4,13700,13700,0
+SEC,20623,Minahil Shaikh,behind,4,28900,12700,16200
+SEC,20624,Sana Rajput,behind,4,29100,0,29100
+SEC,20625,Anum Mangi,up to date,4,36700,36700,0
+SEC,20626,Adeel Junejo,behind,4,35600,0,35600
+SEC,20627,Aleena Channa,cancelled receipt,4,43500,43500,0
+SEC,20628,Moiz Ansari,up to date,4,20200,20200,0
+SEC,20629,Bushra Channa,up to date,4,38900,38900,0
+SEC,20630,Mariam Channa,part paid,4,15500,9200,6300
+SEC,20631,Haris Abbasi,advance,4,17000,20000,-3000
+SEC,20632,Rayyan Mangi,cancelled receipt,4,14500,14500,0
+SEC,20633,Aleena Hashmi,up to date,4,26600,26600,0
+SEC,20634,Inaya Hashmi,up to date,1,5700,5700,0
+SEC,20635,Zain Syed,discount,4,39700,39700,0
+SEC,20636,Zohaib Shaikh,up to date,4,42400,42400,0
+SEC,20637,Hareem Memon,paid at once,4,28600,28600,0
+SEC,20638,Maryam Baloch,missed November,4,24400,20000,4400
+SEC,20639,Eman Pathan,advance,4,15900,21100,-5200
+SEC,20640,Aleena Channa,up to date,4,39000,39000,0
+SEC,20641,Huzaifa Talpur,up to date,4,31200,31200,0
+SEC,20642,Waleed Soomro,missed November,2,10800,5400,5400
+SEC,20643,Taha Kazmi,part paid,4,44000,21200,22800
+SEC,20644,Zainab Mangi,up to date,4,35400,35400,0
+SEC,20645,Zoya Junejo,up to date,4,22400,22400,0
+SEC,20646,Muneeb Talpur,paid at once,4,28100,28100,0
+SEC,20647,Owais Abbasi,up to date,4,26800,26800,0
+SEC,20648,Ayaan Butt,up to date,4,19800,19800,0
+SEC,20649,Aleena Abbasi,up to date,4,22600,22600,0
+SEC,20650,Khadija Memon,up to date,4,30600,30600,0
+SEC,20651,Taha Abbasi,up to date,4,16960,16960,0
+SEC,20652,Huzaifa Mirza,up to date,4,33500,33500,0
+SEC,20653,Sameer Soomro,up to date,4,22300,22300,0
+SEC,20654,Amna Malik,paid at once,4,29500,29500,0
+SEC,20655,Maryam Abbasi,up to date,4,43600,43600,0
+SEC,20656,Sidra Siddiqui,part paid,4,24100,12500,11600
+SEC,20657,Dua Talpur,up to date,4,19600,19600,0
+SEC,20658,Sidra Siddiqui,behind,4,16300,8200,8100
+SEC,20659,Zainab Rajput,discount,4,27600,27600,0
+SEC,20660,Aiza Hashmi,behind,4,29900,0,29900
+SEC,20661,Inaya Soomro,behind,4,32700,13800,18900
+SEC,20662,Muneeb Kazmi,up to date,4,39400,39400,0
+SEC,20663,Fatima Malik,no vouchers,0,0,0,0
+SEC,20664,Mustafa Chandio,part paid,4,29400,9900,19500
+SEC,20665,Eman Qureshi,advance,4,19800,26800,-7000
+SEC,20666,Hira Pathan,up to date,4,23600,23600,0
+SEC,20667,Alishba Soomro,part paid,4,18800,11100,7700
+SEC,20668,Zohaib Baloch,missed November,4,18300,15300,3000
+SEC,20669,Ali Mangi,behind,4,31900,0,31900
+SEC,20670,Kinza Arain,up to date,4,28300,28300,0
+SEC,20671,Fatima Abbasi,up to date,4,27100,27100,0
+SEC,20672,Arsalan Abbasi,up to date,4,29700,29700,0
+SEC,20673,Maryam Channa,behind,2,12000,0,12000
+SEC,20674,Zainab Talpur,advance,4,42800,48000,-5200
+SEC,20675,Amna Bhutto,up to date,4,41500,41500,0
+SEC,20676,Huzaifa Talpur,part paid,4,33600,18300,15300
+SEC,20677,Aleena Butt,part paid,4,33300,16500,16800
+SEC,20678,Kashif Hashmi,up to date,4,12500,12500,0
+SEC,20679,Khadija Laghari,up to date,4,28300,28300,0
+SEC,20680,Dua Jatoi,missed November,4,26300,21100,5200
+SEC,20681,Ayaan Chandio,behind,4,34700,0,34700
+SEC,20682,Mariam Arain,up to date,4,29900,29900,0
+SEC,20683,Maryam Malik,part paid,4,13000,6900,6100
+SEC,20684,Dua Talpur,missed November,4,17900,14800,3100
+SEC,20685,Saba Pathan,discount,4,15300,15300,0
+SEC,20686,Javeria Shaikh,up to date,4,17700,17700,0
+SEC,20687,Iqra Jatoi,up to date,4,26900,26900,0
+SEC,20688,Rabia Shaikh,missed November,2,14400,7200,7200
+SEC,20689,Ayesha Shaikh,up to date,4,31300,31300,0
+SEC,20690,Waleed Malik,missed November,4,47100,38900,8200
+SEC,20691,Shayan Rajput,cancelled receipt,4,30600,30600,0
+SEC,20692,Zoya Rajput,cancelled receipt,4,23000,23000,0
+SEC,20693,Rayyan Mangi,no vouchers,0,0,0,0
+SEC,20694,Talha Siddiqui,missed November,4,37700,29900,7800
+SEC,20695,Areeba Arain,up to date,4,28300,28300,0
+SEC,20696,Asad Chandio,up to date,4,19300,19300,0
+SEC,20697,Moiz Malik,up to date,4,28700,28700,0
+SEC,20698,Ali Laghari,cancelled receipt,4,29100,29100,0
+SEC,20699,Asad Bhutto,behind,4,20200,13300,6900
+SEC,20700,Zainab Malik,advance,4,17900,24100,-6200
+SEC,20701,Sana Chandio,up to date,4,25400,25400,0
+SEC,20702,Zainab Siddiqui,behind,4,41700,16425,25275
+SEC,20703,Rabia Butt,up to date,4,27600,27600,0
+SEC,20704,Kashif Abbasi,up to date,4,49100,49100,0
+SEC,20705,Rayyan Mirza,discount,4,27000,27000,0
+SEC,20706,Ali Junejo,up to date,4,42900,42900,0
+SEC,20707,Anum Rajput,up to date,4,20700,20700,0
+SEC,20708,Junaid Pathan,up to date,4,22500,22500,0
+SEC,20709,Owais Jatoi,behind,1,4900,0,4900
+SEC,20710,Amna Syed,up to date,4,23500,23500,0
+SEC,20711,Hassan Chandio,paid at once,4,31100,31100,0
+SEC,20712,Mariam Shaikh,up to date,3,10500,10500,0
+SEC,20713,Minahil Ansari,up to date,4,29300,29300,0
+SEC,20714,Adeel Soomro,part paid,4,16200,11500,4700
+SEC,20715,Moiz Laghari,up to date,4,25700,25700,0
+SEC,20716,Rabia Talpur,up to date,4,18200,18200,0
+SEC,20717,Kashif Memon,missed November,4,45400,36000,9400
+SEC,20718,Arsalan Bhutto,up to date,4,37600,37600,0
+SEC,20719,Muskan Shaikh,up to date,4,28500,28500,0
+SEC,20720,Saad Ansari,behind,4,24900,11100,13800
+SEC,20721,Amna Arain,up to date,4,36600,36600,0
+SEC,20722,Hassan Hashmi,missed November,4,31000,25200,5800
+SEC,20723,Kinza Mangi,up to date,4,35500,35500,0
+SEC,20724,Zohaib Arain,missed November,4,8000,7500,500
+SEC,20725,Sana Baloch,up to date,4,41100,41100,0
+SEC,20726,Inaya Siddiqui,up to date,4,21000,21000,0
+SEC,20727,Shayan Pathan,up to date,4,15000,15000,0
+SEC,20728,Khadija Junejo,up to date,4,22500,22500,0
+SEC,20729,Mustafa Laghari,advance,2,18100,27000,-8900
+SEC,20730,Noor Jatoi,part paid,4,25600,15200,10400
+SEC,20731,Owais Arain,behind,1,6900,0,6900
+SEC,20732,Huzaifa Siddiqui,up to date,4,43300,43300,0
+SEC,20733,Junaid Khan,up to date,4,37400,37400,0
+SEC,20734,Zain Mangi,behind,4,32300,0,32300
+SEC,20735,Tooba Butt,behind,4,21200,9800,11400
+SEC,20736,Saad Chandio,part paid,4,28300,19700,8600
+SEC,20737,Arsalan Junejo,behind,4,33000,0,33000
+SEC,20738,Inaya Channa,up to date,4,25200,25200,0
+SEC,20739,Arsalan Baloch,no vouchers,0,0,0,0
+SEC,20740,Usman Laghari,up to date,4,19900,19900,0
+SEC,20741,Hareem Pathan,part paid,4,27800,14500,13300
+SEC,20742,Iqra Butt,up to date,4,24400,24400,0
+SEC,20743,Shayan Butt,missed November,4,32600,26400,6200
+SEC,20744,Hareem Soomro,behind,4,26200,0,26200
+SEC,20745,Amna Rajput,missed November,4,42400,33800,8600
+SEC,20746,Areeba Bhutto,part paid,4,33600,20600,13000
+SEC,20747,Bushra Qureshi,missed November,1,6700,0,6700
+SEC,20748,Kashif Shaikh,up to date,4,43200,43200,0
+SEC,20749,Laiba Chandio,up to date,4,27100,27100,0
+SEC,20750,Hussain Qureshi,up to date,4,23560,23560,0
+SEC,20751,Sameer Pathan,advance,4,30100,36300,-6200
+SEC,20752,Ibrahim Arain,up to date,4,34600,34600,0
+SEC,20753,Hamza Ansari,advance,4,34300,41000,-6700
+SEC,20754,Javeria Pathan,up to date,4,22300,22300,0
+SEC,20755,Kinza Soomro,part paid,1,3500,1900,1600
+SEC,20756,Aleena Siddiqui,up to date,4,16600,16600,0
+SEC,20757,Zohaib Talpur,up to date,4,26000,26000,0
+SEC,20758,Kinza Abbasi,up to date,4,28600,28600,0
+SEC,20759,Mahnoor Channa,up to date,4,31300,31300,0
+SEC,20760,Sundas Mangi,behind,4,35000,0,35000
+SEC,20761,Mahnoor Pathan,up to date,4,29200,29200,0
+SEC,20762,Areeba Shaikh,missed November,4,29500,24000,5500
+SEC,20763,Saba Talpur,up to date,4,22300,22300,0
+SEC,20764,Fatima Jatoi,up to date,4,16600,16600,0
+SEC,20765,Zainab Mangi,behind,4,20800,0,20800
+SEC,20766,Maryam Khan,up to date,4,25700,25700,0
+SEC,20767,Zain Abbasi,up to date,4,15300,15300,0
+SEC,20768,Anaya Channa,up to date,4,26800,26800,0
+SEC,20769,Taha Qureshi,part paid,1,7200,0,7200
+SEC,20770,Junaid Mirza,behind,4,31500,13500,18000
+SEC,20771,Bushra Arain,no vouchers,0,0,0,0
+SEC,20772,Zainab Syed,discount,4,21400,21400,0
+SEC,20773,Kinza Malik,up to date,4,33600,33600,0
+SEC,20774,Usman Shaikh,up to date,4,26200,26200,0
+SEC,20775,Tooba Rajput,up to date,4,21500,21500,0
+SEC,20776,Daniyal Junejo,up to date,4,28100,28100,0
+SEC,20777,Ibrahim Ansari,up to date,4,41100,41100,0
+SEC,20778,Sohail Mangi,up to date,4,17300,17300,0
+SEC,20779,Saba Qureshi,behind,2,12400,0,12400
+SEC,20780,Adeel Pathan,behind,4,20300,9200,11100
+SEC,20781,Dua Malik,discount,1,7500,7500,0
+SEC,20782,Anum Arain,missed November,4,33100,26900,6200
+SEC,20783,Alishba Arain,behind,4,24200,0,24200
+SEC,20784,Sundas Malik,part paid,4,39700,27800,11900
+SEC,20785,Adeel Malik,up to date,4,28500,28500,0
+SEC,20786,Anaya Hashmi,discount,3,9700,9700,0
+SEC,20787,Talha Mangi,cancelled receipt,4,49200,49200,0
+SEC,20788,Saad Mangi,up to date,1,8700,8700,0
+SEC,20789,Mehwish Siddiqui,up to date,2,16400,16400,0
+SEC,20790,Talha Bhutto,up to date,4,33600,33600,0
+SEC,20791,Shahzaib Mirza,up to date,4,40200,40200,0
+SEC,20792,Bushra Arain,missed November,4,41700,33300,8400
+SEC,20793,Kashif Talpur,behind,4,36900,0,36900
+SEC,20794,Owais Soomro,up to date,4,20300,20300,0
+SEC,20795,Saad Syed,up to date,4,22600,22600,0
+SEC,20796,Amna Jatoi,behind,4,28000,11500,16500
+SEC,20797,Dua Jatoi,up to date,4,30300,30300,0
+SEC,20798,Hafsa Arain,behind,4,19000,0,19000
+SEC,20799,Sana Shaikh,missed November,4,26700,21900,4800
+SEC,20800,Noman Shaikh,up to date,4,25400,25400,0
+SEC,20801,Shayan Arain,up to date,4,26500,26500,0
+SEC,20802,Saad Hashmi,behind,4,32800,0,32800
+SEC,20803,Sameer Butt,part paid,4,30300,17600,12700
+SEC,20804,Imran Rajput,up to date,4,31600,31600,0
+SEC,20805,Asad Bhutto,up to date,4,16800,16800,0
+SEC,20806,Zainab Siddiqui,advance,2,5250,7875,-2625
+SEC,20807,Ayesha Ansari,behind,4,17800,0,17800
+SEC,20808,Arham Mangi,up to date,4,15000,15000,0
+SEC,20809,Haris Arain,up to date,4,23000,23000,0
+SEC,20810,Mariam Bhutto,up to date,4,28600,28600,0
+SEC,20811,Junaid Malik,up to date,4,29700,29700,0
+SEC,20812,Khadija Mirza,up to date,4,46800,46800,0
+SEC,20813,Mehwish Laghari,missed November,4,47700,41400,6300
+SEC,20814,Mahnoor Chandio,up to date,4,25800,25800,0
+SEC,20815,Zoya Qureshi,up to date,4,33100,33100,0
+SEC,20816,Adeel Talpur,cancelled receipt,4,36100,36100,0
+SEC,20817,Hania Soomro,up to date,4,18600,18600,0
+SEC,20818,Ayesha Junejo,behind,4,25800,11700,14100
+SEC,20819,Imran Mirza,up to date,4,29900,29900,0
+SEC,20820,Khadija Memon,advance,4,26500,31500,-5000
+SEC,20821,Hareem Junejo,up to date,4,28400,28400,0
+SEC,20822,Haris Malik,paid extra,4,27600,28600,-1000
+SEC,20823,Kinza Butt,advance,4,26300,31500,-5200
+SEC,20824,Moiz Ansari,behind,4,34300,13300,21000
+SEC,20825,Faizan Mirza,up to date,4,41500,41500,0
+SEC,20826,Zoya Memon,up to date,4,26900,26900,0
+SEC,20827,Javeria Butt,up to date,4,33200,33200,0
+SEC,20828,Huzaifa Malik,part paid,2,7400,4900,2500
+SEC,20829,Sidra Siddiqui,up to date,4,11400,11400,0
+SEC,20830,Ahmed Rajput,advance,4,22800,31200,-8400
+SEC,20831,Laiba Shaikh,advance,4,28700,34500,-5800
+SEC,20832,Eman Baloch,up to date,4,24200,24200,0
+SEC,20833,Rida Mangi,advance,4,34500,48500,-14000
+SEC,20834,Hussain Pathan,up to date,4,24000,24000,0
+SEC,20835,Hafsa Rajput,up to date,4,16100,16100,0
+SEC,20836,Anas Mangi,up to date,4,19000,19000,0
+SEC,20837,Shayan Bhutto,part paid,4,39900,14600,25300
+SEC,20838,Daniyal Hashmi,up to date,4,32120,32120,0
+SEC,20839,Anas Junejo,no vouchers,0,0,0,0
+SEC,20840,Zoya Khan,up to date,4,21500,21500,0
+SEC,20841,Hania Malik,no vouchers,0,0,0,0
+SEC,20842,Aiza Malik,up to date,1,6000,6000,0
+SEC,20843,Khadija Siddiqui,behind,4,20700,9300,11400
+SEC,20844,Bushra Mirza,up to date,4,29600,29600,0
+SEC,20845,Zain Baloch,advance,4,27600,33000,-5400
+SEC,20846,Zainab Hashmi,up to date,4,42000,42000,0
+SEC,20847,Asad Siddiqui,up to date,4,27700,27700,0
+SEC,20848,Zohaib Talpur,up to date,4,27300,27300,0
+SEC,20849,Javeria Memon,missed November,4,24900,20300,4600
+SEC,20850,Adeel Siddiqui,up to date,3,11100,11100,0
+SEC,20851,Arsalan Rajput,behind,4,16300,0,16300
+SEC,20852,Sameer Mangi,part paid,4,35200,19800,15400
+SEC,20853,Kashif Bhutto,part paid,4,29500,13900,15600
+SEC,20854,Hareem Pathan,missed November,4,8500,8000,500
+SEC,20855,Muneeb Junejo,up to date,4,37000,37000,0
+SEC,20856,Kashif Junejo,part paid,4,20300,13000,7300
+SEC,20857,Hira Baloch,up to date,4,16100,16100,0
+SEC,20858,Mahnoor Mangi,discount,4,18400,18400,0
+SEC,20859,Talha Memon,up to date,4,30700,30700,0
+SEC,20860,Mariam Channa,behind,4,29300,16700,12600
+SEC,20861,Imran Ansari,paid at once,4,22500,22500,0
+SEC,20862,Ibrahim Hashmi,up to date,4,21100,21100,0
+SEC,20863,Rida Soomro,up to date,4,43100,43100,0
+SEC,20864,Fatima Kazmi,up to date,4,22400,22400,0
+SEC,20865,Saba Siddiqui,behind,4,17800,0,17800
+SEC,20866,Talha Talpur,up to date,3,11100,11100,0
+SEC,20867,Saad Rajput,missed November,4,16300,13800,2500
+SEC,20868,Daniyal Baloch,part paid,2,17400,10400,7000
+SEC,20869,Aleena Bhutto,missed November,4,35200,28400,6800
+SEC,20870,Fatima Memon,part paid,4,24700,13100,11600
+SEC,20871,Haris Bhutto,missed November,4,24200,19400,4800
+SEC,20872,Tooba Rajput,up to date,3,27600,27600,0
+SEC,20873,Javeria Bhutto,no vouchers,0,0,0,0
+SEC,20874,Ahmed Abbasi,up to date,4,32300,32300,0
+SEC,20875,Daniyal Bhutto,behind,4,27000,12000,15000
+SEC,20876,Zoya Abbasi,missed November,3,29100,19400,9700
+SEC,20877,Ali Mirza,cancelled receipt,4,20800,20800,0
+SEC,20878,Laiba Pathan,advance,4,32300,36800,-4500
+SEC,20879,Hania Laghari,up to date,4,40500,40500,0
+SEC,20880,Mahnoor Mangi,no vouchers,0,0,0,0
+SEC,20881,Adeel Mangi,part paid,4,26200,12000,14200
+SEC,20882,Eman Channa,paid extra,4,22800,23800,-1000
+SEC,20883,Fahad Shaikh,up to date,4,43400,43400,0
+SEC,20884,Asad Jatoi,up to date,3,26100,26100,0
+SEC,20885,Maryam Channa,no vouchers,0,0,0,0
+SEC,20886,Fahad Baloch,missed November,4,15800,13100,2700
+SEC,20887,Hamza Talpur,up to date,4,27000,27000,0
+SEC,20888,Hamza Qureshi,up to date,4,16500,16500,0
+SEC,20889,Anum Hashmi,advance,4,24100,32900,-8800
+SEC,20890,Saad Bhutto,up to date,4,28200,28200,0
+SEC,20891,Sana Memon,up to date,4,35200,35200,0
+SEC,20892,Kashif Rajput,behind,3,26100,0,26100
+SEC,20893,Alishba Shaikh,up to date,4,28000,28000,0
+SEC,20894,Junaid Rajput,part paid,4,13000,2300,10700
+SEC,20895,Dua Butt,behind,1,4200,0,4200
+SEC,20896,Ahmed Arain,up to date,4,17500,17500,0
+SEC,20897,Sidra Syed,up to date,4,31200,31200,0
+SEC,20898,Mahnoor Mirza,up to date,3,10200,10200,0
+SEC,20899,Shayan Memon,advance,4,39400,47500,-8100
+SEC,20900,Junaid Qureshi,no vouchers,0,0,0,0
+SEC,20901,Shahzaib Syed,up to date,4,33700,33700,0
+SEC,20902,Ibrahim Qureshi,up to date,4,29800,29800,0
+SEC,20903,Huzaifa Siddiqui,part paid,4,18200,9400,8800
+SEC,20904,Haris Chandio,up to date,4,36300,36300,0
+SEC,20905,Amna Hashmi,missed November,4,17700,14600,3100
+SEC,20906,Moiz Bhutto,up to date,4,23100,23100,0
+SEC,20907,Noman Baloch,up to date,4,29800,29800,0
+SEC,20908,Alishba Laghari,up to date,4,27800,27800,0
+SEC,20909,Ibrahim Khan,missed November,4,25800,21100,4700
+SEC,20910,Amna Talpur,part paid,4,16600,9800,6800
+SEC,20911,Fatima Khan,up to date,4,44200,44200,0
+SEC,20912,Zainab Shaikh,paid at once,4,19500,19500,0
+SEC,20913,Muskan Soomro,up to date,4,31500,31500,0
+SEC,20914,Faizan Mirza,paid at once,4,20200,20200,0
+SEC,20915,Ibrahim Baloch,up to date,4,46800,46800,0
+SEC,20916,Shayan Memon,up to date,4,24100,24100,0
+SEC,20917,Hamza Hashmi,up to date,4,24900,24900,0
+SEC,20918,Ayaan Abbasi,up to date,4,29400,29400,0
+SEC,20919,Hira Chandio,up to date,4,32000,32000,0
+SEC,20920,Anaya Junejo,behind,4,21500,0,21500
+SEC,20921,Fiza Hashmi,missed November,4,28100,22700,5400
+SEC,20922,Javeria Baloch,advance,4,22500,30500,-8000
+SEC,20923,Hira Ansari,up to date,4,29100,29100,0
+SEC,20924,Kashif Butt,behind,4,17800,0,17800
+SEC,20925,Ahmed Hashmi,up to date,4,19300,19300,0
+SEC,20926,Mahnoor Siddiqui,part paid,4,22500,11400,11100
+SEC,20927,Rehan Butt,up to date,1,4000,4000,0
+SEC,20928,Waleed Syed,up to date,4,25400,25400,0
+SEC,20929,Fahad Khan,part paid,4,28700,5700,23000
+SEC,20930,Owais Rajput,up to date,4,26000,26000,0
+SEC,20931,Aleena Mangi,up to date,4,28100,28100,0
+SEC,20932,Zohaib Bhutto,part paid,2,9800,4800,5000
+SEC,20933,Ayaan Chandio,advance,4,29900,41100,-11200
+SEC,20934,Eman Syed,up to date,4,44800,44800,0
+SEC,20935,Sana Mangi,behind,4,16700,0,16700
+SEC,20936,Nimra Mangi,up to date,3,24000,24000,0
+SEC,20937,Anas Arain,missed November,4,40000,31700,8300
+SEC,20938,Mahnoor Qureshi,behind,4,24800,0,24800
+SEC,20939,Nimra Mirza,part paid,4,20800,8800,12000
+SEC,20940,Fatima Ansari,up to date,4,18700,18700,0
+SEC,20941,Alishba Memon,missed November,4,19000,15700,3300
+SEC,20942,Saad Laghari,behind,4,25000,11500,13500
+SEC,20943,Kinza Shaikh,up to date,1,10200,10200,0
+SEC,20944,Fatima Jatoi,advance,4,28200,33500,-5300
+SEC,20945,Mariam Talpur,no vouchers,0,0,0,0
+SEC,20946,Abdullah Syed,part paid,4,28600,6300,22300
+SEC,20947,Muneeb Channa,part paid,4,31900,20300,11600
+SEC,20948,Areeba Mangi,advance,4,40500,48800,-8300
+SEC,20949,Hamza Butt,up to date,4,13800,13800,0
+SEC,20950,Dua Memon,behind,4,29400,0,29400
+SEC,20951,Kashif Mangi,missed November,4,26700,21900,4800
+SEC,20952,Sidra Arain,no vouchers,0,0,0,0
+SEC,20953,Hania Soomro,discount,4,16400,16400,0
+SEC,20954,Anas Rajput,behind,2,8700,4500,4200
+SEC,20955,Eman Laghari,up to date,1,3700,3700,0
+SEC,20956,Noman Channa,advance,4,19900,23300,-3400
+SEC,20957,Abdullah Junejo,up to date,4,18000,18000,0
+SEC,20958,Arsalan Mangi,up to date,4,40300,40300,0
+SEC,20959,Hareem Laghari,up to date,4,13800,13800,0
+SEC,20960,Inaya Siddiqui,part paid,4,25700,10600,15100
+SEC,20961,Zohaib Baloch,part paid,4,47500,31900,15600
+SEC,20962,Shahzaib Talpur,up to date,4,40800,40800,0
+SEC,20963,Hafsa Khan,part paid,3,17100,7400,9700
+SEC,20964,Minahil Syed,missed November,4,37100,29900,7200
+SEC,20965,Huzaifa Jatoi,up to date,4,34200,34200,0
+SEC,20966,Anaya Ansari,part paid,4,29800,13300,16500
+SEC,20967,Maryam Rajput,up to date,4,18800,18800,0
+SEC,20968,Zoya Arain,up to date,4,27000,27000,0
+SEC,20969,Bushra Mirza,part paid,4,29900,15400,14500
+SEC,20970,Arham Baloch,up to date,4,43900,43900,0
+SEC,20971,Dua Bhutto,behind,2,7700,4000,3700
+SEC,20972,Tooba Laghari,behind,4,28600,0,28600
+SEC,20973,Rayyan Junejo,up to date,2,21800,21800,0
+SEC,20974,Nimra Talpur,part paid,4,29100,8900,20200
+SEC,20975,Abdullah Kazmi,up to date,4,28600,28600,0
+SEC,20976,Sundas Junejo,up to date,4,9300,9300,0
+SEC,20977,Bilal Siddiqui,paid at once,4,36800,36800,0
+SEC,20978,Kinza Junejo,behind,4,27800,0,27800
+SEC,20979,Noor Talpur,part paid,4,19100,9700,9400
+SEC,20980,Anum Channa,up to date,4,25500,25500,0
+SEC,20981,Noor Jatoi,advance,2,13300,26600,-13300
+SEC,20982,Sana Khan,paid extra,4,14600,15600,-1000
+SEC,20983,Areeba Talpur,up to date,4,20300,20300,0
+SEC,20984,Abdullah Kazmi,missed November,4,27800,22300,5500
+SEC,20985,Dua Malik,part paid,2,6400,2600,3800
+SEC,20986,Junaid Hashmi,missed November,4,32200,25600,6600
+SEC,20987,Adeel Laghari,up to date,4,22200,22200,0
+SEC,20988,Bilal Syed,part paid,4,16600,10000,6600
+SEC,20989,Sameer Arain,no vouchers,0,0,0,0
+SEC,20990,Shayan Mirza,up to date,4,29700,29700,0
+SEC,20991,Usman Junejo,up to date,4,25900,25900,0
+SEC,20992,Asad Ansari,missed November,4,27800,22100,5700
+SEC,20993,Abdullah Khan,up to date,4,21600,21600,0
+SEC,20994,Hareem Laghari,missed November,4,17800,14600,3200
+SEC,20995,Ibrahim Shaikh,up to date,4,25000,25000,0
+SEC,20996,Abdullah Hashmi,missed November,4,24100,19700,4400
+SEC,20997,Daniyal Qureshi,up to date,4,18500,18500,0
+SEC,20998,Junaid Syed,part paid,4,22800,14600,8200
+SEC,20999,Junaid Bhutto,up to date,4,29900,29900,0
+SEC,21000,Hira Hashmi,part paid,4,28600,17200,11400
+SEC,21001,Talha Abbasi,missed November,4,40200,31900,8300
+SEC,21002,Rayyan Arain,missed November,4,15800,13100,2700
+SEC,21003,Saad Mirza,up to date,4,32200,32200,0
+SEC,21004,Asad Mirza,part paid,4,36700,20600,16100
+SEC,21005,Noor Hashmi,up to date,4,24000,24000,0
+SEC,21006,Zoya Khan,missed November,4,40800,32500,8300
+SEC,21007,Saba Hashmi,up to date,4,43600,43600,0
+SEC,21008,Hira Arain,paid at once,4,14600,14600,0
+SEC,21009,Hamza Malik,up to date,4,26500,26500,0
+SEC,21010,Huzaifa Malik,up to date,4,28100,28100,0
+SEC,21011,Moiz Arain,up to date,4,13300,13300,0
+SEC,21012,Shayan Soomro,discount,4,27800,27800,0
+SEC,21013,Kinza Soomro,behind,4,26200,0,26200
+SEC,21014,Anum Baloch,part paid,4,15400,3100,12300
+SEC,21015,Laiba Mirza,paid at once,4,40600,40600,0
+SEC,21016,Saad Hashmi,missed November,4,28700,23400,5300
+SEC,21017,Minahil Talpur,up to date,4,25200,25200,0
+SEC,21018,Mehwish Siddiqui,missed November,3,17400,11700,5700
+SEC,21019,Noman Mirza,no vouchers,0,0,0,0
+SEC,21020,Waleed Junejo,no vouchers,0,0,0,0
+SEC,21021,Maryam Bhutto,missed November,4,43500,34700,8800
+SEC,21022,Alishba Baloch,up to date,4,37100,37100,0
+SEC,21023,Bilal Channa,behind,4,17500,9100,8400
+SEC,21024,Haris Malik,up to date,4,17700,17700,0
+SEC,21025,Hussain Mirza,no vouchers,0,0,0,0
+SEC,21026,Inaya Khan,part paid,4,17200,10100,7100
+SEC,21027,Moiz Butt,paid at once,4,35800,35800,0
+SEC,21028,Areeba Khan,up to date,4,30000,30000,0
+SEC,21029,Sidra Pathan,up to date,4,16300,16300,0
+SEC,21030,Noor Shaikh,paid at once,4,39300,39300,0
+SEC,21031,Tooba Laghari,up to date,4,31100,31100,0
+SEC,21032,Zain Malik,missed November,4,38000,33500,4500
+SEC,21033,Aiza Memon,up to date,4,17200,17200,0
+SEC,21034,Daniyal Arain,part paid,4,12200,2000,10200
+SEC,21035,Mariam Chandio,advance,4,28400,38600,-10200
+SEC,21036,Rehan Hashmi,advance,2,14000,21000,-7000
+SEC,21037,Hareem Junejo,up to date,4,24800,24800,0
+SEC,21038,Fahad Arain,missed November,4,13300,11300,2000
+SEC,21039,Hareem Bhutto,up to date,4,32300,32300,0
+SEC,21040,Nimra Soomro,missed November,4,35300,31300,4000
+SEC,21041,Alishba Pathan,up to date,4,13000,13000,0
+SEC,21042,Junaid Siddiqui,part paid,4,32800,13100,19700
+SEC,21043,Imran Junejo,advance,2,9800,19600,-9800
+SEC,21044,Fiza Jatoi,part paid,4,29200,14900,14300
+SEC,21045,Sohail Soomro,no vouchers,0,0,0,0
+SEC,21046,Nimra Baloch,up to date,4,19300,19300,0
+SEC,21047,Imran Talpur,advance,4,44300,50500,-6200
+SEC,21048,Muskan Syed,up to date,4,39400,39400,0
+SEC,21049,Iqra Siddiqui,up to date,4,32100,32100,0
+SEC,21050,Mustafa Rajput,up to date,4,20400,20400,0
+SEC,21051,Adeel Soomro,up to date,4,16600,16600,0
+SEC,21052,Iqra Khan,paid at once,4,27900,27900,0
+SEC,21053,Laiba Ansari,up to date,4,26000,26000,0
+SEC,21054,Abdullah Syed,part paid,4,37200,19100,18100
+SEC,21055,Eman Laghari,missed November,4,29300,23800,5500
+SEC,21056,Talha Memon,no vouchers,0,0,0,0
+SEC,21057,Sohail Butt,behind,3,14700,4900,9800
+SEC,21058,Eman Siddiqui,up to date,4,32800,32800,0
+SEC,21059,Hassan Arain,behind,4,36800,13700,23100
+SEC,21060,Khadija Jatoi,up to date,4,42200,42200,0
+SEC,21061,Fahad Siddiqui,missed November,4,29600,24100,5500
+SEC,21062,Ayaan Chandio,up to date,4,31500,31500,0
+SEC,21063,Muneeb Syed,up to date,4,45200,45200,0
+SEC,21064,Faizan Chandio,up to date,4,24000,24000,0
+SEC,21065,Faizan Laghari,paid at once,1,3500,3500,0
+SEC,21066,Zainab Qureshi,up to date,1,4200,4200,0
+SEC,21067,Laiba Kazmi,up to date,4,26500,26500,0
+SEC,21068,Noman Ansari,up to date,4,34200,34200,0
+SEC,21069,Rehan Hashmi,discount,4,21800,21800,0
+SEC,21070,Mustafa Memon,paid at once,4,29300,29300,0
+SEC,21071,Mahnoor Mangi,missed November,4,17500,14700,2800
+SEC,21072,Abdullah Ansari,up to date,4,24300,24300,0
+SEC,21073,Kinza Butt,advance,4,26400,36600,-10200
+SEC,21074,Arsalan Kazmi,up to date,4,30600,30600,0
+SEC,21075,Hira Mangi,up to date,4,20600,20600,0
+SEC,21076,Arsalan Bhutto,discount,4,26000,26000,0
+SEC,21077,Talha Baloch,part paid,2,9800,3500,6300
+SEC,21078,Hania Channa,part paid,4,18800,8100,10700
+SEC,21079,Zohaib Bhutto,missed November,1,3200,0,3200
+SEC,21080,Zoya Hashmi,up to date,4,31200,31200,0
+SEC,21081,Mahnoor Khan,behind,4,25600,10900,14700
+SEC,21082,Rabia Talpur,discount,2,21100,21100,0
+SEC,21083,Huzaifa Bhutto,part paid,4,15800,10000,5800
+SEC,21084,Mustafa Laghari,part paid,4,22400,11200,11200
+SEC,21085,Nimra Qureshi,missed November,4,46200,39400,6800
+SEC,21086,Ali Baloch,behind,4,13300,7300,6000
+SEC,21087,Tooba Laghari,up to date,4,44500,44500,0
+SEC,21088,Daniyal Pathan,up to date,4,27000,27000,0
+SEC,21089,Inaya Butt,part paid,3,26700,15000,11700
+SEC,21090,Shayan Baloch,cancelled receipt,4,17200,17200,0
+SEC,21091,Eman Channa,cancelled receipt,4,11600,11600,0
+SEC,21092,Bilal Junejo,part paid,4,24200,6700,17500
+SEC,21093,Hania Baloch,part paid,4,24800,15400,9400
+SEC,21094,Javeria Siddiqui,missed November,4,25200,20900,4300
+SEC,21095,Arham Baloch,missed November,4,31000,25000,6000
+SEC,21096,Sundas Butt,up to date,4,19600,19600,0
+SEC,21097,Daniyal Baloch,discount,4,24520,24520,0
+SEC,21098,Dua Baloch,up to date,2,17100,17100,0
+SEC,21099,Anaya Mirza,paid at once,4,38200,38200,0
+SEC,21100,Sundas Butt,up to date,4,14400,14400,0
+SEC,21101,Kashif Rajput,behind,4,12200,0,12200
+SEC,21102,Anaya Bhutto,up to date,1,6000,6000,0
+SEC,21103,Aiza Laghari,missed November,4,27600,22400,5200
+SEC,21104,Mahnoor Butt,up to date,4,15900,15900,0
+SEC,21105,Asad Khan,part paid,3,18600,3400,15200
+SEC,21106,Anas Hashmi,missed November,4,29300,24000,5300
+SEC,21107,Mahnoor Soomro,missed November,4,15900,13300,2600
+SEC,21108,Arham Butt,behind,4,19600,12400,7200
+SEC,21109,Eman Baloch,up to date,4,31300,31300,0
+SEC,21110,Kinza Abbasi,advance,4,33000,39300,-6300
+SEC,21111,Hamza Chandio,up to date,4,29700,29700,0
+SEC,21112,Junaid Jatoi,up to date,4,14700,14700,0
+SEC,21113,Mustafa Qureshi,behind,4,13700,7400,6300
+SEC,21114,Shayan Abbasi,up to date,4,23500,23500,0
+SEC,21115,Shahzaib Shaikh,missed November,4,28300,22600,5700
+SEC,21116,Tooba Ansari,behind,4,36900,14700,22200
+SEC,21117,Anas Baloch,up to date,4,39800,39800,0
+SEC,21118,Sameer Jatoi,up to date,4,35500,35500,0
+SEC,21119,Junaid Khan,part paid,4,35400,19100,16300
+SEC,21120,Kashif Baloch,part paid,4,17200,8500,8700
+SEC,21121,Rida Shaikh,discount,4,25500,25500,0
+SEC,21122,Hussain Malik,advance,4,26100,31300,-5200
+SEC,21123,Sameer Abbasi,missed November,4,20600,16900,3700
+SEC,21124,Waleed Siddiqui,missed November,1,6700,0,6700
+SEC,21125,Muskan Shaikh,advance,4,23300,31700,-8400
+SEC,21126,Hareem Shaikh,missed November,3,22800,15300,7500
+SEC,21127,Ibrahim Khan,up to date,4,39400,39400,0
+SEC,21128,Usman Talpur,part paid,4,37400,20100,17300
+SEC,21129,Khadija Arain,up to date,4,44600,44600,0
+SEC,21130,Inaya Chandio,up to date,4,35200,35200,0
+SEC,21131,Huzaifa Junejo,up to date,2,11700,11700,0
+SEC,21132,Sana Khan,up to date,4,13800,13800,0
+SEC,21133,Rayyan Shaikh,up to date,4,17400,17400,0
+SEC,21134,Hareem Khan,up to date,4,19300,19300,0
+SEC,21135,Zoya Khan,up to date,3,9600,9600,0
+SEC,21136,Shayan Junejo,advance,4,17800,21000,-3200
+SEC,21137,Zoya Mirza,up to date,4,24800,24800,0
+SEC,21138,Hareem Baloch,up to date,2,17400,17400,0
+SEC,21139,Iqra Shaikh,up to date,4,22500,22500,0
+SEC,21140,Hamza Malik,up to date,4,29000,29000,0
+SEC,21141,Aiza Kazmi,cancelled receipt,1,6700,6700,0
+SEC,21142,Huzaifa Jatoi,behind,4,26600,0,26600
+SEC,21143,Hira Soomro,behind,4,39100,0,39100
+SEC,21144,Saad Kazmi,no vouchers,0,0,0,0
+SEC,21145,Adeel Mirza,part paid,4,27000,14700,12300
+SEC,21146,Asad Abbasi,behind,4,51500,24500,27000
+SEC,21147,Javeria Memon,up to date,4,16900,16900,0
+SEC,21148,Mehwish Abbasi,missed November,4,28200,22900,5300
+SEC,21149,Hamza Rajput,up to date,4,26800,26800,0
+SEC,21150,Dua Malik,up to date,1,6200,6200,0
+SEC,21151,Asad Talpur,cancelled receipt,4,34800,34800,0
+SEC,21152,Waleed Junejo,missed November,4,25700,20900,4800
+SEC,21153,Arsalan Malik,up to date,4,22400,22400,0
+SEC,21154,Muneeb Butt,behind,4,19300,10450,8850
+SEC,21155,Sidra Rajput,missed November,4,21000,17200,3800
+SEC,21156,Minahil Pathan,behind,4,40500,0,40500
+SEC,21157,Sameer Hashmi,up to date,4,41400,41400,0
+SEC,21158,Minahil Malik,up to date,4,36200,36200,0
+SEC,21159,Mariam Mirza,up to date,4,43300,43300,0
+SEC,21160,Mariam Kazmi,paid extra,2,13700,14700,-1000
+SEC,21161,Rabia Hashmi,cancelled receipt,4,24500,24500,0
+SEC,21162,Rayyan Jatoi,up to date,4,27300,27300,0
+SEC,21163,Saad Siddiqui,advance,1,4900,9800,-4900
+SEC,21164,Taha Junejo,part paid,4,24100,6400,17700
+SEC,21165,Mehwish Qureshi,up to date,1,4900,4900,0
+SEC,21166,Hafsa Malik,up to date,4,37100,37100,0
+SEC,21167,Asad Mirza,up to date,4,23100,23100,0
+SEC,21168,Anas Laghari,behind,4,29900,0,29900
+SEC,21169,Waleed Hashmi,up to date,2,16800,16800,0
+SEC,21170,Ayaan Hashmi,advance,4,24800,29500,-4700
+SEC,21171,Maryam Channa,up to date,4,24100,24100,0
+SEC,21172,Usman Talpur,up to date,4,35600,35600,0
+SEC,21173,Hareem Chandio,up to date,4,34300,34300,0
+SEC,21174,Rabia Hashmi,missed November,4,17500,14500,3000
+SEC,21175,Mahnoor Junejo,missed November,4,27400,22300,5100
+SEC,21176,Fatima Talpur,behind,4,15500,0,15500
+SEC,21177,Kashif Soomro,up to date,4,27500,27500,0
+SEC,21178,Mahnoor Memon,cancelled receipt,4,24300,24300,0
+SEC,21179,Fiza Chandio,missed November,1,2100,0,2100
+SEC,21180,Amna Laghari,up to date,4,25200,25200,0
+SEC,21181,Bushra Abbasi,part paid,4,41100,25900,15200
+SEC,21182,Inaya Chandio,behind,1,5700,0,5700
+SEC,21183,Sundas Baloch,missed November,4,26200,20900,5300
+SEC,21184,Sameer Baloch,up to date,4,40500,40500,0
+SEC,21185,Noor Junejo,up to date,4,15900,15900,0
+SEC,21186,Hamza Siddiqui,up to date,4,25900,25900,0
+SEC,21187,Bushra Pathan,behind,4,37300,0,37300
+SEC,21188,Kinza Kazmi,up to date,4,22800,22800,0
+SEC,21189,Usman Syed,up to date,4,43900,43900,0
+SEC,21190,Sameer Junejo,part paid,4,26200,14500,11700
+SEC,21191,Zohaib Siddiqui,up to date,4,29000,29000,0
+SEC,21192,Mustafa Arain,advance,4,27000,37000,-10000
+SEC,21193,Zohaib Ansari,cancelled receipt,4,24200,24200,0
+SEC,21194,Noor Jatoi,up to date,4,13800,13800,0
+SEC,21195,Aleena Kazmi,missed November,4,16600,13700,2900
+SEC,21196,Huzaifa Talpur,advance,4,36600,51600,-15000
+SEC,21197,Adeel Abbasi,part paid,4,13400,7300,6100
+SEC,21198,Alishba Soomro,advance,4,28400,39600,-11200
+SEC,21199,Areeba Mirza,up to date,4,33700,33700,0
+SEC,21200,Dua Ansari,up to date,4,31200,31200,0
+SEC,21201,Eman Mangi,missed November,4,28700,23400,5300
+SEC,21202,Sohail Pathan,up to date,4,23500,23500,0
+SEC,21203,Ayaan Channa,discount,4,46200,46200,0
+SEC,21204,Eman Soomro,behind,4,36200,14300,21900
+SEC,21205,Shahzaib Laghari,up to date,4,26500,26500,0
+SEC,21206,Rida Junejo,missed November,4,24000,20900,3100
+SEC,21207,Sundas Malik,up to date,4,22400,22400,0
+SEC,21208,Eman Pathan,discount,1,8800,8800,0
+SEC,21209,Waleed Qureshi,missed November,4,27300,22300,5000
+SEC,21210,Minahil Abbasi,discount,3,18100,18100,0
+SEC,21211,Fiza Mangi,missed November,4,25300,20800,4500
+SEC,21212,Ahmed Syed,part paid,4,22800,4100,18700
+SEC,21213,Anaya Pathan,up to date,4,41600,41600,0
+SEC,21214,Hussain Mirza,up to date,4,44400,44400,0
+SEC,21215,Muskan Arain,no vouchers,0,0,0,0
+SEC,21216,Laiba Arain,up to date,4,23300,23300,0
+SEC,21217,Rida Mangi,up to date,4,13000,13000,0
+SEC,21218,Imran Baloch,missed November,4,37100,29900,7200
+SEC,21219,Aleena Syed,up to date,4,25700,25700,0
+SEC,21220,Waleed Bhutto,part paid,2,8000,5500,2500
+SEC,21221,Mustafa Syed,behind,4,25800,0,25800
+SEC,21222,Anaya Khan,up to date,4,31800,31800,0
+SEC,21223,Hamza Siddiqui,up to date,4,29200,29200,0
+SEC,21224,Dua Arain,up to date,4,35800,35800,0
+SEC,21225,Noman Syed,behind,4,27800,12200,15600
+SEC,21226,Hussain Butt,up to date,4,39400,39400,0
+SEC,21227,Aiza Abbasi,behind,4,11300,0,11300
+SEC,21228,Adeel Mangi,part paid,4,22200,11800,10400
+SEC,21229,Nimra Kazmi,up to date,4,32800,32800,0
+SEC,21230,Bushra Soomro,up to date,4,23500,23500,0
+SEC,21231,Waleed Siddiqui,discount,4,23900,23900,0
+SEC,21232,Zohaib Malik,part paid,4,38300,19800,18500
+SEC,21233,Abdullah Pathan,up to date,4,34300,34300,0
+SEC,21234,Sana Rajput,up to date,4,27800,27800,0
+SEC,21235,Inaya Mangi,paid at once,4,29900,29900,0
+SEC,21236,Muskan Khan,up to date,4,20100,20100,0
+SEC,21237,Mahnoor Chandio,up to date,4,29500,29500,0
+SEC,21238,Faizan Laghari,part paid,3,18600,10200,8400
+SEC,21239,Zohaib Ansari,paid at once,1,5700,5700,0
+SEC,21240,Arsalan Abbasi,up to date,4,33000,33000,0
+SEC,21241,Muneeb Abbasi,missed November,4,30800,24600,6200
+SEC,21242,Moiz Kazmi,up to date,4,31500,31500,0
+SEC,21243,Abdullah Laghari,up to date,4,12200,12200,0
+SEC,21244,Haris Mangi,up to date,4,21500,21500,0
+SEC,21245,Hareem Mangi,up to date,4,20300,20300,0
+SEC,21246,Daniyal Rajput,up to date,4,21700,21700,0
+SEC,21247,Saad Siddiqui,up to date,1,3700,3700,0
+SEC,21248,Moiz Malik,missed November,4,36900,29500,7400
+SEC,21249,Aiza Mirza,up to date,4,23500,23500,0
+SEC,21250,Asad Pathan,paid extra,4,43300,44300,-1000
+SEC,21251,Zainab Abbasi,up to date,4,31100,31100,0
+SEC,21252,Hania Baloch,missed November,4,25700,20900,4800
+SEC,21253,Fahad Abbasi,behind,4,30300,0,30300
+SEC,21254,Ibrahim Jatoi,behind,4,34500,19500,15000
+SEC,21255,Kashif Qureshi,missed November,4,29500,24000,5500
+SEC,21256,Fatima Qureshi,up to date,4,17000,17000,0
+SEC,21257,Taha Bhutto,up to date,4,23300,23300,0
+SEC,21258,Tooba Arain,up to date,4,22400,22400,0
+SEC,21259,Kinza Rajput,behind,4,30700,0,30700
+SEC,21260,Hafsa Hashmi,missed November,4,26500,21500,5000
+SEC,21261,Dua Shaikh,advance,4,21400,29600,-8200
+SEC,21262,Tooba Memon,up to date,4,40700,40700,0
+SEC,21263,Imran Memon,up to date,4,29500,29500,0
+SEC,21264,Hussain Chandio,discount,4,25100,25100,0
+SEC,21265,Minahil Abbasi,missed November,4,30700,24600,6100
+SEC,21266,Laiba Kazmi,behind,4,42100,15400,26700
+SEC,21267,Fatima Channa,part paid,4,27000,10000,17000
+SEC,21268,Rayyan Pathan,advance,4,29000,34500,-5500
+SEC,21269,Moiz Talpur,paid at once,4,22000,22000,0
+SEC,21270,Hania Syed,up to date,4,25800,25800,0
+SEC,21271,Nimra Bhutto,up to date,4,38200,38200,0
+SEC,21272,Ibrahim Pathan,up to date,4,36000,36000,0
+SEC,21273,Aleena Talpur,behind,4,41100,15900,25200
+SEC,21274,Iqra Soomro,up to date,1,5200,5200,0
+SEC,21275,Sameer Siddiqui,advance,4,43100,60900,-17800
+SEC,21276,Hareem Laghari,discount,4,29400,29400,0
+SEC,21277,Muskan Rajput,up to date,4,25300,25300,0
+SEC,21278,Bilal Mirza,missed November,4,21600,17700,3900
+SEC,21279,Aleena Hashmi,up to date,4,23100,23100,0
+SEC,21280,Sohail Shaikh,up to date,4,5000,5000,0
+SEC,21281,Sundas Ansari,up to date,4,28000,28000,0
+SEC,21282,Kinza Pathan,up to date,4,8500,8500,0
+SEC,21283,Fiza Laghari,up to date,4,45500,45500,0
+SEC,21284,Hareem Syed,part paid,4,26500,16500,10000
+SEC,21285,Tooba Baloch,up to date,4,23300,23300,0
+SEC,21286,Anum Khan,advance,4,18800,25200,-6400
+SEC,21287,Mahnoor Malik,cancelled receipt,4,42300,42300,0
+SEC,21288,Kinza Butt,up to date,4,27600,27600,0
+SEC,21289,Minahil Shaikh,behind,4,32800,0,32800
+SEC,21290,Eman Memon,no vouchers,0,0,0,0
+SEC,21291,Owais Chandio,missed November,4,13800,11600,2200
+SEC,21292,Saba Soomro,up to date,4,14000,14000,0
+SEC,21293,Areeba Kazmi,part paid,4,27800,18200,9600
+SEC,21294,Adeel Khan,behind,4,45800,17300,28500
+SEC,21295,Nimra Channa,part paid,4,20000,8400,11600
+SEC,21296,Adeel Kazmi,up to date,4,33600,33600,0
+SEC,21297,Sameer Rajput,up to date,4,25600,25600,0
+SEC,21298,Taha Chandio,up to date,4,33700,33700,0
+SEC,21299,Faizan Soomro,discount,4,15800,15800,0
+SEC,21300,Sameer Syed,up to date,4,30000,30000,0
+SEC,21301,Eman Memon,up to date,4,29400,29400,0
+SEC,21302,Moiz Junejo,up to date,4,25000,25000,0
+SEC,21303,Khadija Shaikh,missed November,2,12000,6000,6000
+SEC,21304,Haris Talpur,part paid,4,30700,20200,10500
+SEC,21305,Sidra Khan,up to date,4,31000,31000,0
+SEC,21306,Faizan Butt,no vouchers,0,0,0,0
+SEC,21307,Bushra Butt,missed November,4,36700,29400,7300
+SEC,21308,Areeba Shaikh,up to date,4,30300,30300,0
+SEC,21309,Rehan Butt,up to date,4,24000,24000,0
+SEC,21310,Anas Jatoi,behind,4,12200,0,12200
+SEC,21311,Fiza Malik,missed November,4,33800,27300,6500
+SEC,21312,Dua Abbasi,up to date,4,23100,23100,0
+SEC,21313,Aiza Qureshi,behind,4,19000,0,19000
+SEC,21314,Rida Arain,up to date,4,30100,30100,0
+SEC,21315,Bushra Baloch,up to date,4,20300,20300,0
+SEC,21316,Haris Memon,missed November,4,21200,17400,3800
+SEC,21317,Zoya Khan,paid at once,4,13400,13400,0
+SEC,21318,Shayan Channa,missed November,4,24200,19900,4300
+SEC,21319,Mustafa Khan,behind,4,26900,12350,14550
+SEC,21320,Ayaan Shaikh,up to date,4,41800,41800,0
+SEC,21321,Kinza Junejo,missed November,4,22800,18600,4200
+SEC,21322,Rabia Khan,missed November,4,34400,27800,6600
+SEC,21323,Ayesha Baloch,behind,4,36000,0,36000
+SEC,21324,Muneeb Bhutto,up to date,4,18000,18000,0
+SEC,21325,Muneeb Rajput,up to date,4,44800,44800,0
+SEC,21326,Noor Syed,part paid,4,19000,6900,12100
+SEC,21327,Saad Bhutto,up to date,4,24200,24200,0
+SEC,21328,Dua Malik,behind,4,13800,7200,6600
+SEC,21329,Talha Memon,cancelled receipt,4,26500,26500,0
+SEC,21330,Shayan Pathan,up to date,4,35100,35100,0
+SEC,21331,Arsalan Laghari,up to date,4,31000,31000,0
+SEC,21332,Sana Junejo,missed November,4,20300,16600,3700
+SEC,21333,Ayaan Butt,part paid,4,17200,8000,9200
+SEC,21334,Khadija Khan,advance,4,32600,45000,-12400
+SEC,21335,Fatima Memon,paid at once,4,26200,26200,0
+SEC,21336,Ayaan Shaikh,advance,4,54500,64000,-9500
+SEC,21337,Haris Ansari,up to date,4,17000,17000,0
+SEC,21338,Mariam Pathan,advance,4,17200,20000,-2800
+SEC,21339,Moiz Baloch,missed November,4,22000,18000,4000
+SEC,21340,Waleed Baloch,no vouchers,0,0,0,0
+SEC,21341,Zohaib Mangi,up to date,4,25900,25900,0
+SEC,21342,Mariam Arain,missed November,3,15600,10400,5200
+SEC,21343,Laiba Junejo,part paid,4,15500,9600,5900
+SEC,21344,Ahmed Memon,behind,4,25700,11900,13800
+SEC,21345,Daniyal Ansari,paid at once,4,26200,26200,0
+SEC,21346,Anas Memon,up to date,4,28100,28100,0
+SEC,21347,Bushra Soomro,up to date,4,21500,21500,0
+SEC,21348,Hira Mangi,paid extra,4,31100,32100,-1000
+SEC,21349,Areeba Channa,up to date,4,17400,17400,0
+SEC,21350,Saad Shaikh,up to date,4,17500,17500,0
+SEC,21351,Saba Junejo,up to date,2,19100,19100,0
+SEC,21352,Muneeb Rajput,behind,4,42800,0,42800
+SEC,21353,Daniyal Baloch,paid at once,4,35500,35500,0
+SEC,21354,Hania Soomro,no vouchers,0,0,0,0
+SEC,21355,Shahzaib Arain,discount,4,44400,44400,0
+SEC,21356,Shahzaib Khan,paid at once,4,39300,39300,0
+SEC,21357,Huzaifa Mangi,behind,4,19100,0,19100
+SEC,21358,Owais Kazmi,up to date,2,14400,14400,0
+SEC,21359,Mehwish Talpur,behind,4,23200,0,23200
+SEC,21360,Alishba Butt,up to date,4,28100,28100,0
+SEC,21361,Zohaib Qureshi,up to date,4,15600,15600,0
+SEC,21362,Eman Qureshi,part paid,4,27000,14700,12300
+SEC,21363,Adeel Arain,part paid,4,36000,17900,18100
+SEC,21364,Khadija Arain,missed November,4,9800,9300,500
+SEC,21365,Usman Shaikh,missed November,4,19900,16300,3600
+SEC,21366,Iqra Kazmi,up to date,4,19900,19900,0
+SEC,21367,Sidra Baloch,up to date,4,24700,24700,0
+SEC,21368,Talha Malik,part paid,4,31000,17800,13200
+SEC,21369,Tooba Arain,part paid,4,32200,21300,10900
+SEC,21370,Hamza Memon,advance,4,25600,35400,-9800
+SEC,21371,Bushra Bhutto,missed November,4,18500,15200,3300
+SEC,21372,Ibrahim Kazmi,up to date,4,14400,14400,0
+SEC,21373,Mustafa Chandio,up to date,4,16500,16500,0
+SEC,21374,Bilal Malik,part paid,3,21600,4200,17400
+SEC,21375,Hafsa Shaikh,discount,4,30800,30800,0
+SEC,21376,Zohaib Siddiqui,up to date,4,39000,39000,0
+SEC,21377,Khadija Arain,behind,4,26700,0,26700
+SEC,21378,Laiba Shaikh,up to date,1,8900,8900,0
+SEC,21379,Sana Mirza,missed November,4,15800,13100,2700
+SEC,21380,Hussain Siddiqui,up to date,4,41800,41800,0
+SEC,21381,Laiba Shaikh,missed November,4,27700,22600,5100
+SEC,21382,Ayaan Baloch,behind,4,50800,28300,22500
+SEC,21383,Hamza Baloch,up to date,3,17400,17400,0
+SEC,21384,Fatima Ansari,advance,4,31000,36800,-5800
+SEC,21385,Fatima Channa,missed November,4,15000,12700,2300
+SEC,21386,Aleena Chandio,discount,4,24400,24400,0
+SEC,21387,Rida Siddiqui,up to date,3,20100,20100,0
+SEC,21388,Rehan Chandio,behind,4,43000,16000,27000
+SEC,21389,Adeel Baloch,up to date,4,33500,33500,0
+SEC,21390,Noman Junejo,up to date,4,29100,29100,0
+SEC,21391,Haris Arain,up to date,3,29400,29400,0
+SEC,21392,Sundas Bhutto,up to date,4,33900,33900,0
+SEC,21393,Kashif Siddiqui,up to date,4,22500,22500,0
+SEC,21394,Saba Chandio,missed November,4,36000,29000,7000
+SEC,21395,Mehwish Mangi,behind,4,29800,0,29800
+SEC,21396,Dua Bhutto,part paid,4,33800,22000,11800
+SEC,21397,Hania Qureshi,part paid,4,33500,7100,26400
+SEC,21398,Asad Jatoi,missed November,4,20400,16800,3600
+SEC,21399,Mehwish Kazmi,up to date,4,42900,42900,0
+SEC,21400,Hafsa Baloch,up to date,4,25600,25600,0
+SEC,21401,Mehwish Shaikh,part paid,4,19000,2000,17000
+SEC,21402,Muneeb Ansari,missed November,4,40900,32500,8400
+SEC,21403,Anum Kazmi,missed November,4,24300,19800,4500
+SEC,21404,Muskan Siddiqui,advance,4,22000,30000,-8000
+SEC,21405,Hira Laghari,advance,4,27600,38000,-10400
+SEC,21406,Huzaifa Shaikh,up to date,4,27600,27600,0
+SEC,21407,Fahad Junejo,up to date,4,26800,26800,0
+SEC,21408,Rabia Laghari,advance,4,23200,31800,-8600
+SEC,21409,Inaya Talpur,behind,4,25400,0,25400
+SEC,21410,Ibrahim Talpur,up to date,4,22800,22800,0
+SEC,21411,Anaya Soomro,up to date,4,28800,28800,0
+SEC,21412,Asad Ansari,up to date,4,13000,13000,0
+SEC,21413,Ayesha Soomro,advance,4,35600,50000,-14400
+SEC,21414,Laiba Junejo,up to date,4,22200,22200,0
+SEC,21415,Sameer Malik,missed November,4,23200,18900,4300
+SEC,21416,Anaya Qureshi,part paid,4,47700,27400,20300
+SEC,21417,Arham Qureshi,discount,3,10600,10600,0
+SEC,21418,Hira Butt,up to date,4,18300,18300,0
+SEC,21419,Noor Baloch,part paid,4,17800,9200,8600
+SEC,21420,Shayan Shaikh,missed November,4,28900,23500,5400
+SEC,21421,Bushra Mirza,behind,4,15000,7500,7500
+SEC,21422,Talha Pathan,up to date,4,18000,18000,0
+SEC,21423,Arham Memon,up to date,2,10400,10400,0
+SEC,21424,Eman Kazmi,part paid,3,12600,5600,7000
+SEC,21425,Sameer Bhutto,missed November,4,33900,27500,6400
+SEC,21426,Sana Channa,up to date,4,24200,24200,0
+SEC,21427,Huzaifa Chandio,up to date,4,28400,28400,0
+SEC,21428,Inaya Malik,part paid,4,24100,8600,15500
+SEC,21429,Fatima Chandio,paid at once,4,27000,27000,0
+SEC,21430,Zoya Arain,no vouchers,0,0,0,0
+SEC,21431,Amna Baloch,up to date,4,29700,29700,0
+SEC,21432,Arsalan Junejo,missed November,4,21100,17400,3700
+SEC,21433,Ali Arain,up to date,4,25900,25900,0
+SEC,21434,Aleena Kazmi,up to date,4,17700,17700,0
+SEC,21435,Anaya Ansari,part paid,1,9500,6600,2900
+SEC,21436,Hania Kazmi,part paid,4,44300,26000,18300
+SEC,21437,Fiza Pathan,missed November,4,18100,14900,3200
+SEC,21438,Zohaib Butt,up to date,4,18200,18200,0
+SEC,21439,Faizan Channa,up to date,4,25300,25300,0
+SEC,21440,Shayan Malik,part paid,4,25000,15800,9200
+SEC,21441,Noor Memon,advance,3,18000,24000,-6000
+SEC,21442,Mariam Talpur,up to date,4,20300,20300,0
+SEC,21443,Hafsa Talpur,up to date,4,34700,34700,0
+SEC,21444,Anum Memon,up to date,3,15900,15900,0
+SEC,21445,Hassan Abbasi,up to date,4,20400,20400,0
+SEC,21446,Shayan Jatoi,part paid,4,29900,17400,12500
+SEC,21447,Sohail Chandio,behind,4,37500,15000,22500
+SEC,21448,Noor Channa,paid at once,4,22300,22300,0
+SEC,21449,Kinza Malik,paid at once,4,29000,29000,0
+SEC,21450,Mehwish Arain,up to date,4,33900,33900,0
+SEC,21451,Shahzaib Kazmi,up to date,4,18200,18200,0
+SEC,21452,Saba Abbasi,part paid,4,19600,6900,12700
+SEC,21453,Fahad Mirza,missed November,4,41800,36800,5000
+SEC,21454,Saad Baloch,missed November,4,36200,29100,7100
+SEC,21455,Aiza Malik,up to date,4,32600,32600,0
+SEC,21456,Sundas Pathan,up to date,4,16800,16800,0
+SEC,21457,Javeria Soomro,up to date,4,17400,17400,0
+SEC,21458,Imran Ansari,advance,4,36000,50000,-14000
+SEC,21459,Kinza Chandio,discount,3,17400,17400,0
+SEC,21460,Inaya Butt,missed November,1,8700,0,8700
+SEC,21461,Rida Abbasi,behind,4,29500,0,29500
+SEC,21462,Junaid Siddiqui,up to date,4,39000,39000,0
+SEC,21463,Abdullah Hashmi,missed November,4,24900,20000,4900
+SEC,21464,Rida Siddiqui,behind,4,22400,10100,12300
+SEC,21465,Rayyan Jatoi,discount,4,30600,30600,0
+SEC,21466,Minahil Arain,up to date,4,27300,27300,0
+SEC,21467,Fiza Mirza,up to date,4,24900,24900,0
+SEC,21468,Hussain Channa,up to date,3,15000,15000,0
+SEC,21469,Bushra Syed,up to date,4,24000,24000,0
+SEC,21470,Ahmed Kazmi,part paid,4,23300,16900,6400
+SEC,21471,Mustafa Qureshi,up to date,4,15500,15500,0
+SEC,21472,Iqra Junejo,up to date,4,16300,16300,0
+SEC,21473,Junaid Chandio,discount,2,7100,7100,0
+SEC,21474,Hareem Shaikh,cancelled receipt,1,4000,4000,0
+SEC,21475,Hamza Ansari,up to date,4,27600,27600,0
+SEC,21476,Saad Malik,up to date,4,26500,26500,0
+SEC,21477,Junaid Jatoi,up to date,4,27400,27400,0
+SEC,21478,Alishba Abbasi,missed November,4,26700,21400,5300
+SEC,21479,Zohaib Malik,up to date,4,43800,43800,0
+SEC,21480,Faizan Channa,missed November,4,29000,23000,6000
+SEC,21481,Asad Ansari,up to date,4,20000,20000,0
+SEC,21482,Fatima Malik,up to date,4,41000,41000,0
+SEC,21483,Hassan Mirza,part paid,4,16700,6100,10600
+SEC,21484,Mariam Jatoi,advance,4,25700,35300,-9600
+SEC,21485,Rehan Junejo,missed November,4,22700,18900,3800
+SEC,21486,Hania Chandio,part paid,4,23300,15600,7700
+SEC,21487,Maryam Chandio,behind,4,17100,8400,8700
+SEC,21488,Shahzaib Bhutto,no vouchers,0,0,0,0
+SEC,21489,Mahnoor Bhutto,up to date,4,49400,49400,0
+SEC,21490,Nimra Rajput,part paid,4,29800,15500,14300
+SEC,21491,Owais Baloch,up to date,4,23300,23300,0
+SEC,21492,Bushra Mirza,advance,4,36100,43500,-7400
+SEC,21493,Ayaan Syed,missed November,4,27900,24300,3600
+SEC,21494,Eman Pathan,advance,4,30000,42000,-12000
+SEC,21495,Maryam Hashmi,missed November,4,20800,17100,3700
+SEC,21496,Aleena Arain,up to date,4,40400,40400,0
+SEC,21497,Minahil Channa,up to date,4,17400,17400,0
+SEC,21498,Haris Siddiqui,up to date,4,18500,18500,0
+SEC,21499,Ali Khan,missed November,4,28600,23400,5200
+SEC,21500,Muskan Hashmi,advance,4,29000,34500,-5500

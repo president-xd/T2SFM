@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fdf1f2;
+  --color-brand-100: #fbdfe2;
+  --color-brand-200: #f6bdc3;
+  --color-brand-300: #ef8f99;
+  --color-brand-400: #e65a69;
+  --color-brand-500: #dd2f42;
+  --color-brand-600: #d8182a;
+  --color-brand-700: #b51322;
+  --color-brand-800: #92101c;
+  --color-brand-900: #6e0c15;
+
+  --color-ink-50: #f7f7f8;
+  --color-ink-100: #eeeef1;
+  --color-ink-200: #e2e2e7;
+  --color-ink-300: #cbcbd3;
+  --color-ink-400: #9c9ca8;
+  --color-ink-500: #6f6f7c;
+  --color-ink-600: #55555f;
+  --color-ink-700: #3e3e46;
+  --color-ink-800: #26262c;
+  --color-ink-900: #16161a;
+
+  --font-sans: "Poppins", "Segoe UI", system-ui, sans-serif;
+  --font-serif: "EB Garamond", Georgia, "Times New Roman", serif;
+
+  --shadow-card: 0 1px 2px rgba(22, 22, 26, 0.04), 0 1px 3px rgba(22, 22, 26, 0.04);
+  --shadow-pop: 0 12px 32px -8px rgba(22, 22, 26, 0.18), 0 2px 6px rgba(22, 22, 26, 0.06);
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ink-50);
+  color: var(--color-ink-800);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+input,
+textarea,
+select,
+[data-selectable],
+td,
+.selectable {
+  user-select: text;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Thin, quiet scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-ink-300) transparent;
+}
+
+/* Number inputs without spinners */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: none; }
+}
+.animate-in {
+  animation: fade-in 160ms ease-out;
+}
+
+/* ---------- printing ---------- */
+#print-root {
+  display: none;
+}
+
+@media print {
+  body {
+    background: #fff;
+  }
+  #root {
+    display: none !important;
+  }
+  #print-root {
+    display: block !important;
+  }
+  .print-page-break {
+    break-after: page;
+  }
+  .avoid-break {
+    break-inside: avoid;
+  }
+}
+
+/* Documents use real print sizes so the preview matches paper. */
+.doc {
+  font-family: var(--font-sans);
+  color: #111;
+  background: #fff;
+  font-size: 11px;
+  line-height: 1.4;
+}
+.doc .serif {
+  font-family: var(--font-serif);
+}
+.doc table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.doc th,
+.doc td {
+  padding: 4px 6px;
+  text-align: left;
+  vertical-align: top;
+}
+.doc .right {
+  text-align: right;
+}
